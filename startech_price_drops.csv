@@ -1391,3 +1391,239 @@ Sat 28 Nov 2026 06:53 AM Saturday,laptop,53247,"HP ProBook 4 G1i Core Ultra 5 22
 Sat 28 Nov 2026 06:53 AM Saturday,laptop,53251,"HP ProBook 4 G1i Core Ultra 5 225U 16"" IPS WUXGA Laptop",132500,128500,139150,-4000,-3.02,https://www.startech.com.bd/hp-probook-4-g1i-core-ultra-5-16-inch-laptop
 Sat 28 Nov 2026 06:53 AM Saturday,laptop,53253,"HP ProBook 4 G1i Core Ultra 7 255U 14"" IPS WUXGA Laptop",150000,142000,157300,-8000,-5.33,https://www.startech.com.bd/hp-probook-4-g1i-core-ultra-7-14-inch-laptop
 Sat 28 Nov 2026 06:53 AM Saturday,laptop,53258,"HP ProBook 4 G1i Core Ultra 7 255U 16"" IPS WUXGA Laptop",152000,145000,160600,-7000,-4.61,https://www.startech.com.bd/hp-probook-4-g1i-core-ultra-7-16-inch-laptop
+Sun 29 Nov 2026 05:09 AM Sunday,processor,26209,Intel 13th Gen Core i5 13400 Raptor Lake Processor,18700,18600,20180,-100,-0.53,https://www.startech.com.bd/intel-13th-gen-core-i5-13400-processor
+Sun 29 Nov 2026 05:09 AM Sunday,processor,16039,Intel 11th Gen Core i7-11700 Rocket Lake Processor,22900,22800,24740,-100,-0.44,https://www.startech.com.bd/intel-core-i7-11700-processor
+Sun 29 Nov 2026 05:09 AM Sunday,processor,19449,Intel 12th Gen Core i7-12700K Alder Lake Processor,33500,33400,36350,-100,-0.3,https://www.startech.com.bd/intel-12th-gen-core-i7-12700k-alder-lake-processor
+Sun 29 Nov 2026 05:09 AM Sunday,processor,31703,Intel Core i7 14700KF 14th Gen Raptor Lake Processor,42500,42400,46110,-100,-0.24,https://www.startech.com.bd/intel-14th-gen-core-i7-14700kf-processor
+Sun 29 Nov 2026 05:09 AM Sunday,processor,38284,Intel Core Ultra 9 285K Arrow Lake Processor,60999,60899,68140,-100,-0.16,https://www.startech.com.bd/intel-core-ultra-9-285k-processor
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,40053,Arctic Alpine 23 CO Compact AMD CPU Cooler,999,890,1090,-109,-10.91,https://www.startech.com.bd/arctic-alpine-23-co-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,40054,Arctic Alpine 17 CO Low Profile Intel CPU Cooler,999,890,1090,-109,-10.91,https://www.startech.com.bd/arctic-alpine-17-co-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,44353,Arctic Freezer 8i Air CPU Cooler,1980,1550,2120,-430,-21.72,https://www.startech.com.bd/arctic-freezer-8i-air-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,34693,Arctic Freezer 7 X Multi-Compatible Air CPU Cooler,2000,1900,2440,-100,-5.0,https://www.startech.com.bd/arctic-freezer-7-x-air-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,44828,MSI MAG COREFROZR AA13 WHITE ARGB Air CPU Cooler,2699,2200,2980,-499,-18.49,https://www.startech.com.bd/msi-mag-corefrozr-aa13-white-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,44919,MSI MAG COREFROZR AA13 ARGB Air CPU Cooler,2799,2499,2980,-300,-10.72,https://www.startech.com.bd/msi-mag-corefrozr-aa13-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,51541,Antec F400 ARGB CPU Air Cooler,2900,2399,3090,-501,-17.28,https://www.startech.com.bd/antec-f400-argb-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,37544,Gamdias ST-BOREAS E1-411 SE CPU Air Cooler,3250,2699,3530,-551,-16.95,https://www.startech.com.bd/gamdias-st-boreas-e1-411-se-cpu-air-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,44364,Arctic Freezer 36 Multi Compatible Tower CPU Cooler,3490,3300,3850,-190,-5.44,https://www.startech.com.bd/arctic-freezer-36-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,46431,Gamdias BOREAS M2-51D ARGB Digital Display Single Tower Air CPU Cooler,3790,3599,4340,-191,-5.04,https://www.startech.com.bd/gamdias-boreas-m2-51d-argb-air-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,51548,Antec F620 Digital Pro CPU Air Cooler,5700,5199,6130,-501,-8.79,https://www.startech.com.bd/antec-f620-digital-pro-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,46802,Ocypus Delta L36 BK ARGB V2 360mm AIO Liquid CPU Cooler,6400,6350,7050,-50,-0.78,https://www.startech.com.bd/ocypus-delta-l36-bk-argb-v2-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,46804,Ocypus Delta L36 WH ARGB V2 360mm AIO Liquid CPU Cooler,6450,6350,7270,-100,-1.55,https://www.startech.com.bd/ocypus-delta-l36-wh-argb-v2-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,51636,Antec LUNA 360 ARGB AIO Liquid CPU Cooler,7500,6899,8250,-601,-8.01,https://www.startech.com.bd/antec-luna-360-argb-aio-liquid-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,52057,Ocypus Iota L24 WH 240mm AIO Liquid CPU Cooler,8600,7999,9460,-601,-6.99,https://www.startech.com.bd/ocypus-iota-l24-wh-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,44624,Antec Skeleton 360 ARGB AIO Liquid CPU Cooler,9500,8899,10310,-601,-6.33,https://www.startech.com.bd/antec-skeleton-360-argb-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,52044,Ocypus Iota L36 BK 360mm AIO Liquid CPU Cooler,9500,8799,10450,-701,-7.38,https://www.startech.com.bd/ocypus-iota-l36-bk-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,52046,Ocypus Iota L36 WH 360mm AIO Liquid CPU Cooler,9500,8799,10450,-701,-7.38,https://www.startech.com.bd/ocypus-iota-l36-wh-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,41257,MSI MAG CORELIQUID A15 240 AIO ARGB Liquid CPU Cooler,9500,8999,10530,-501,-5.27,https://www.startech.com.bd/msi-mag-coreliquid-a15-240-liquid-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,52054,Ocypus Sigma L24 BK ARGB 240mm AIO Liquid CPU Cooler With Display,10200,9499,11220,-701,-6.87,https://www.startech.com.bd/ocypus-sigma-l24-bk-argb-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,52055,Ocypus Sigma L24 WH ARGB 240mm AIO Liquid CPU Cooler With Display,10500,9799,11550,-701,-6.68,https://www.startech.com.bd/ocypus-sigma-l24-wh-argb-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,44800,Corsair iCUE Link H100i LCD RGB 240mm AIO Liquid CPU Cooler With Display & iCUE LINK System Hub,10600,10499,11830,-101,-0.95,https://www.startech.com.bd/corsair-icue-link-h100i-lcd-rgb-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,51959,Ocypus Sigma L24 PRO BK 240mm AIO Liquid CPU Cooler With Display,11800,10999,12950,-801,-6.79,https://www.startech.com.bd/ocypus-sigma-l24-pro-bk-240mm-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,51957,Ocypus Sigma L24 PRO WH 240mm AIO Liquid CPU Cooler With Display,12000,10999,13200,-1001,-8.34,https://www.startech.com.bd/ocypus-sigma-l24-pro-wh-240mm-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,51962,Ocypus SIGMA L36 WH 360mm AIO Liquid CPU Cooler With Display,12000,10999,13200,-1001,-8.34,https://www.startech.com.bd/ocypus-sigma-l36-wh-360mm-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,51963,Ocypus SIGMA L36 BK 360mm AIO Liquid CPU Cooler With Display,12000,10999,13200,-1001,-8.34,https://www.startech.com.bd/ocypus-sigma-l36-bk-360mm-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,46785,Ocypus SIGMA L36 PRO BK 360mm AIO Liquid CPU Cooler With Display,13000,11999,14110,-1001,-7.7,https://www.startech.com.bd/ocypus-sigma-l36-pro-bk-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,46791,Ocypus SIGMA L36 PRO WH 360mm AIO Liquid CPU Cooler With Display,13000,11999,14110,-1001,-7.7,https://www.startech.com.bd/ocypus-sigma-l36-pro-wh-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,47649,Arctic Liquid Freezer III Pro 360mm AIO Liquid CPU Cooler,14500,13900,16280,-600,-4.14,https://www.startech.com.bd/arctic-liquid-freezer-iii-pro-360-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,37523,Arctic Liquid Freezer III 420MM ARGB Liquid CPU Cooler White,12300,10999,13350,-1301,-10.58,https://www.startech.com.bd/arctic-liquid-freezer-iii-420mm-argb-liquid-cooler-white
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,44352,Arctic Liquid Freezer III Pro 360 ARGB CPU Cooler,15500,15200,16930,-300,-1.94,https://www.startech.com.bd/arctic-liquid-freezer-iii-pro-360-argb-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,51555,Antec Vortex View 360 ARGB All-in-One Liquid CPU Cooler with Display,29500,27999,32400,-1501,-5.09,https://www.startech.com.bd/antec-vortex-view-360-argb-liquid-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,cpu-cooler,52072,MSI MEG CORELIQUID E15 360 ARGB 360mm Liquid CPU Cooler With Curved Display,79990,74999,86980,-4991,-6.24,https://www.startech.com.bd/msi-meg-coreliquid-e15-360-cpu-cooler
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,54630,XENTHRA XN-B450M-PRO AMD AM4 mATX Motherboard,7500,6500,8329,-1000,-13.33,https://www.startech.com.bd/xenthra-xn-b450m-pro-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,14048,MSI A520M-A Pro AMD AM4 Micro-ATX Motherboard,7800,7500,8360,-300,-3.85,https://www.startech.com.bd/msi-a520m-a-pro-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,43415,Asus PRIME A520M-R AM4 micro ATX Motherboard,8700,8000,9330,-700,-8.05,https://www.startech.com.bd/asus-prime-a520m-r-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,27480,GIGABYTE B450M K AMD AM4 Micro ATX Motherboard,9000,7800,9900,-1200,-13.33,https://www.startech.com.bd/gigabyte-b450m-k-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,46674,"ASROCK H610M-H2/M.2 14th, 13th and 12th Gen mATX DDR5 Motherboard",9100,7999,10000,-1101,-12.1,https://www.startech.com.bd/asrock-h610m-h2-m2-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,35635,MSI PRO H610M-S DDR4 m-ATX Motherboard,9700,9200,10470,-500,-5.15,https://www.startech.com.bd/msi-pro-h610m-s-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,33468,MSI PRO H610M-E mATX Motherboard,10500,9900,11390,-600,-5.71,https://www.startech.com.bd/msi-pro-h610m-e-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,36959,GIGABYTE A620M H AM5 Micro-ATX Motherboard,11300,10400,12150,-900,-7.96,https://www.startech.com.bd/gigabyte-a620m-h-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,32488,GIGABYTE H610M H DDR5 mATX Motherboard,11200,9700,12320,-1500,-13.39,https://www.startech.com.bd/gigabyte-h610m-h-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,15518,MSI B550M-A PRO DDR4 AMD AM4 Micro ATX Motherboard,10999,10799,12260,-200,-1.82,https://www.startech.com.bd/msi-b550m-a-pro-micro-atx-amd-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,30106,Gigabyte B550M K AMD AM4 Micro ATX Motherboard,11700,10999,12700,-701,-5.99,https://www.startech.com.bd/gigabyte-b550m-k-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,33551,MSI PRO B760M-E DDR5 m-ATX Motherboard,13200,12500,14110,-700,-5.3,https://www.startech.com.bd/msi-pro-b760m-e-ddr5-matx-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,50450,MSI PRO H810M-E DDR5 LGA1851 mATX Motherboard,13500,13300,14540,-200,-1.48,https://www.startech.com.bd/msi-pro-h810m-e-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,33420,MSI PRO B650M-B DDR5 AMD AM5 m-ATX Motherboard,13999,13500,15080,-499,-3.56,https://www.startech.com.bd/msi-pro-b650m-b-am5-m-atx-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,38738,"ASRock B760M PG Lightning DDR5 14th, 13th and 12th Gen Micro ATX Motherboard",15900,13999,17690,-1901,-11.96,https://www.startech.com.bd/asrock-b760m-pg-lightning-ddr5-micro-atx-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,29109,MSI PRO B760M-P DDR5 mATX Motherboard,14999,14500,16170,-499,-3.33,https://www.startech.com.bd/msi-pro-b760m-p-13th-gen-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,51029,MSI B550M GAMING PLUS WIFI6E AMD AM4 mATX Motherboard,17100,16900,18700,-200,-1.17,https://www.startech.com.bd/msi-b550m-gaming-plus-wifi6e-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,34207,MSI B760M PROJECT ZERO m-ATX Motherboard,23999,23799,26780,-200,-0.83,https://www.startech.com.bd/msi-b760m-project-zero-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,43991,MSI B850M GAMING PLUS WIFI6E AM5 mATX Motherboard,26199,25900,28210,-299,-1.14,https://www.startech.com.bd/msi-b850m-gaming-plus-wifi6e-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,25224,MSI MPG B650 EDGE WIFI DDR5 AMD AM5 ATX Motherboard,33200,32300,34940,-900,-2.71,https://www.startech.com.bd/msi-mpg-b650-edge-wifi-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,32007,MSI Z790 GAMING PLUS WIFI DDR5 ATX Motherboard,35700,32500,35050,-3200,-8.96,https://www.startech.com.bd/msi-z790-gaming-plus-wifi-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,38757,ASRock X870 Pro RS WiFi AM5 DDR5 ATX Motherboard,35000,33500,39050,-1500,-4.29,https://www.startech.com.bd/asrock-x870-pro-rs-wifi-am5-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,38756,ASRock X870 Steel Legend WiFi AM5 DDR5 ATX Motherboard,39999,38500,44309,-1499,-3.75,https://www.startech.com.bd/asrock-x870-steel-legend-wifi-am5-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,46677,ASRock X870 RIPTIDE WIFI AM5 ATX Motherboard,42900,39500,47300,-3400,-7.93,https://www.startech.com.bd/asrock-x870-riptide-wifi-atx-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,40503,MSI MPG B850 EDGE TI WIFI AM5 ATX Motherboard,45799,45200,48830,-599,-1.31,https://www.startech.com.bd/msi-mpg-b850-edge-ti-wifi-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,43854,ASRock X870E Nova WiFi AM5 DDR5 ATX Motherboard,54999,52999,61050,-2000,-3.64,https://www.startech.com.bd/asrock-x870e-nova-wifi-am5-ddr5-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,motherboard,48554,Asus ROG CROSSHAIR X870E DARK HERO AMD AM5 ATX Motherboard,112000,105500,122060,-6500,-5.8,https://www.startech.com.bd/asus-rog-crosshair-x870e-dark-hero-motherboard
+Sun 29 Nov 2026 05:09 AM Sunday,graphics-card,40826,PowerColor Reaper AMD Radeon RX 9070 16GB GDDR6 Graphics Card,118999,118500,129120,-499,-0.42,https://www.startech.com.bd/powercolor-reaper-radeon-rx-9070-16gb-gddr6-graphics-card
+Sun 29 Nov 2026 05:09 AM Sunday,graphics-card,42701,ZOTAC GAMING GeForce RTX 5070 Twin Edge 12GB GDDR7 Graphics Card,129900,129499,140940,-401,-0.31,https://www.startech.com.bd/zotac-gaming-geforce-rtx-5070-twin-edge-graphics-card
+Sun 29 Nov 2026 05:09 AM Sunday,graphics-card,42564,PNY GeForce RTX 5060 Ti 16GB OC Dual Fan GDDR7 Graphics Card,127000,125399,138380,-1601,-1.26,https://www.startech.com.bd/pny-geforce-rtx-5060-ti-16gb-oc-dual-fan-graphics-card
+Sun 29 Nov 2026 05:09 AM Sunday,ram,53609,Huadisk 8GB DDR4 3200MHz Desktop RAM,7199,7000,7709,-199,-2.76,https://www.startech.com.bd/huadisk-8gb-ddr4-3200mhz-ram
+Sun 29 Nov 2026 05:09 AM Sunday,ram,53591,Addlink Spider S4 8GB DDR4 3200MHz Desktop RAM,7500,7200,9460,-300,-4.0,https://www.startech.com.bd/addlink-spider-s4-8gb-3200mhz-ram
+Sun 29 Nov 2026 05:09 AM Sunday,ram,52963,V-Color Manta XFinity RGB 8GB DDR5 6000MHz CL36 Desktop RAM,18500,17499,20350,-1001,-5.41,https://www.startech.com.bd/v-color-manta-xfinity-rgb-8gb-cl36-ram
+Sun 29 Nov 2026 05:09 AM Sunday,ram,52961,V-Color Manta XFinity RGB 8GB DDR5 6000MHz CL30 Desktop RAM,17499,14399,20570,-3100,-17.72,https://www.startech.com.bd/v-color-manta-xfinity-rgb-8gb-ddr5-ram
+Sun 29 Nov 2026 05:09 AM Sunday,ram,53611,Huadisk 8GB DDR5 5600MHz Desktop RAM,20000,16000,21098,-4000,-20.0,https://www.startech.com.bd/huadisk-8gb-ddr5-5600mhz-ram
+Sun 29 Nov 2026 05:09 AM Sunday,ram,51302,V-Color Manta XSky RGB 16GB DDR5 6000MHz CL36 Desktop RAM,31599,30999,35690,-600,-1.9,https://www.startech.com.bd/v-color-manta-xsky-rgb-16gb-ddr5-ram
+Sun 29 Nov 2026 05:09 AM Sunday,ram,51303,V-Color Manta XSky RGB 16GB DDR5 6000MHz CL28 Desktop RAM,34500,34399,38790,-101,-0.29,https://www.startech.com.bd/v-color-manta-xsky-rgb-16gb-ddr5-6000mhz-ram
+Sun 29 Nov 2026 05:09 AM Sunday,ram,38965,TEAM Delta RGB 16GB DDR5 6000MHz CL30 Gaming Desktop RAM,36899,35999,40580,-900,-2.44,https://www.startech.com.bd/team-delta-rgb-16gb-ddr5-6000mhz-cl30-desktop-ram
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,46681,T-Wolf ATX 350W Power Supply,1450,1350,1590,-100,-6.9,https://www.startech.com.bd/t-wolf-atx-350w-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,54053,Ocypus BETA P350S 350W Non Modular ATX Power Supply,1600,1399,1760,-201,-12.56,https://www.startech.com.bd/ocypus-beta-p350s-350w-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,46525,1STPlayer PS-300FK Non Modular Power Supply,2150,1700,2280,-450,-20.93,https://www.startech.com.bd/1stplayer-ps-300fk-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,45934,Gamdias AURA GP300 300W Power Supply,1699,1630,2600,-69,-4.06,https://www.startech.com.bd/gamdias-aura-gp300-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,54054,Ocypus BETA P600S 600W Non Modular ATX Power Supply,2650,2199,2910,-451,-17.02,https://www.startech.com.bd/ocypus-beta-p600s-600w-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,46524,1STPlayer PS-400FK Non Modular Power Supply,2650,2299,2880,-351,-13.25,https://www.startech.com.bd/1stplayer-ps-400fk-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,27626,Antec META V350 350W Power Supply,2790,2399,3030,-391,-14.01,https://www.startech.com.bd/antec-meta-v350-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,46734,Ocypus BETA P400 400W Non Modular ATX Power Supply,2800,2499,3109,-301,-10.75,https://www.startech.com.bd/ocypus-beta-p400-400w-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,41894,1STPLAYER FK 5.0 PS-500FK 500W Non-Modular ATX Power Supply,3300,2799,3640,-501,-15.18,https://www.startech.com.bd/1stplayer-fk-5-0-500w-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,46731,Ocypus BETA P600 600W Non Modular ATX Power Supply,3400,3299,3690,-101,-2.97,https://www.startech.com.bd/ocypus-beta-p600-600w-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,20570,1STPLAYER DK 5.0 PS-500AX 500W 80 PLUS BRONZE Non-Modular ATX Power Supply,4350,3700,4720,-650,-14.94,https://www.startech.com.bd/1stplayer-dk-5-0-ps-500ax-non-modular-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,47307,Gamdias HELIOS M1-600B 600W 80 Plus Bronze Power Supply,4999,4499,5370,-500,-10.0,https://www.startech.com.bd/gamdias-helios-m1-600b-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,42856,Antec CSK 550DC 550W 80+ Bronze Non-Modular Power Supply,5650,5600,6160,-50,-0.88,https://www.startech.com.bd/antec-csk-550dc-550w-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,42852,Antec B Series B650 650W 80+ Bronze Non-Modular Power Supply,6000,5300,6560,-700,-11.67,https://www.startech.com.bd/antec-b-series-b650-650w-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,36515,Corsair CX Series CX650 650W 80 PLUS Bronze ATX Power Supply,6199,5999,6940,-200,-3.23,https://www.startech.com.bd/corsair-cx-series-cx650-650w-80-plus-bronze-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,42857,Antec CSK 650DC 650W 80+ Bronze Non-Modular Power Supply,6499,5999,7160,-500,-7.69,https://www.startech.com.bd/antec-csk-650dc-650w-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,39109,Antec G650 650W 80 Plus Gold Semi Modular Power Supply,6899,6890,7490,-9,-0.13,https://www.startech.com.bd/antec-g650-650w-80-plus-gold-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,37197,Corsair CX750 750W 80 PLUS Bronze ATX Power Supply,7199,6999,8360,-200,-2.78,https://www.startech.com.bd/corsair-cx750-750w-80-plus-bronze-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,50187,Corsair SF-L Series SF1000L 1000W 80 PLUS Gold Fully Modular Power Supply (JP),17299,16999,18660,-300,-1.73,https://www.startech.com.bd/corsair-sf1000l-1000w-power-supply-jp
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,53315,Corsair RMe Series RM1000e 1000W 80+ Gold Fully Modular ATX Power Supply (JP),19499,18399,21400,-1100,-5.64,https://www.startech.com.bd/corsair-rme-series-rm1000e-1000w-power-supply-jp
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,38765,Antec HCG850 PRO Platinum ATX 3.1 850W 80 Plus Platinum Fully Modular Power Supply,24200,22499,26470,-1701,-7.03,https://www.startech.com.bd/antec-hcg850-pro-platinum-atx-3-1-850w-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,47188,Corsair HX1500i 1500W 80+ Platinum Full-Modular ATX 2.52 Power Supply,33500,31000,34209,-2500,-7.46,https://www.startech.com.bd/corsair-hx1500i-1500w-full-modular-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,50120,ASUS ROG THOR 1000W Platinum III 80 Plus Platinum Power Supply,60799,60500,67100,-299,-0.49,https://www.startech.com.bd/asus-rog-thor-1000w-platinum-iii-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,power-supply,42247,MSI MEG Ai1600T PCIE5 1600W 80 Plus Titanium Fully Modular Power Supply,79000,69000,87690,-10000,-12.66,https://www.startech.com.bd/msi-meg-ai1600t-pcie5-1600w-power-supply
+Sun 29 Nov 2026 05:09 AM Sunday,hard-disk-drive,12191,Seagate Barracuda 8TB 3.5 Inch Desktop HDD,42999,39900,43080,-3099,-7.21,https://www.startech.com.bd/seagate-barracuda-8tb-desktop-hdd
+Sun 29 Nov 2026 05:09 AM Sunday,ssd,35770,Colorful CN600 PRO 256GB M.2 NVMe SSD,6400,5899,6930,-501,-7.83,https://www.startech.com.bd/colorful-cn600-pro-256gb-nvme-ssd
+Sun 29 Nov 2026 05:09 AM Sunday,ssd,30774,Colorful CN600 512GB M.2 NVMe SSD,9399,9199,10209,-200,-2.13,https://www.startech.com.bd/colorful-cn600-512gb-nvme-ssd
+Sun 29 Nov 2026 05:09 AM Sunday,ssd,30776,Colorful CN600 PRO 512GB M.2 NVMe SSD,10500,9999,11550,-501,-4.77,https://www.startech.com.bd/colorful-cn600-pro-512gb-nvme-ssd
+Sun 29 Nov 2026 05:09 AM Sunday,ssd,52875,Colorful CN700 PRO 512GB PCIe4.0 M.2 NVMe SSD,13500,11999,14820,-1501,-11.12,https://www.startech.com.bd/colorful-cn700-pro-512gb-ssd
+Sun 29 Nov 2026 05:09 AM Sunday,ssd,36812,Colorful CN600 PRO 1TB M.2 NVMe SSD,18200,16999,20000,-1201,-6.6,https://www.startech.com.bd/colorful-cn600-pro-1tb-nvme-ssd
+Sun 29 Nov 2026 05:09 AM Sunday,casing,43807,T-Wolf XPLENDER X5 BH ARGB M-ATX Portable Casing,2700,2499,2930,-201,-7.44,https://www.startech.com.bd/t-wolf-xplender-x5-bh-portable-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,39952,MaxGreen S275-33 Mid-Tower M-ATX Casing,2940,2800,3355,-140,-4.76,https://www.startech.com.bd/maxgreen-s275-33-mid-tower-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,45598,T-wolf Platina X4 ARGB Mid-Tower ATX Gaming Casing,3050,2950,3470,-100,-3.28,https://www.startech.com.bd/t-wolf-platina-x4-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,42355,T-Wolf Phantom X4 RGB M-ATX Mid Tower Gaming Case With 200W PSU,3190,2800,3410,-390,-12.23,https://www.startech.com.bd/t-wolf-phantom-x4-gaming-case
+Sun 29 Nov 2026 05:09 AM Sunday,casing,42850,Antec VCX100M ARGB M-ATX Mini Tower Gaming Casing,3250,2999,3640,-251,-7.72,https://www.startech.com.bd/antec-vcx100m-argb-gaming-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,45932,Antec VCX300 ARGB Mid Tower ATX Gaming Casing,3350,3299,4020,-51,-1.52,https://www.startech.com.bd/antec-vcx300-argb-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,44705,Gamdias AURA GC11 WOOD Mid-Tower ATX Gaming Casing,4800,4299,5050,-501,-10.44,https://www.startech.com.bd/gamdias-aura-gc11-wood-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,50975,Gamdias AURA GC105 ARGB ATX Mid Tower Gaming Casing,5500,5100,6190,-400,-7.27,https://www.startech.com.bd/gamdias-aura-gc105-argb-gaming-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,47766,1STPLAYER BV7 ATX Mid Tower Gaming Casing,5750,5300,5860,-450,-7.83,https://www.startech.com.bd/1stplayer-bv7-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,48770,Antec Flux M ARGB Micro-ATX Micro Tower Casing,6100,5700,6670,-400,-6.56,https://www.startech.com.bd/antec-flux-m-argb-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,44629,Gamdias AURA GC12 ARGB Mid-Tower ATX Gaming Casing,6100,5299,6560,-801,-13.13,https://www.startech.com.bd/gamdias-aura-gc12-argb-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,39133,Gamdias ATHENA M3 ARGB E-ATX Mid-Tower Gaming Casing,6200,5400,6800,-800,-12.9,https://www.startech.com.bd/gamdias-athena-m3-argb-mid-tower-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,39134,Gamdias ATHENA M3 WH ARGB E-ATX Mid-Tower Gaming Casing,6300,5500,6630,-800,-12.7,https://www.startech.com.bd/gamdias-athena-m3-wh-argb-mid-tower-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,50977,Gamdias AURA GC107 ELITE ARGB ATX Mid Tower Gaming Casing,6900,5999,7600,-901,-13.06,https://www.startech.com.bd/gamdias-aura-gc107-elite-argb-gaming-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,38597,Corsair 480T RGB Airflow Tempered Glass Mid-Tower ATX Casing,6305,5999,7700,-306,-4.85,https://www.startech.com.bd/corsair-480t-rgb-airflow-mid-tower-atx-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,46348,Antec AX1000 ARGB Mid Tower Gaming Casing,7100,7000,7900,-100,-1.41,https://www.startech.com.bd/antec-ax1000-argb-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,34741,Antec C3 Black ARGB Constellation Series ATX Mid Tower Gaming Casing,9700,9100,10630,-600,-6.19,https://www.startech.com.bd/antec-c3-black-argb-constellation-series-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,48772,Antec C5 Curve ARGB Constellation Series ATX Mid Tower Gaming Casing,11990,11200,13150,-790,-6.59,https://www.startech.com.bd/antec-c5-curve-argb-constellation-series-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,49046,Antec C6 Curve Air Constellation Series ATX Mid Tower Gaming Casing,11400,11200,12700,-200,-1.75,https://www.startech.com.bd/antec-c6-curve-air-constellation-series-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,49052,Antec C6 Curve ARGB Constellation Series ATX Mid Tower Gaming Casing,12200,11400,13400,-800,-6.56,https://www.startech.com.bd/antec-c6-curve-argb-constellation-series-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,46560,Corsair FRAME 4500X RS-R ARGB Panoramic Glass E-ATX Mid-Tower Casing,15999,15500,17360,-499,-3.12,https://www.startech.com.bd/corsair-frame-4500x-rs-r-argb-panoramic-glass-casing
+Sun 29 Nov 2026 05:09 AM Sunday,casing,46557,Corsair iCUE LINK 5000T LX RGB E-ATX Mid-Tower Casing,27000,26000,29700,-1000,-3.7,https://www.startech.com.bd/corsair-icue-link-5000t-lx-rgb-casing
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,39902,"Dahua DHI-LM22-A201YF 21.45"" IPS Full HD 100Hz Monitor",8499,7999,8900,-500,-5.88,https://www.startech.com.bd/dahua-dhi-lm22-a201yf-100hz-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,52021,"Eurovision EV-GT2200 21.45"" 100Hz FHD Monitor",7699,7300,8850,-399,-5.18,https://www.startech.com.bd/eurovision-ev-gt2200-22-inch-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,53318,"Alimoto 22C 21.5"" 100Hz FHD IPS Monitor",7999,7550,8500,-449,-5.61,https://www.startech.com.bd/alimoto-22c-fhd-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,52018,"Eurovision EV-GT2200A 21.45"" 100Hz FHD Monitor",7799,7299,9100,-500,-6.41,https://www.startech.com.bd/eurovision-ev-gt2200a-22-inch-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,54023,"PC Power PCGMX22F120B 21.45"" IPS FHD 120Hz Monitor",8500,7999,9010,-501,-5.89,https://www.startech.com.bd/pc-power-pcgmx22f120b-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,52907,"GEESUU BAFANG M215LF2 21.5"" 100Hz FHD IPS Monitor",8999,7799,9890,-1200,-13.33,https://www.startech.com.bd/geesuu-bafang-21-5-inch-100hz-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,54022,"PC Power PCGMX22F120W 21.45"" IPS FHD 120Hz Monitor",8199,7999,9110,-200,-2.44,https://www.startech.com.bd/pc-power-pcgmx22f120w-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,52080,"Dahua DHI-LM22-A220 21.45"" 144Hz FHD VA Monitor",9000,7999,9900,-1001,-11.12,https://www.startech.com.bd/dahua-dhi-lm22-a220-fhd-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,18840,Lenovo D19-10 18.5 Inch HD HDMI VGA Monitor,8500,8100,9220,-400,-4.71,https://www.startech.com.bd/lenovo-d19-10-wled-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,53142,"Dahua DHI-LM22-A201YW 21.45"" IPS FHD 100Hz Monitor",9200,8400,9770,-800,-8.7,https://www.startech.com.bd/dahua-dhi-lm22-a201yw-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,48834,"PC Power PCGM-King22 21.45"" IPS FHD 100Hz Monitor White",9500,9000,9770,-500,-5.26,https://www.startech.com.bd/pc-power-pcgm-king22-monitor-white
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,51127,"Dahua DHI-LM22-A201YFW 21.5"" IPS Full HD 100Hz Monitor",8899,8450,9660,-449,-5.05,https://www.startech.com.bd/dahua-dhi-lm22-a201yfw-21-ips-fhd-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,35790,"Hikvision DS-D5022F2-CBD 21.5"" 100Hz Full HD IPS Monitor",8499,8199,9220,-300,-3.53,https://www.startech.com.bd/hikvision-ds-d5022f2-cbd-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,32169,"Dahua DHI-LM22-C201P 21.5"" FHD IPS 100Hz Monitor (Silver)",9299,8899,10530,-400,-4.3,https://www.startech.com.bd/dahua-dhi-lm22-c201p-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,36011,Acer K202Q BI 19.5 Inch HD+ Monitor,8299,8100,8680,-199,-2.4,https://www.startech.com.bd/acer-k202qbi-19-5-inch-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,47696,"Hikvision DS-D5022F2-6P2 21.5"" 100Hz FHD IPS Monitor White",9100,8499,9330,-601,-6.6,https://www.startech.com.bd/hikvision-ds-d5022f2-6p2-monitor-white
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,52507,"Lenovo L22-42 21.5"" 100Hz FHD IPS Monitor",10800,10299,11390,-501,-4.64,https://www.startech.com.bd/lenovo-l22-42-21-5-inch-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,46011,"Lenovo L22-4e 21.5"" 100Hz FHD IPS Monitor",10299,9999,11390,-300,-2.91,https://www.startech.com.bd/lenovo-l22-4e-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,50886,"MSI PRO MP225 E12VL 22"" 120hz FHD VA Business Monitor",10300,9899,10740,-401,-3.89,https://www.startech.com.bd/msi-pro-mp225-e12vl-22-inch-fhd-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,45956,"ViewSonic VA221A-H 22"" 120Hz 1ms IPS FHD Monitor",10999,10599,11610,-400,-3.64,https://www.startech.com.bd/viewsonic-va221a-h-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,52908,"GEESUU BAFANG M238L1F 23.8"" 144Hz FHD IPS Monitor",11550,10999,12700,-551,-4.77,https://www.startech.com.bd/geesuu-bafang-23-8-inch-144hz-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,46836,"Dahua DHI-LM24-A221Y 23.8"" 144Hz FHD IPS Monitor",11799,10899,13350,-900,-7.63,https://www.startech.com.bd/dahua-dhi-lm24-a221y-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,48874,"GEESUU CloudWing M238L1F 23.8"" 100Hz FHD VA Monitor",10499,10399,11900,-100,-0.95,https://www.startech.com.bd/geesuu-cloudwing-m238l1f-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,48880,"GEESUU CloudWing M238L1F 23.8"" 144Hz FHD VA Monitor",9900,9700,12500,-200,-2.02,https://www.startech.com.bd/geesuu-cloudwing-m238l1f-144hz-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,44847,"Aiwa MF2419-V 24"" 100Hz FHD IPS Monitor",9999,9700,11700,-299,-2.99,https://www.startech.com.bd/aiwa-mf2419-v-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,52514,"Dahua DHI-PM16-F201PD 15.6"" FHD IPS Portable Monitor",11999,11799,13000,-200,-1.67,https://www.startech.com.bd/dahua-dhi-pm16-f201pd-portable-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,53614,"Xiaomi Redmi A24 23.8"" 144Hz FHD IPS Gaming Monitor",11499,11200,13750,-299,-2.6,https://www.startech.com.bd/xiaomi-redmi-a24-23-8-inch-144hz-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,47930,"BenQ GW2291 21.5"" 100Hz FHD IPS Monitor",11299,10499,11720,-800,-7.08,https://www.startech.com.bd/benq-gw2291-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,33003,"Acer SA222Q Ultra Slim 21.5"" 100Hz IPS FHD Monitor",11199,10999,12600,-200,-1.79,https://www.startech.com.bd/acer-sa222q-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,35171,"ASUS VZ24EHF 23.8"" 100Hz FHD Eye Care Gaming Monitor",11999,11500,13200,-499,-4.16,https://www.startech.com.bd/asus-vz24ehf-eye-care-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,39810,"Samsung LS22D300GAW 21.5"" 100Hz FHD IPS Monitor",11700,10999,12150,-701,-5.99,https://www.startech.com.bd/samsung-ls22d300gaw-21-5-inch-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,43964,"Lenovo L24-4e 23.8"" 100Hz FHD IPS Monitor",12399,11999,13350,-400,-3.23,https://www.startech.com.bd/lenovo-l24-4e-fhd-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,54240,ASUS VY249HG2 23.8 inch 144Hz FHD IPS Eye Care Gaming Monitor,12999,12299,13560,-700,-5.39,https://www.startech.com.bd/asus-vy249hg2-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,39599,ASUS VY249HGR 23.8 inch 120Hz FHD IPS Eye Care Gaming Monitor,12000,11700,13020,-300,-2.5,https://www.startech.com.bd/asus-vy249hgr-23-8-inch-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,47910,"Arzopa A1 Gamut Slim 14"" FHD IPS Portable Monitor",11699,11300,12700,-399,-3.41,https://www.startech.com.bd/arzopa-a1-gamut-slim-portable-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,48094,"GEESUU LiuHe M156L1F 15.6"" FHD IPS Portable Monitor",12599,11999,13800,-600,-4.76,https://www.startech.com.bd/geesuu-liuhe-m156l1f-portable-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,43112,"HP Series 3 Pro 322pe 21.45"" 100Hz FHD IPS Monitor",11299,10200,11830,-1099,-9.73,https://www.startech.com.bd/hp-series-3-pro-322pe-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,52679,"LG 24U411B-B 24"" FHD 144Hz IPS Monitor",14499,13999,15300,-500,-3.45,https://www.startech.com.bd/lg-24u411b-b-24-inch-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,17428,"HP M22f 22"" FHD IPS Monitor",14999,14000,15730,-999,-6.66,https://www.startech.com.bd/hp-m22f-22-inch-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,45391,"PC Power PCM24FRX 24"" FHD 120Hz IPS Monitor",14500,14000,15950,-500,-3.45,https://www.startech.com.bd/pc-power-pcm24frx-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,52912,"Dahua DHI-LM27-B221W 27"" FHD 144Hz IPS Gaming Monitor White",14999,13899,16500,-1100,-7.33,https://www.startech.com.bd/dahua-dhi-lm27-b221w-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,48099,"ThundeRobot ZF27F144-BD 27"" 144Hz FHD Fast IPS Gaming Monitor",14499,13999,16500,-500,-3.45,https://www.startech.com.bd/thunderobot-zf27f144-bd-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,40779,"Dell S2425H 23.8"" IPS 100Hz FHD Monitor",15199,14699,16490,-500,-3.29,https://www.startech.com.bd/dell-s2425h-100hz-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,47800,"Gigabyte GS25F14 24.5"" 144Hz FHD SS IPS Gaming Monitor",13900,12999,14540,-901,-6.48,https://www.startech.com.bd/gigabyte-gs25f14-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,52524,"Arzopa A1 Pro 15.6"" FHD IPS Portable Monitor",13600,13400,14970,-200,-1.47,https://www.startech.com.bd/arzopa-a1-pro-portable-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,46861,"Dell SE2425HM 24"" 100Hz FHD IPS Monitor",14800,14499,15950,-301,-2.03,https://www.startech.com.bd/dell-se2425hm-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,50924,"Xiaomi Redmi X27A 27"" 120Hz FHD IPS Gaming Monitor",15000,14999,16280,-1,-0.01,https://www.startech.com.bd/xiaomi-redmi-x27a-27-inch-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,51072,"Xiaomi Redmi G25 24.5"" 300Hz IPS FHD Gaming Monitor",14499,13999,15730,-500,-3.45,https://www.startech.com.bd/xiaomi-redmi-g25-300hz-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,45036,"Xiaomi Redmi G27 27"" 200 Hz FHD IPS Gaming Monitor",16499,16200,17900,-299,-1.81,https://www.startech.com.bd/xiaomi-redmi-g27-27-inch-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,46507,"Xiaomi Redmi A27Q 2026 27"" 2K 120Hz IPS Monitor",17390,17100,18880,-290,-1.67,https://www.startech.com.bd/xiaomi-redmi-a27q-2026-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,49769,"Lenovo Legion 24-10 23.8"" 240Hz FHD Gaming Monitor",16000,15499,16820,-501,-3.13,https://www.startech.com.bd/lenovo-legion-24-10-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,50954,"HP Series 5 524da 23.8"" 100Hz IPS FHD Monitor",17999,17499,18990,-500,-2.78,https://www.startech.com.bd/hp-series-5-524da-24-inch-100hz-ips-fhd-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,45461,"ASUS TUF Gaming VG249Q5R 24"" 200Hz FHD Fast IPS Gaming Monitor",20499,19999,21160,-500,-2.44,https://www.startech.com.bd/asus-tuf-gaming-vg249q5r-24-inch-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,44853,"Aiwa MD2734-K 27"" 240Hz FHD IPS Monitor",15999,15800,17930,-199,-1.24,https://www.startech.com.bd/aiwa-md2734-k-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,47040,"LG 27U411A-B 27"" FHD 120Hz IPS Monitor",21299,21200,23000,-99,-0.46,https://www.startech.com.bd/lg-27u411a-b-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,52887,"KOORUI E2721k 27"" 144Hz 2K QHD IPS Gaming Monitor",21999,20999,23220,-1000,-4.55,https://www.startech.com.bd/koorui-e2721k-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,38566,"BenQ GW2490T 23.8"" 100Hz FHD IPS Monitor",19999,19600,21700,-399,-2.0,https://www.startech.com.bd/benq-gw2490t-fhd-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,46851,"Acer Nitro VG270 X1 27"" FHD 200Hz IPS Gaming Monitor",20400,20199,22240,-201,-0.99,https://www.startech.com.bd/acer-nitro-vg270-x1-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,47075,"KOORUI E2721H 27"" 120Hz 1ms QHD IPS Monitor",21999,21499,24200,-500,-2.27,https://www.startech.com.bd/koorui-e2721h-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,48247,"Arzopa M1RC 27"" 180Hz 2K QHD IPS Gaming Monitor",21499,20999,23550,-500,-2.33,https://www.startech.com.bd/arzopa-m1rc-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,46013,"Lenovo Legion 25-10 24.5"" 320Hz FHD Gaming Monitor",20800,20500,22460,-300,-1.44,https://www.startech.com.bd/lenovo-legion-25-10-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,41527,"BenQ MOBIUZ EX251 24.5"" 220Hz FHD IPS Gaming Monitor",24499,21999,26040,-2500,-10.2,https://www.startech.com.bd/benq-mobiuz-ex251-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,41002,"LG UltraGear 24GS65F-B 24"" FHD IPS 180Hz Gaming Monitor",23000,21499,24630,-1501,-6.53,https://www.startech.com.bd/lg-ultragear-24gs65f-b-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,46582,"ASUS TUF Gaming VG279Q5R 27"" FHD 200Hz Fast IPS Gaming Monitor",25799,24999,27130,-800,-3.1,https://www.startech.com.bd/asus-tuf-gaming-vg279q5r-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,48458,"GIGABYTE GS27F2 27"" SS IPS 240Hz Gaming Monitor",26500,24999,28750,-1501,-5.66,https://www.startech.com.bd/gigabyte-gs27f2-27-ips-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,50471,"AOC 27G50Z 27"" 260Hz FHD Fast IPS Gaming Monitor",28000,18999,25098,-9001,-32.15,https://www.startech.com.bd/aoc-27g50z-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,44650,"Viewsonic VA2708-2K-MHD 27"" 2K QHD 100Hz IPS Monitor",22799,22400,23870,-399,-1.75,https://www.startech.com.bd/viewsonic-va2708-2k-mhd-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,47599,"AOC C27G4H2 27"" 200Hz VA FHD Curved Gaming Monitor",26999,25999,29000,-1000,-3.7,https://www.startech.com.bd/aoc-c27g4h2-27-inch-curved-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,25597,"Acer EB321HQ Abi 31.5"" IPS Widescreen LCD Monitor",28000,27000,28750,-1000,-3.57,https://www.startech.com.bd/acer-eb321hq-abi-ips-lcd-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,53567,"Xiaomi Redmi G27Q 27"" 320Hz 2K QHD IPS Gaming Monitor",27499,26999,29500,-500,-1.82,https://www.startech.com.bd/xiaomi-redmi-g27q-27-inch-320hz-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,46611,"Corsair XENEON EDGE 14.5"" LCD Touchscreen Display",28000,27800,30060,-200,-0.71,https://www.startech.com.bd/corsair-xeneon-edge-touchscreen
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,53053,"ThundeRobot Thor ZQ27F210L-BD 27"" 210Hz QHD Fast IPS Gaming Monitor",25900,25400,28400,-500,-1.93,https://www.startech.com.bd/thunderobot-thor-zq27f210l-bd-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,50472,"AOC 25G4K 24.5"" 420Hz FHD Fast IPS Gaming Monitor",26999,25999,33500,-1000,-3.7,https://www.startech.com.bd/aoc-25g4k-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,50476,"AOC Q25G4S 24.5"" 320Hz 2K QHD Fast IPS Gaming Monitor",32900,29999,36200,-2901,-8.82,https://www.startech.com.bd/aoc-q25g4s-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,53432,"Gigabyte G27Q20 27"" 2K QHD 210Hz IPS Gaming Monitor",32999,31499,34720,-1500,-4.55,https://www.startech.com.bd/gigabyte-g27q20-27-inch-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,25790,"ViewSonic VA3209-2K-MHD 32"" IPS 2K QHD Monitor",34300,33999,37044,-301,-0.88,https://www.startech.com.bd/viewsonic-va3209-2k-mhd-32-inch-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,41357,"Dahua DHI-LM30-E330CW 30"" 200Hz WFHD Curved Gaming Monitor",37499,36499,40690,-1000,-2.67,https://www.startech.com.bd/dahua-dhi-lm30-e330cw-curved-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,50058,"Arzopa E1 15.6"" FHD IPS Dual Screen Portable Monitor",28799,28500,31470,-299,-1.04,https://www.startech.com.bd/arzopa-e1-portable-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,50207,"Acer Vero CB272K 27"" 4K UHD IPS Monitor",37900,37000,41500,-900,-2.37,https://www.startech.com.bd/acer-vero-cb272k-4k-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,47872,"Asus ROG Strix XG27ACMES 27"" 2K QHD 255Hz Fast IPS Gaming Monitor",38999,36999,40580,-2000,-5.13,https://www.startech.com.bd/asus-rog-strix-xg27acmes-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,32808,"Samsung ODYSSEY G5 LS32CG550EWX 32"" 165Hz QHD Curved Gaming Monitor",47000,44500,51700,-2500,-5.32,https://www.startech.com.bd/samsung-odyssey-g5-32-inch-curved-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,44595,"Dahua DHI-LM34-E330CA 34"" WQHD 200hz Curved Gaming Monitor",46999,44999,50450,-2000,-4.26,https://www.startech.com.bd/dahua-dhi-lm34-e330ca-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,38275,"Asus ROG Strix XG27ACG 27"" 180Hz Fast IPS WQHD Gaming Monitor",46499,45499,49910,-1000,-2.15,https://www.startech.com.bd/asus-rog-strix-xg27acg-180hz-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,49649,"Lenovo Legion R32qc-30 31.5"" 180Hz 2K QHD VA Curved Gaming Monitor",42500,41999,47200,-501,-1.18,https://www.startech.com.bd/lenovo-legion-r32qc-30-curved-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,46255,"BenQ PD2706QN 27"" QHD IPS 100Hz Monitor",49000,46500,50450,-2500,-5.1,https://www.startech.com.bd/benq-pd2706qn-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,39276,"BenQ RD240Q 24.1"" 60Hz WQXGA IPS Type-C Programming Monitor",53999,53500,61050,-499,-0.92,https://www.startech.com.bd/benq-rd240q-wqxga-type-c-programming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,49811,"Titan Army P276MV 27"" 4K QHD 160Hz Dual Mode QD Mini LED Gaming Monitor",55000,53000,61600,-2000,-3.64,https://www.startech.com.bd/titan-army-p276mv-4k-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,43508,"MSI MAG 275UPD E14 27"" 288Hz Dual Mode 4K UHD Gaming Monitor",55199,54999,57940,-200,-0.36,https://www.startech.com.bd/msi-mag-275upd-e14-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,44901,"Asus ProArt Display PA279CV 27"" 4K UHD IPS Professional Monitor",62900,62500,63360,-400,-0.64,https://www.startech.com.bd/asus-proart-display-pa279cv-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,43510,"MSI Modern MD272UPSW 27"" 60Hz 4K UHD Smart Monitor",60800,60499,63260,-301,-0.5,https://www.startech.com.bd/msi-modern-md272upsw-4k-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,46257,"BenQ PD2706U 27"" 4K IPS 60Hz Monitor",63499,62000,68360,-1499,-2.36,https://www.startech.com.bd/benq-pd2706u-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,50288,"ASUS ProArt Display PA278CGRV 27"" 2K QHD 144Hz IPS Monitor",62000,61999,68140,-1,-0.0,https://www.startech.com.bd/asus-proart-display-pa278cgrv-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,50888,"HP P34hc G4 34"" WQHD Type-C Curved Monitor",70000,68999,75950,-1001,-1.43,https://www.startech.com.bd/hp-p34hc-g4-34-inch-curved-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,29969,"ASUS ProArt Display PA279CRV 27"" 4K HDR Monitor",80999,78999,87340,-2000,-2.47,https://www.startech.com.bd/asus-proart-display-pa279crv-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,50734,"MSI MAG 272QP QD-OLED X24 26.5"" 2K WQHD 240Hz 0.03ms Gaming Monitor",70000,67000,77000,-3000,-4.29,https://www.startech.com.bd/msi-mag-272qp-qd-oled-x24-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,45682,"MSI MPG 274URDFW E16M 27"" 320Hz 4K FHD Rapid IPS Dual Mode Gaming Monitor",83799,82999,95370,-800,-0.95,https://www.startech.com.bd/msi-mpg-274urdfw-e16m-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,35103,"BenQ PhotoVue SW272Q 27"" QHD IPS Monitor",110000,107999,119350,-2001,-1.82,https://www.startech.com.bd/benq-photovue-sw272q-27-inch-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,42469,ASUS ProArt Display PA329CRV 32-inch 4K UHD Professional Monitor,108000,106999,117180,-1001,-0.93,https://www.startech.com.bd/asus-proart-display-pa329crv-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,45473,"ASUS ProArt Display PA27JCV 27"" 5K Professional Monitor",117499,115999,126400,-1500,-1.28,https://www.startech.com.bd/asus-proart-display-pa27jcv-27-inch-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,51128,"Samsung Odyssey OLED G6 G60SF 27"" 2K QHD 500Hz Gaming Monitor",147500,146500,160040,-1000,-0.68,https://www.startech.com.bd/samsung-odyssey-oled-g6-g60sf-27-inch-2k-500hz-gaming-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,43557,"MSI MPG 272URX QD-OLED 27"" 240Hz UHD 4K Gaming Monitor",157000,156500,178000,-500,-0.32,https://www.startech.com.bd/msi-mpg-272urx-qd-oled-27-inch-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,40655,"MSI MPG 491CQPX QD-OLED 49"" DQHD 240Hz Curved Gaming Monitor",194000,192000,207240,-2000,-1.03,https://www.startech.com.bd/msi-mpg-491cqpx-qd-oled-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,46508,"Dahua DHI-LM27-A221Y 27"" FHD 144Hz 1ms IPS Gaming Monitor",15500,14999,17000,-501,-3.23,https://www.startech.com.bd/dahua-dhi-lm27-a221y-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,46339,"BenQ DesignVue PD2706UA 27"" 4K Type-C Designer Monitor",66799,63499,71390,-3300,-4.94,https://www.startech.com.bd/benq-designvue-pd2706ua-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,40258,"BenQ MA270U 27"" 4K UHD IPS Monitor for MacBook",68000,66499,72150,-1501,-2.21,https://www.startech.com.bd/benq-ma270u-4k-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,monitor,27334,BenQ PD3205U 32 inch 4K UHD sRGB HDR10 Type-C Designer Monitor,91000,83499,97650,-7501,-8.24,https://www.startech.com.bd/benq-pd3205u-32-inch-4k-uhd-monitor
+Sun 29 Nov 2026 05:09 AM Sunday,desktops,38993,Intel Core i7 14700K 14th Gen Gaming Desktop PC,217999,215000,236500,-2999,-1.38,https://www.startech.com.bd/intel-core-i7-14700k-14th-gen-gaming-desktop-pc
+Sun 29 Nov 2026 05:09 AM Sunday,desktops,39000,Intel Core Ultra 7 265K Gaming Desktop PC,286200,286000,314500,-200,-0.07,https://www.startech.com.bd/intel-core-ultra-7-265k-gaming-desktop-pc
