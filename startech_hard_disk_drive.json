@@ -1,11 +1,11 @@
 {
-  "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+  "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
   "category": "hard-disk-drive",
   "sorted_by": "model",
   "total_items": 113,
   "products": [
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "23092",
       "brand": "Seagate",
@@ -45,7 +45,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "4716",
       "brand": "Toshiba",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "410",
       "brand": "Toshiba",
@@ -125,7 +125,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "24969",
       "brand": "Toshiba",
@@ -165,7 +165,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "17195",
       "brand": "Seagate",
@@ -205,7 +205,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "2361",
       "brand": "Toshiba",
@@ -245,7 +245,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "17198",
       "brand": "Seagate",
@@ -285,7 +285,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "5972",
       "brand": "WESTERN DIGITAL",
@@ -322,7 +322,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "11094",
       "brand": "Seagate",
@@ -362,7 +362,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "6513",
       "brand": "Seagate",
@@ -402,7 +402,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "18485",
       "brand": "Seagate",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "8883",
       "brand": "Seagate",
@@ -480,15 +480,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "14262",
       "brand": "Seagate",
       "model": "Barracuda 2TB 7200RPM SATA 3.5-inch",
       "title": "Seagate Barracuda 2TB 7200RPM SATA 3.5-inch HDD",
-      "current_price": 19000,
+      "current_price": 18900,
       "regular_price": 20510,
-      "discount_bdt": 1510,
+      "discount_bdt": 1610,
       "stock_status": "In Stock",
       "specs": {
         "Hard Disk Capacity": "2TB",
@@ -501,10 +501,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/hdd/seagate/2tb-7200rpm/2tb-7200rpm-1-228x228.jpg",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "Fri 06 Nov 2026 12:49 PM Friday",
+      "last_changed": "2026-12-01",
       "previous_price": 19000,
-      "lowest_price": 19000,
-      "lowest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
+      "lowest_price": 18900,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 19000,
       "highest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
       "previous_stock_status": "In Stock",
@@ -515,11 +515,19 @@
           "regular_price": 20510,
           "stock_status": "In Stock",
           "event": "INITIAL"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 18900,
+          "regular_price": 20510,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "8884",
       "brand": "Seagate",
@@ -572,7 +580,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "12192",
       "brand": "Seagate",
@@ -612,7 +620,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "12191",
       "brand": "Seagate",
@@ -659,7 +667,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "45837",
       "brand": "Hikvision",
@@ -698,7 +706,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "17378",
       "brand": "Toshiba",
@@ -736,7 +744,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "39152",
       "brand": "Seagate",
@@ -774,7 +782,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "40404",
       "brand": "Seagate",
@@ -814,7 +822,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "32652",
       "brand": "Seagate",
@@ -852,7 +860,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "39151",
       "brand": "Seagate",
@@ -898,7 +906,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "18428",
       "brand": "Seagate",
@@ -937,7 +945,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "16282",
       "brand": "Seagate",
@@ -974,7 +982,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "18573",
       "brand": "Seagate",
@@ -1012,7 +1020,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "32750",
       "brand": "Seagate",
@@ -1052,7 +1060,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "26845",
       "brand": "Seagate",
@@ -1092,7 +1100,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "39148",
       "brand": "Seagate",
@@ -1131,7 +1139,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "18575",
       "brand": "Seagate",
@@ -1168,7 +1176,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "38385",
       "brand": "Seagate",
@@ -1208,7 +1216,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "49693",
       "brand": "Seagate",
@@ -1248,7 +1256,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "46181",
       "brand": "Seagate",
@@ -1288,7 +1296,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "39153",
       "brand": "Seagate",
@@ -1335,7 +1343,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "49747",
       "brand": "Seagate",
@@ -1375,7 +1383,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "13872",
       "brand": "Seagate",
@@ -1415,7 +1423,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "30624",
       "brand": "Seagate",
@@ -1455,7 +1463,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "32751",
       "brand": "Seagate",
@@ -1495,7 +1503,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "18486",
       "brand": "Seagate",
@@ -1534,7 +1542,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "35495",
       "brand": "Seagate",
@@ -1573,7 +1581,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "26844",
       "brand": "Seagate",
@@ -1620,7 +1628,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "11793",
       "brand": "Seagate",
@@ -1660,7 +1668,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "32748",
       "brand": "Seagate",
@@ -1700,7 +1708,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "16578",
       "brand": "Seagate",
@@ -1739,7 +1747,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "15952",
       "brand": "Seagate",
@@ -1776,7 +1784,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "21262",
       "brand": "Seagate",
@@ -1824,7 +1832,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "39155",
       "brand": "Seagate",
@@ -1864,7 +1872,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "32754",
       "brand": "Seagate",
@@ -1904,7 +1912,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "32756",
       "brand": "Seagate",
@@ -1943,7 +1951,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "16284",
       "brand": "Seagate",
@@ -1980,7 +1988,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "20407",
       "brand": "Seagate",
@@ -2017,7 +2025,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "35721",
       "brand": "Seagate",
@@ -2057,7 +2065,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "20405",
       "brand": "Seagate",
@@ -2094,7 +2102,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "14837",
       "brand": "Seagate",
@@ -2131,7 +2139,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "16285",
       "brand": "Seagate",
@@ -2168,7 +2176,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "32736",
       "brand": "Seagate",
@@ -2208,7 +2216,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "16297",
       "brand": "Toshiba",
@@ -2248,7 +2256,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "26557",
       "brand": "Toshiba",
@@ -2288,7 +2296,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "16400",
       "brand": "Toshiba",
@@ -2328,7 +2336,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "16402",
       "brand": "Toshiba",
@@ -2368,7 +2376,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "16405",
       "brand": "Toshiba",
@@ -2408,7 +2416,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "49458",
       "brand": "Toshiba",
@@ -2448,7 +2456,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "33845",
       "brand": "Toshiba",
@@ -2488,7 +2496,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "45785",
       "brand": "Toshiba",
@@ -2528,7 +2536,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "47000",
       "brand": "Toshiba",
@@ -2568,7 +2576,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "46304",
       "brand": "Toshiba",
@@ -2608,7 +2616,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "47339",
       "brand": "Toshiba",
@@ -2648,7 +2656,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "49462",
       "brand": "Toshiba",
@@ -2688,15 +2696,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "51721",
       "brand": "Toshiba",
       "model": "N300 4TB 3.5 Inch SATA 7200RPM",
       "title": "Toshiba N300 4TB 3.5 Inch SATA 7200RPM NAS Hard Disk Drive",
-      "current_price": 35000,
+      "current_price": 34300,
       "regular_price": 39000,
-      "discount_bdt": 4000,
+      "discount_bdt": 4700,
       "stock_status": "In Stock",
       "specs": {
         "Capacity": "4TB",
@@ -2709,10 +2717,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/hdd/toshiba/n300-4tb/n300-4tb-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "Fri 06 Nov 2026 12:49 PM Friday",
+      "last_changed": "2026-12-01",
       "previous_price": 35000,
-      "lowest_price": 35000,
-      "lowest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
+      "lowest_price": 34300,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 35000,
       "highest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
       "previous_stock_status": "In Stock",
@@ -2723,11 +2731,19 @@
           "regular_price": 39000,
           "stock_status": "In Stock",
           "event": "INITIAL"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 34300,
+          "regular_price": 39000,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "49463",
       "brand": "Toshiba",
@@ -2767,7 +2783,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "14935",
       "brand": "Toshiba",
@@ -2807,7 +2823,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "14343",
       "brand": "Toshiba",
@@ -2847,7 +2863,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "25774",
       "brand": "Toshiba",
@@ -2887,7 +2903,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "14268",
       "brand": "Toshiba",
@@ -2926,7 +2942,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "22840",
       "brand": "Toshiba",
@@ -2966,7 +2982,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "55009",
       "brand": "WESTERN DIGITAL",
@@ -3006,7 +3022,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "55011",
       "brand": "WESTERN DIGITAL",
@@ -3046,7 +3062,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "14356",
       "brand": "Toshiba",
@@ -3085,7 +3101,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "20386",
       "brand": "Toshiba",
@@ -3125,7 +3141,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "18580",
       "brand": "Toshiba",
@@ -3180,15 +3196,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "50298",
       "brand": "Toshiba",
       "model": "S300 2TB 5400RPM 3.5\"",
       "title": "Toshiba S300 2TB 5400RPM 3.5\" Surveillance Hard Drive (2 Years Warranty)",
-      "current_price": 17000,
+      "current_price": 16999,
       "regular_price": 18450,
-      "discount_bdt": 1450,
+      "discount_bdt": 1451,
       "stock_status": "In Stock",
       "specs": {
         "Form factor": "3.5-inch",
@@ -3201,8 +3217,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/hdd/toshiba/s300/s300-2tb-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "2026-11-26",
-      "previous_price": 15399,
+      "last_changed": "2026-12-01",
+      "previous_price": 17000,
       "lowest_price": 15399,
       "lowest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
       "highest_price": 17000,
@@ -3231,11 +3247,19 @@
           "regular_price": 18450,
           "stock_status": "In Stock",
           "event": "RESTOCKED+PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 16999,
+          "regular_price": 18450,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "48809",
       "brand": "Toshiba",
@@ -3282,7 +3306,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "51719",
       "brand": "Toshiba",
@@ -3322,7 +3346,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "54792",
       "brand": "Toshiba",
@@ -3362,15 +3386,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "53603",
       "brand": "Toshiba",
       "model": "S300 AI 16TB 3.5\"",
       "title": "Toshiba S300 AI 16TB 3.5\" Surveillance Hard Drive",
-      "current_price": 110000,
+      "current_price": 109900,
       "regular_price": 121000,
-      "discount_bdt": 11000,
+      "discount_bdt": 11100,
       "stock_status": "In Stock",
       "specs": {
         "Capacity": "16TB",
@@ -3383,8 +3407,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/hdd/toshiba/s300-ai-16tb/s300-ai-16tb-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "2026-11-23",
-      "previous_price": 97499,
+      "last_changed": "2026-12-01",
+      "previous_price": 110000,
       "lowest_price": 97499,
       "lowest_price_date": "2026-11-12",
       "highest_price": 110000,
@@ -3413,11 +3437,19 @@
           "regular_price": 121000,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 109900,
+          "regular_price": 121000,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "53968",
       "brand": "Toshiba",
@@ -3464,7 +3496,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "22839",
       "brand": "Toshiba",
@@ -3504,7 +3536,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "51011",
       "brand": "Toshiba",
@@ -3544,7 +3576,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "22838",
       "brand": "Toshiba",
@@ -3584,7 +3616,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "20861",
       "brand": "Toshiba",
@@ -3632,7 +3664,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "9354",
       "brand": "Seagate",
@@ -3670,7 +3702,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "11102",
       "brand": "Seagate",
@@ -3710,7 +3742,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "9350",
       "brand": "Seagate",
@@ -3748,15 +3780,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "9351",
       "brand": "Seagate",
       "model": "SkyHawk 2TB 3.5\"",
       "title": "Seagate SkyHawk 2TB 3.5\" Surveillance Hard Drive",
-      "current_price": 17300,
+      "current_price": 16799,
       "regular_price": 18770,
-      "discount_bdt": 1470,
+      "discount_bdt": 1971,
       "stock_status": "In Stock",
       "specs": {
         "RPM Class": "5400",
@@ -3767,8 +3799,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/hdd/seagate/skyhawk/2tb-228x228.jpg",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "2026-11-24",
-      "previous_price": 16799,
+      "last_changed": "2026-12-01",
+      "previous_price": 17300,
       "lowest_price": 16799,
       "lowest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
       "highest_price": 17300,
@@ -3789,11 +3821,19 @@
           "regular_price": 18770,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 16799,
+          "regular_price": 18770,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "26827",
       "brand": "Seagate",
@@ -3831,7 +3871,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "8890",
       "brand": "Seagate",
@@ -3869,7 +3909,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "35476",
       "brand": "Seagate",
@@ -3915,7 +3955,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "8891",
       "brand": "Seagate",
@@ -3953,7 +3993,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "26842",
       "brand": "Seagate",
@@ -3991,7 +4031,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "49751",
       "brand": "Seagate",
@@ -4007,7 +4047,7 @@
       },
       "specs_summary": "Capacity: 6TB Storage | Features: SATA III 6 Gb/s Interface, 256MB Cache | 600,000 Load/Unload Cycles | Designed for 24/7 Surveillance, Supports up to 64 HD Cameras",
       "url": "https://www.startech.com.bd/seagate-skyhawk-6tb-5400-rpm-hdd",
-      "image_url": "https://www.startech.com.bd/image/cache/catalog/hdd/seagate/skyhawk-4tb-5900rpm/skyhawk-4tb-01-228x228.webp",
+      "image_url": "https://www.startech.com.bd/image/cache/catalog/hdd/seagate/skyhawk-6tb/skyhawk-6tb-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
       "last_changed": "Fri 06 Nov 2026 12:49 PM Friday",
@@ -4028,7 +4068,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "43711",
       "brand": "Seagate",
@@ -4074,7 +4114,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "9353",
       "brand": "Seagate",
@@ -4112,7 +4152,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "17201",
       "brand": "Seagate",
@@ -4152,7 +4192,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "26843",
       "brand": "Seagate",
@@ -4191,7 +4231,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "35021",
       "brand": "Seagate",
@@ -4230,7 +4270,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "49739",
       "brand": "Seagate",
@@ -4269,7 +4309,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "49741",
       "brand": "Seagate",
@@ -4308,7 +4348,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "35499",
       "brand": "Seagate",
@@ -4355,7 +4395,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "17192",
       "brand": "Seagate",
@@ -4393,7 +4433,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "16290",
       "brand": "Toshiba",
@@ -4433,7 +4473,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "38200",
       "brand": "Toshiba",
@@ -4473,7 +4513,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "51716",
       "brand": "Toshiba",
@@ -4513,7 +4553,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "17722",
       "brand": "Toshiba",
@@ -4549,7 +4589,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "hard-disk-drive",
       "product_id": "28992",
       "brand": "Toshiba",

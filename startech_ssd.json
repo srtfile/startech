@@ -1,11 +1,11 @@
 {
-  "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+  "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
   "category": "ssd",
   "sorted_by": "model",
-  "total_items": 414,
+  "total_items": 415,
   "products": [
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32198",
       "brand": "Transcend",
@@ -42,15 +42,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "22098",
       "brand": "Transcend",
       "model": "110Q 500GB",
       "title": "Transcend 110Q 500GB NVMe M.2 2280 PCle SSD",
-      "current_price": 13800,
+      "current_price": 13700,
       "regular_price": 15080,
-      "discount_bdt": 1280,
+      "discount_bdt": 1380,
       "stock_status": "In Stock",
       "specs": {
         "Features": "Type - M.2 2280 | Interface - NVMe PCIe Gen3 x4 | Storage (GB/TB) - 500GB | Random Read IOPS - Up to 90,000"
@@ -60,10 +60,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/transcend/transcend-110q/transcend-110q-01-228x228.jpg",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 13800,
-      "lowest_price": 13800,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 13700,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 13800,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -75,11 +75,19 @@
           "regular_price": 15080,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 13700,
+          "regular_price": 15080,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "11052",
       "brand": "Transcend",
@@ -116,7 +124,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "10757",
       "brand": "Transcend",
@@ -155,7 +163,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "10330",
       "brand": "Transcend",
@@ -192,7 +200,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "25699",
       "brand": "Transcend",
@@ -230,7 +238,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "11053",
       "brand": "Transcend",
@@ -267,7 +275,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32203",
       "brand": "Transcend",
@@ -307,7 +315,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "17443",
       "brand": "Transcend",
@@ -347,7 +355,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32201",
       "brand": "Transcend",
@@ -387,7 +395,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32204",
       "brand": "Transcend",
@@ -427,7 +435,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "30309",
       "brand": "Transcend",
@@ -467,7 +475,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32206",
       "brand": "Transcend",
@@ -507,7 +515,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "30313",
       "brand": "Transcend",
@@ -547,7 +555,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "9913",
       "brand": "Transcend",
@@ -584,7 +592,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "19810",
       "brand": "Kingston",
@@ -621,7 +629,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "11850",
       "brand": "Transcend",
@@ -661,7 +669,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "9941",
       "brand": "Transcend",
@@ -700,7 +708,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "49780",
       "brand": "Transcend",
@@ -740,7 +748,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "12348",
       "brand": "Transcend",
@@ -780,7 +788,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "24680",
       "brand": "Transcend",
@@ -820,7 +828,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "24678",
       "brand": "Transcend",
@@ -860,7 +868,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "24698",
       "brand": "Transcend",
@@ -900,15 +908,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "24679",
       "brand": "Transcend",
       "model": "225S 500GB",
       "title": "Transcend 225S 500GB 2.5 Inch SATA III SSD",
-      "current_price": 13900,
+      "current_price": 13800,
       "regular_price": 15080,
-      "discount_bdt": 1180,
+      "discount_bdt": 1280,
       "stock_status": "In Stock",
       "specs": {
         "Capacity": "500GB",
@@ -921,10 +929,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/transcend/225s-500gb/225s-500gb-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 13900,
-      "lowest_price": 13900,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 13800,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 13900,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -936,11 +944,19 @@
           "regular_price": 15080,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 13800,
+          "regular_price": 15080,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "10535",
       "brand": "Transcend",
@@ -979,7 +995,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "10452",
       "brand": "Transcend",
@@ -1018,7 +1034,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32200",
       "brand": "Transcend",
@@ -1058,7 +1074,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "24700",
       "brand": "Transcend",
@@ -1098,7 +1114,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "10534",
       "brand": "Transcend",
@@ -1137,7 +1153,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32215",
       "brand": "Transcend",
@@ -1177,7 +1193,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32217",
       "brand": "Transcend",
@@ -1217,7 +1233,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32221",
       "brand": "Transcend",
@@ -1257,7 +1273,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32220",
       "brand": "Transcend",
@@ -1297,7 +1313,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32219",
       "brand": "Transcend",
@@ -1337,7 +1353,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32222",
       "brand": "Transcend",
@@ -1377,7 +1393,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32232",
       "brand": "Transcend",
@@ -1417,7 +1433,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32234",
       "brand": "Transcend",
@@ -1457,7 +1473,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32235",
       "brand": "Transcend",
@@ -1497,7 +1513,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "24773",
       "brand": "Transcend",
@@ -1537,7 +1553,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "24774",
       "brand": "Transcend",
@@ -1577,7 +1593,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32239",
       "brand": "Transcend",
@@ -1617,7 +1633,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "49781",
       "brand": "Transcend",
@@ -1657,7 +1673,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "9914",
       "brand": "Transcend",
@@ -1695,7 +1711,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "9937",
       "brand": "Transcend",
@@ -1732,7 +1748,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "10530",
       "brand": "Transcend",
@@ -1769,7 +1785,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "10533",
       "brand": "Transcend",
@@ -1806,7 +1822,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "18838",
       "brand": "Transcend",
@@ -1846,7 +1862,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "24703",
       "brand": "Transcend",
@@ -1886,7 +1902,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32194",
       "brand": "Transcend",
@@ -1926,7 +1942,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "9932",
       "brand": "Transcend",
@@ -1963,7 +1979,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "9933",
       "brand": "Transcend",
@@ -2000,7 +2016,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "19812",
       "brand": "Kingston",
@@ -2037,7 +2053,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "10537",
       "brand": "Transcend",
@@ -2076,7 +2092,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "10208",
       "brand": "Transcend",
@@ -2116,7 +2132,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "10104",
       "brand": "Transcend",
@@ -2153,7 +2169,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "10012",
       "brand": "Transcend",
@@ -2193,7 +2209,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "11218",
       "brand": "Transcend",
@@ -2233,7 +2249,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "24701",
       "brand": "Transcend",
@@ -2273,7 +2289,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "9946",
       "brand": "Transcend",
@@ -2311,7 +2327,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "9945",
       "brand": "Transcend",
@@ -2349,7 +2365,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "10558",
       "brand": "Transcend",
@@ -2387,7 +2403,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "11221",
       "brand": "Transcend",
@@ -2427,7 +2443,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "12349",
       "brand": "Transcend",
@@ -2467,7 +2483,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "12351",
       "brand": "Transcend",
@@ -2507,7 +2523,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "12098",
       "brand": "Transcend",
@@ -2544,7 +2560,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "19820",
       "brand": "Kingston",
@@ -2581,7 +2597,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "19815",
       "brand": "Kingston",
@@ -2618,7 +2634,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "19816",
       "brand": "Kingston",
@@ -2655,7 +2671,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "19821",
       "brand": "Kingston",
@@ -2692,7 +2708,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "19823",
       "brand": "Kingston",
@@ -2729,7 +2745,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "19825",
       "brand": "Kingston",
@@ -2766,7 +2782,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "50714",
       "brand": "TwinMOS",
@@ -2806,7 +2822,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "27113",
       "brand": "TwinMOS",
@@ -2846,7 +2862,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "27110",
       "brand": "TwinMOS",
@@ -2886,7 +2902,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "27112",
       "brand": "TwinMOS",
@@ -2926,7 +2942,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "39136",
       "brand": "Seagate",
@@ -2966,7 +2982,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "39138",
       "brand": "Seagate",
@@ -3006,7 +3022,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "37787",
       "brand": "Seagate",
@@ -3046,7 +3062,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32620",
       "brand": "Seagate",
@@ -3086,7 +3102,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "35442",
       "brand": "Seagate",
@@ -3126,7 +3142,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32616",
       "brand": "Seagate",
@@ -3166,7 +3182,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "11592",
       "brand": "Western Digital",
@@ -3205,7 +3221,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "16276",
       "brand": "Western Digital",
@@ -3245,7 +3261,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "26886",
       "brand": "Western Digital",
@@ -3285,7 +3301,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "25949",
       "brand": "Western Digital",
@@ -3325,7 +3341,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "36004",
       "brand": "Western Digital",
@@ -3365,7 +3381,47 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
+      "category": "ssd",
+      "product_id": "55019",
+      "brand": "WESTERN DIGITAL",
+      "model": "Black SN850X 1TB",
+      "title": "Western Digital Black SN850X 1TB PCIe Gen4 NVMe M.2 SSD",
+      "current_price": 21500,
+      "regular_price": 23600,
+      "discount_bdt": 2100,
+      "stock_status": "In Stock",
+      "specs": {
+        "Interface": "PCIe Gen 4.0 x4",
+        "Sequential Read": "Up to 7300MB/s",
+        "Sequential Write": "Up to 6600MB/s",
+        "Features": "Form Factor M.2 2280"
+      },
+      "specs_summary": "Interface: PCIe Gen 4.0 x4 | Sequential Read: Up to 7300MB/s | Sequential Write: Up to 6600MB/s | Features: Form Factor M.2 2280",
+      "url": "https://www.startech.com.bd/western-digital-black-sn850x-1tb-ssd",
+      "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/western-digital/sn850x-1tb/sn850x-1tb-01-228x228.webp",
+      "detail_fetched": true,
+      "first_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
+      "previous_price": 21500,
+      "lowest_price": 21500,
+      "lowest_price_date": "2026-12-01",
+      "highest_price": 21500,
+      "highest_price_date": "2026-12-01",
+      "previous_stock_status": "In Stock",
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 21500,
+          "regular_price": 23600,
+          "stock_status": "In Stock",
+          "event": "FIRST_SEEN"
+        }
+      ]
+    },
+    {
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "48551",
       "brand": "Western Digital",
@@ -3405,7 +3461,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "13346",
       "brand": "Western Digital",
@@ -3442,7 +3498,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "14584",
       "brand": "Western Digital",
@@ -3480,7 +3536,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "14240",
       "brand": "Western Digital",
@@ -3520,7 +3576,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "26866",
       "brand": "Western Digital",
@@ -3560,7 +3616,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "26885",
       "brand": "Western Digital",
@@ -3600,7 +3656,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "30197",
       "brand": "Dahua",
@@ -3640,7 +3696,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "37068",
       "brand": "Team",
@@ -3680,7 +3736,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "30770",
       "brand": "Colorful",
@@ -3720,7 +3776,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "30778",
       "brand": "Colorful",
@@ -3760,7 +3816,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "30773",
       "brand": "Colorful",
@@ -3800,7 +3856,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "30774",
       "brand": "Colorful",
@@ -3856,15 +3912,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "36812",
       "brand": "Colorful",
       "model": "CN600 PRO 1TB",
       "title": "Colorful CN600 PRO 1TB M.2 NVMe SSD",
-      "current_price": 16999,
+      "current_price": 18200,
       "regular_price": 20000,
-      "discount_bdt": 3001,
+      "discount_bdt": 1800,
       "stock_status": "In Stock",
       "specs": {
         "Capacity": "1TB",
@@ -3877,8 +3933,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/colorful/cn600-pro/cn600-pro-02-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-29",
-      "previous_price": 18200,
+      "last_changed": "2026-12-01",
+      "previous_price": 16999,
       "lowest_price": 16999,
       "lowest_price_date": "2026-11-29",
       "highest_price": 18200,
@@ -3908,19 +3964,27 @@
           "regular_price": 20000,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 18200,
+          "regular_price": 20000,
+          "stock_status": "In Stock",
+          "event": "PRICE_INCREASE"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "35770",
       "brand": "Colorful",
       "model": "CN600 PRO 256GB",
       "title": "Colorful CN600 PRO 256GB M.2 NVMe SSD",
-      "current_price": 5899,
+      "current_price": 5999,
       "regular_price": 6930,
-      "discount_bdt": 1031,
+      "discount_bdt": 931,
       "stock_status": "In Stock",
       "specs": {
         "Capacity": "256GB",
@@ -3933,8 +3997,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/colorful/cn600-pro/cn600-pro-02-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-29",
-      "previous_price": 6400,
+      "last_changed": "2026-12-01",
+      "previous_price": 5899,
       "lowest_price": 5899,
       "lowest_price_date": "2026-11-29",
       "highest_price": 6400,
@@ -3964,11 +4028,19 @@
           "regular_price": 6930,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 5999,
+          "regular_price": 6930,
+          "stock_status": "In Stock",
+          "event": "PRICE_INCREASE"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "30779",
       "brand": "Colorful",
@@ -4008,7 +4080,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "30776",
       "brand": "Colorful",
@@ -4064,7 +4136,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "30783",
       "brand": "Colorful",
@@ -4104,7 +4176,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "36744",
       "brand": "Colorful",
@@ -4160,7 +4232,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "30780",
       "brand": "Colorful",
@@ -4200,7 +4272,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "30782",
       "brand": "Colorful",
@@ -4240,7 +4312,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "52875",
       "brand": "Colorful",
@@ -4288,7 +4360,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "19156",
       "brand": "Team",
@@ -4326,7 +4398,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "14163",
       "brand": "Team",
@@ -4363,7 +4435,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "17947",
       "brand": "Team",
@@ -4409,7 +4481,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "17948",
       "brand": "Team",
@@ -4447,7 +4519,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "51016",
       "brand": "Team",
@@ -4495,7 +4567,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32212",
       "brand": "Transcend",
@@ -4534,7 +4606,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "22146",
       "brand": "Team",
@@ -4574,7 +4646,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "23730",
       "brand": "Team",
@@ -4614,7 +4686,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "22144",
       "brand": "Team",
@@ -4654,7 +4726,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32648",
       "brand": "Seagate",
@@ -4694,7 +4766,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32626",
       "brand": "Seagate",
@@ -4734,7 +4806,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "39143",
       "brand": "Seagate",
@@ -4774,7 +4846,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "39773",
       "brand": "Seagate",
@@ -4814,7 +4886,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "38486",
       "brand": "Kingston",
@@ -4854,7 +4926,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "38487",
       "brand": "Kingston",
@@ -4894,7 +4966,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "38488",
       "brand": "Kingston",
@@ -4934,7 +5006,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "38485",
       "brand": "Kingston",
@@ -4974,7 +5046,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "42697",
       "brand": "Kingston",
@@ -5014,7 +5086,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "42695",
       "brand": "Kingston",
@@ -5054,7 +5126,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "24156",
       "brand": "ROBOT",
@@ -5094,7 +5166,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "24157",
       "brand": "ROBOT",
@@ -5134,7 +5206,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "24154",
       "brand": "ROBOT",
@@ -5174,7 +5246,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "24155",
       "brand": "ROBOT",
@@ -5214,7 +5286,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "53441",
       "brand": "Memory Ghost",
@@ -5254,47 +5326,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
-      "category": "ssd",
-      "product_id": "53440",
-      "brand": "Memory Ghost",
-      "model": "Ghost ON1000X 1TB",
-      "title": "Memory Ghost ON1000X 1TB PCIe Gen4 M.2 NVMe SSD",
-      "current_price": 22500,
-      "regular_price": 24098,
-      "discount_bdt": 1598,
-      "stock_status": "In Stock",
-      "specs": {
-        "Capacity": "1TB, Form Factor M.2 2280",
-        "Interface": "NVMe PCIe Gen4.0x4",
-        "Read Speed": "Up to 7400MB/s",
-        "Write Speed": "Up to 6400MB/s"
-      },
-      "specs_summary": "Capacity: 1TB, Form Factor M.2 2280 | Interface: NVMe PCIe Gen4.0x4 | Read Speed: Up to 7400MB/s | Write Speed: Up to 6400MB/s",
-      "url": "https://www.startech.com.bd/memory-ghost-on1000x-1tb-gen4-ssd",
-      "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/memory-ghost/on1000x/on1000x-01-228x228.webp",
-      "detail_fetched": true,
-      "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
-      "previous_price": 22500,
-      "lowest_price": 22500,
-      "lowest_price_date": "2026-11-06",
-      "highest_price": 22500,
-      "highest_price_date": "2026-11-06",
-      "previous_stock_status": "In Stock",
-      "price_history": [
-        {
-          "date": "2026-11-06",
-          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
-          "price": 22500,
-          "regular_price": 24098,
-          "stock_status": "In Stock",
-          "event": "FIRST_SEEN"
-        }
-      ]
-    },
-    {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "53445",
       "brand": "Memory Ghost",
@@ -5333,7 +5365,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "53443",
       "brand": "Memory Ghost",
@@ -5373,47 +5405,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
-      "category": "ssd",
-      "product_id": "53444",
-      "brand": "Memory Ghost",
-      "model": "Ghost ON901 512GB",
-      "title": "Memory Ghost ON901 512GB PCIe Gen3 M.2 NVMe SSD",
-      "current_price": 9900,
-      "regular_price": 10980,
-      "discount_bdt": 1080,
-      "stock_status": "In Stock",
-      "specs": {
-        "Capacity": "512GB, Form Factor M.2 2280",
-        "Interface": "NVMe PCIe Gen3.0x4",
-        "Read Speed": "Up to 3400MB/s",
-        "Write Speed": "Up to 2800MB/s"
-      },
-      "specs_summary": "Capacity: 512GB, Form Factor M.2 2280 | Interface: NVMe PCIe Gen3.0x4 | Read Speed: Up to 3400MB/s | Write Speed: Up to 2800MB/s",
-      "url": "https://www.startech.com.bd/memory-ghost-on901-512gb-ssd",
-      "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/memory-ghost/on901/on901-01-228x228.webp",
-      "detail_fetched": true,
-      "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
-      "previous_price": 9900,
-      "lowest_price": 9900,
-      "lowest_price_date": "2026-11-06",
-      "highest_price": 9900,
-      "highest_price_date": "2026-11-06",
-      "previous_stock_status": "In Stock",
-      "price_history": [
-        {
-          "date": "2026-11-06",
-          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
-          "price": 9900,
-          "regular_price": 10980,
-          "stock_status": "In Stock",
-          "event": "FIRST_SEEN"
-        }
-      ]
-    },
-    {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "42084",
       "brand": "Western Digital",
@@ -5453,7 +5445,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "24005",
       "brand": "Western Digital",
@@ -5493,7 +5485,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "37233",
       "brand": "Western Digital",
@@ -5533,7 +5525,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "26748",
       "brand": "Western Digital",
@@ -5573,7 +5565,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "37232",
       "brand": "Western Digital",
@@ -5613,7 +5605,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "11156",
       "brand": "Team",
@@ -5652,7 +5644,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "11636",
       "brand": "Team",
@@ -5691,15 +5683,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "11635",
       "brand": "Team",
       "model": "GX2 2.5\"",
       "title": "TEAM GX2 2.5\" SATA 128GB SSD",
-      "current_price": 4050,
-      "regular_price": 4455,
-      "discount_bdt": 405,
+      "current_price": 3900,
+      "regular_price": 4230,
+      "discount_bdt": 330,
       "stock_status": "In Stock",
       "specs": {
         "Read": "Up to 500MB/s Max ; Write: 320MB/s",
@@ -5711,10 +5703,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/team/gx2/gx2-01-228x228.jpg",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-30",
-      "previous_price": 0,
-      "lowest_price": 4050,
-      "lowest_price_date": "2026-11-30",
+      "last_changed": "2026-12-01",
+      "previous_price": 4050,
+      "lowest_price": 3900,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 4050,
       "highest_price_date": "2026-11-30",
       "previous_stock_status": "Out Of Stock",
@@ -5734,11 +5726,19 @@
           "regular_price": 4455,
           "stock_status": "In Stock",
           "event": "RESTOCKED"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 3900,
+          "regular_price": 4230,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "11637",
       "brand": "Team",
@@ -5777,7 +5777,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "13333",
       "brand": "Team",
@@ -5816,7 +5816,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "15090",
       "brand": "Twinmos",
@@ -5855,7 +5855,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "15089",
       "brand": "TwinMOS",
@@ -5895,7 +5895,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "27065",
       "brand": "Twinmos",
@@ -5934,7 +5934,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "23361",
       "brand": "Kingston",
@@ -5974,7 +5974,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "23360",
       "brand": "Kingston",
@@ -6014,15 +6014,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "23355",
       "brand": "Kingston",
       "model": "KC3000 1TB",
       "title": "Kingston KC3000 1TB PCIe 4.0 NVMe M.2 SSD With DRAM Cache",
-      "current_price": 29900,
+      "current_price": 29499,
       "regular_price": 32550,
-      "discount_bdt": 2650,
+      "discount_bdt": 3051,
       "stock_status": "In Stock",
       "specs": {
         "Interface": "PCIe 4.0 NVMe",
@@ -6034,10 +6034,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/kingston/kc3000/kc3000-02-228x228.jpg",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 29900,
-      "lowest_price": 29900,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 29499,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 29900,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -6049,11 +6049,19 @@
           "regular_price": 32550,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 29499,
+          "regular_price": 32550,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "37537",
       "brand": "Kingston",
@@ -6092,15 +6100,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "40493",
       "brand": "Kingston",
       "model": "KC3000 4TB",
       "title": "Kingston KC3000 4TB PCIe 4.0 NVMe M.2 SSD",
-      "current_price": 93200,
+      "current_price": 92799,
       "regular_price": 101450,
-      "discount_bdt": 8250,
+      "discount_bdt": 8651,
       "stock_status": "In Stock",
       "specs": {
         "Interface": "PCIe 4.0 NVMe",
@@ -6112,8 +6120,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/kingston/kc3000/kc3000-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-15",
-      "previous_price": 92500,
+      "last_changed": "2026-12-01",
+      "previous_price": 93200,
       "lowest_price": 92500,
       "lowest_price_date": "2026-11-06",
       "highest_price": 93200,
@@ -6135,11 +6143,19 @@
           "regular_price": 101450,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 92799,
+          "regular_price": 101450,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "23354",
       "brand": "Kingston",
@@ -6178,7 +6194,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "41728",
       "brand": "AITC",
@@ -6218,7 +6234,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "41726",
       "brand": "AITC",
@@ -6258,7 +6274,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "41727",
       "brand": "AITC",
@@ -6306,7 +6322,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "41729",
       "brand": "AITC",
@@ -6346,7 +6362,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "41730",
       "brand": "AITC",
@@ -6386,7 +6402,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "41731",
       "brand": "AITC",
@@ -6426,7 +6442,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "46742",
       "brand": "AITC",
@@ -6474,7 +6490,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "46746",
       "brand": "AITC",
@@ -6514,7 +6530,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "46747",
       "brand": "AITC",
@@ -6554,15 +6570,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "41699",
       "brand": "AITC",
       "model": "KINGSMAN SK350 1TB 2.5\"",
       "title": "AITC KINGSMAN SK350 1TB 2.5\" SATA III SSD",
-      "current_price": 16200,
+      "current_price": 16100,
       "regular_price": 17900,
-      "discount_bdt": 1700,
+      "discount_bdt": 1800,
       "stock_status": "In Stock",
       "specs": {
         "Capacity": "1TB",
@@ -6575,10 +6591,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/aitc/kingsman-sk350-1tb/kingsman-sk350-1tb-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 16200,
-      "lowest_price": 16200,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 16100,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 16200,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -6590,11 +6606,19 @@
           "regular_price": 17900,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 16100,
+          "regular_price": 17900,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "41697",
       "brand": "AITC",
@@ -6634,15 +6658,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "41698",
       "brand": "AITC",
       "model": "KINGSMAN SK350 512GB 2.5\"",
       "title": "AITC KINGSMAN SK350 512GB 2.5\" SATA III SSD",
-      "current_price": 9200,
+      "current_price": 9100,
       "regular_price": 10120,
-      "discount_bdt": 920,
+      "discount_bdt": 1020,
       "stock_status": "In Stock",
       "specs": {
         "Capacity": "512GB",
@@ -6655,10 +6679,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/aitc/kingsman-sk350-512gb/kingsman-sk350-512gb-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 9200,
-      "lowest_price": 9200,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 9100,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 9200,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -6670,11 +6694,19 @@
           "regular_price": 10120,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 9100,
+          "regular_price": 10120,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "48429",
       "brand": "KingBank",
@@ -6714,7 +6746,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "48432",
       "brand": "KingBank",
@@ -6754,7 +6786,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "48759",
       "brand": "KingBank",
@@ -6794,7 +6826,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "48425",
       "brand": "KingBank",
@@ -6834,7 +6866,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "48427",
       "brand": "KingBank",
@@ -6874,7 +6906,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "50216",
       "brand": "BIOSTAR",
@@ -6913,7 +6945,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "34096",
       "brand": "OCPC",
@@ -6953,7 +6985,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "34098",
       "brand": "OCPC",
@@ -6993,7 +7025,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "34093",
       "brand": "OCPC",
@@ -7033,7 +7065,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43552",
       "brand": "OCPC",
@@ -7089,7 +7121,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43553",
       "brand": "OCPC",
@@ -7145,7 +7177,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "37806",
       "brand": "OCPC",
@@ -7201,7 +7233,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33356",
       "brand": "OCPC",
@@ -7238,7 +7270,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33360",
       "brand": "OCPC",
@@ -7291,7 +7323,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33357",
       "brand": "OCPC",
@@ -7344,7 +7376,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33359",
       "brand": "OCPC",
@@ -7397,7 +7429,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "38316",
       "brand": "MiPhi",
@@ -7437,7 +7469,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "38280",
       "brand": "MiPhi",
@@ -7492,15 +7524,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "38315",
       "brand": "MiPhi",
       "model": "MP100 512GB 2.5''",
       "title": "MiPhi MP100 512GB 2.5'' SATA III SSD",
-      "current_price": 7900,
+      "current_price": 7800,
       "regular_price": 8520,
-      "discount_bdt": 620,
+      "discount_bdt": 720,
       "stock_status": "In Stock",
       "specs": {
         "Capacity": "512GB",
@@ -7513,10 +7545,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/miphi/mp100/mp100-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-23",
-      "previous_price": 8400,
-      "lowest_price": 7900,
-      "lowest_price_date": "2026-11-23",
+      "last_changed": "2026-12-01",
+      "previous_price": 7900,
+      "lowest_price": 7800,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 8500,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -7544,11 +7576,19 @@
           "regular_price": 8520,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 7800,
+          "regular_price": 8520,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "38277",
       "brand": "MiPhi",
@@ -7604,7 +7644,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "38273",
       "brand": "MiPhi",
@@ -7660,7 +7700,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "38276",
       "brand": "MiPhi",
@@ -7708,7 +7748,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "11037",
       "brand": "Team",
@@ -7745,7 +7785,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "15648",
       "brand": "Team",
@@ -7782,7 +7822,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "11034",
       "brand": "Team",
@@ -7819,7 +7859,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "22133",
       "brand": "Team",
@@ -7859,7 +7899,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "11035",
       "brand": "Team",
@@ -7896,7 +7936,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "19535",
       "brand": "Team",
@@ -7944,7 +7984,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "19536",
       "brand": "Team",
@@ -7992,7 +8032,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "19533",
       "brand": "Team",
@@ -8032,7 +8072,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "13298",
       "brand": "Team",
@@ -8069,7 +8109,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "30272",
       "brand": "Team",
@@ -8109,7 +8149,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "30273",
       "brand": "Team",
@@ -8149,7 +8189,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "37512",
       "brand": "Team",
@@ -8189,7 +8229,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "30271",
       "brand": "Team",
@@ -8229,7 +8269,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "29515",
       "brand": "Team",
@@ -8269,7 +8309,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "26817",
       "brand": "Team",
@@ -8309,7 +8349,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "26820",
       "brand": "Team",
@@ -8357,7 +8397,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "34364",
       "brand": "Team",
@@ -8397,7 +8437,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "41402",
       "brand": "MiPhi",
@@ -8437,7 +8477,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "41397",
       "brand": "MiPhi",
@@ -8477,7 +8517,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "36386",
       "brand": "Corsair",
@@ -8517,7 +8557,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "38814",
       "brand": "Corsair",
@@ -8557,7 +8597,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "45068",
       "brand": "Corsair",
@@ -8597,7 +8637,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "45067",
       "brand": "Corsair",
@@ -8637,7 +8677,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "25545",
       "brand": "Corsair",
@@ -8677,7 +8717,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "34496",
       "brand": "Corsair",
@@ -8717,7 +8757,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "34490",
       "brand": "Corsair",
@@ -8757,7 +8797,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "45073",
       "brand": "Corsair",
@@ -8797,7 +8837,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "34500",
       "brand": "Corsair",
@@ -8837,7 +8877,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "45070",
       "brand": "Corsair",
@@ -8885,7 +8925,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "46364",
       "brand": "Corsair",
@@ -8925,7 +8965,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "46365",
       "brand": "Corsair",
@@ -8965,7 +9005,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "52678",
       "brand": "Corsair",
@@ -9013,7 +9053,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43704",
       "brand": "Corsair",
@@ -9061,7 +9101,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "51778",
       "brand": "Corsair",
@@ -9101,7 +9141,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "45119",
       "brand": "Corsair",
@@ -9141,7 +9181,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "47928",
       "brand": "Corsair",
@@ -9181,7 +9221,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "47929",
       "brand": "Corsair",
@@ -9221,7 +9261,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "38270",
       "brand": "MiPhi",
@@ -9269,7 +9309,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "38271",
       "brand": "MiPhi",
@@ -9309,7 +9349,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "38268",
       "brand": "MiPhi",
@@ -9349,7 +9389,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "15649",
       "brand": "Team",
@@ -9387,7 +9427,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "14161",
       "brand": "Team",
@@ -9424,7 +9464,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "14159",
       "brand": "Team",
@@ -9461,7 +9501,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "14160",
       "brand": "Team",
@@ -9498,7 +9538,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "16441",
       "brand": "Netac",
@@ -9538,7 +9578,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33188",
       "brand": "Netac",
@@ -9586,7 +9626,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "16439",
       "brand": "Netac",
@@ -9633,7 +9673,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33189",
       "brand": "Netac",
@@ -9673,7 +9713,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "16438",
       "brand": "Netac",
@@ -9721,7 +9761,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "16460",
       "brand": "Netac",
@@ -9776,7 +9816,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "16461",
       "brand": "Netac",
@@ -9816,7 +9856,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "16462",
       "brand": "Netac",
@@ -9864,7 +9904,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33181",
       "brand": "Netac",
@@ -9904,7 +9944,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33184",
       "brand": "Netac",
@@ -9952,7 +9992,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33182",
       "brand": "Netac",
@@ -9992,7 +10032,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33183",
       "brand": "Netac",
@@ -10040,7 +10080,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "25986",
       "brand": "Netac",
@@ -10080,7 +10120,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33197",
       "brand": "Netac",
@@ -10127,7 +10167,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "25987",
       "brand": "Netac",
@@ -10183,15 +10223,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "26784",
       "brand": "Netac",
       "model": "N600S 256GB",
       "title": "Netac N600S 256GB 2.5-inch SATA III SSD",
-      "current_price": 4990,
+      "current_price": 4600,
       "regular_price": 5489,
-      "discount_bdt": 499,
+      "discount_bdt": 889,
       "stock_status": "In Stock",
       "specs": {
         "Capacity": "256GB",
@@ -10204,10 +10244,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/netac/n600s-1tb/n600s-1tb-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-30",
-      "previous_price": 0,
-      "lowest_price": 4990,
-      "lowest_price_date": "2026-11-30",
+      "last_changed": "2026-12-01",
+      "previous_price": 4990,
+      "lowest_price": 4600,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 4990,
       "highest_price_date": "2026-11-30",
       "previous_stock_status": "Out Of Stock",
@@ -10227,11 +10267,19 @@
           "regular_price": 5489,
           "stock_status": "In Stock",
           "event": "RESTOCKED"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 4600,
+          "regular_price": 5489,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33195",
       "brand": "Netac",
@@ -10279,15 +10327,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33196",
       "brand": "Netac",
       "model": "N600S 512GB",
       "title": "Netac N600S 512GB 2.5-inch SATAIII SSD",
-      "current_price": 8450,
+      "current_price": 7900,
       "regular_price": 9295,
-      "discount_bdt": 845,
+      "discount_bdt": 1395,
       "stock_status": "In Stock",
       "specs": {
         "Capacity": "512GB, Form Factor: 2.5-inch",
@@ -10300,8 +10348,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/netac/n600s/n600s-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-30",
-      "previous_price": 7900,
+      "last_changed": "2026-12-01",
+      "previous_price": 8450,
       "lowest_price": 7900,
       "lowest_price_date": "2026-11-12",
       "highest_price": 8650,
@@ -10331,11 +10379,19 @@
           "regular_price": 9295,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 7900,
+          "regular_price": 9295,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "16445",
       "brand": "Netac",
@@ -10375,7 +10431,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "16452",
       "brand": "Netac",
@@ -10415,7 +10471,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "16447",
       "brand": "Netac",
@@ -10455,7 +10511,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "16448",
       "brand": "Netac",
@@ -10495,7 +10551,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33165",
       "brand": "Netac",
@@ -10534,7 +10590,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33170",
       "brand": "Netac",
@@ -10574,7 +10630,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33166",
       "brand": "Netac",
@@ -10614,7 +10670,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33167",
       "brand": "Netac",
@@ -10654,7 +10710,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33175",
       "brand": "Netac",
@@ -10694,7 +10750,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33176",
       "brand": "Netac",
@@ -10734,7 +10790,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33172",
       "brand": "Netac",
@@ -10782,7 +10838,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "14765",
       "brand": "Lexar",
@@ -10819,7 +10875,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "37916",
       "brand": "Lexar",
@@ -10859,7 +10915,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43344",
       "brand": "Lexar",
@@ -10898,7 +10954,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "25689",
       "brand": "Lexar",
@@ -10938,15 +10994,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "19035",
       "brand": "Lexar",
       "model": "NM620 256GB",
       "title": "Lexar NM620 256GB M.2 NVMe SSD",
-      "current_price": 7990,
+      "current_price": 7900,
       "regular_price": 8670,
-      "discount_bdt": 680,
+      "discount_bdt": 770,
       "stock_status": "In Stock",
       "specs": {
         "Sequential Read & Write Speed": "3000MB/s & 1300MB/s",
@@ -10958,10 +11014,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/lexar/nm620/nm620-001-228x228.jpg",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 7990,
-      "lowest_price": 7990,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 7900,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 7990,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -10973,11 +11029,19 @@
           "regular_price": 8670,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 7900,
+          "regular_price": 8670,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "25688",
       "brand": "Lexar",
@@ -11017,7 +11081,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "53631",
       "brand": "Lexar",
@@ -11057,7 +11121,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32580",
       "brand": "Lexar",
@@ -11105,7 +11169,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32581",
       "brand": "Lexar",
@@ -11145,7 +11209,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32579",
       "brand": "Lexar",
@@ -11185,7 +11249,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "49509",
       "brand": "Lexar",
@@ -11225,7 +11289,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "48552",
       "brand": "Lexar",
@@ -11265,7 +11329,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "51411",
       "brand": "Lexar",
@@ -11305,7 +11369,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "19052",
       "brand": "Lexar",
@@ -11344,7 +11408,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32614",
       "brand": "Lexar",
@@ -11383,7 +11447,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "14824",
       "brand": "Lexar",
@@ -11419,7 +11483,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32612",
       "brand": "Lexar",
@@ -11458,7 +11522,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "19813",
       "brand": "Kingston",
@@ -11495,7 +11559,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "25830",
       "brand": "Kingston",
@@ -11535,7 +11599,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "25833",
       "brand": "Kingston",
@@ -11575,7 +11639,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "25831",
       "brand": "Kingston",
@@ -11615,7 +11679,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33161",
       "brand": "Netac",
@@ -11655,7 +11719,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33159",
       "brand": "Netac",
@@ -11695,7 +11759,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "37953",
       "brand": "Kingston",
@@ -11743,7 +11807,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44835",
       "brand": "Kingston",
@@ -11783,15 +11847,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "37954",
       "brand": "Kingston",
       "model": "NV3 500GB",
       "title": "Kingston NV3 500GB M.2 PCIe Gen 4.0 NVMe SSD",
-      "current_price": 13700,
-      "regular_price": 15600,
-      "discount_bdt": 1900,
+      "current_price": 13299,
+      "regular_price": 14760,
+      "discount_bdt": 1461,
       "stock_status": "In Stock",
       "specs": {
         "Interface": "PCIe 4.0 x4 NVMe",
@@ -11804,10 +11868,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/kingston/nv3/kingston-nv3-1tb-02-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 13700,
-      "lowest_price": 13700,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 13299,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 13700,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -11819,11 +11883,19 @@
           "regular_price": 15600,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 13299,
+          "regular_price": 14760,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "51293",
       "brand": "Netac",
@@ -11863,7 +11935,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "45822",
       "brand": "Netac",
@@ -11910,7 +11982,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "45824",
       "brand": "Netac",
@@ -11950,47 +12022,47 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
-      "product_id": "55004",
+      "product_id": "55007",
       "brand": "Netac",
-      "model": "NV3000-Q 512GB",
-      "title": "Netac NV3000-Q 512GB M.2 2280 PCIe Gen 3x4 SSD",
-      "current_price": 9990,
-      "regular_price": 10989,
-      "discount_bdt": 999,
-      "stock_status": "In Stock",
+      "model": "NV3000-Q 1TB",
+      "title": "Netac NV3000-Q 1TB M.2 2280 PCIe Gen 3x4 SSD",
+      "current_price": 0,
+      "regular_price": 0,
+      "discount_bdt": 0,
+      "stock_status": "Out Of Stock",
       "specs": {
-        "Capacity": "512GB",
+        "Capacity": "1TB",
         "Interface": "PCIe Gen3x4, NVMe1.3",
         "Hard drive description": "3D NAND",
-        "Sequential Read/Write": "3000MB/s, 1200MB/s"
+        "Sequential Read/Write": "3300MB/s, 2300MB/s"
       },
-      "specs_summary": "Capacity: 512GB | Interface: PCIe Gen3x4, NVMe1.3 | Hard drive description: 3D NAND | Sequential Read/Write: 3000MB/s, 1200MB/s",
-      "url": "https://www.startech.com.bd/netac-nv3000-q-512gb-m2-ssd",
+      "specs_summary": "Capacity: 1TB | Interface: PCIe Gen3x4, NVMe1.3 | Hard drive description: 3D NAND | Sequential Read/Write: 3300MB/s, 2300MB/s",
+      "url": "https://www.startech.com.bd/netac-nv3000-q-1tb-m2-pcie-ssd",
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/netac/nv3000-q/nv3000-q-01-228x228.webp",
       "detail_fetched": true,
-      "first_seen": "2026-11-30",
-      "last_changed": "2026-11-30",
-      "previous_price": 9990,
-      "lowest_price": 9990,
-      "lowest_price_date": "2026-11-30",
-      "highest_price": 9990,
-      "highest_price_date": "2026-11-30",
-      "previous_stock_status": "In Stock",
+      "first_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
+      "previous_price": 0,
+      "lowest_price": 0,
+      "lowest_price_date": "",
+      "highest_price": 0,
+      "highest_price_date": "",
+      "previous_stock_status": "Out Of Stock",
       "price_history": [
         {
-          "date": "2026-11-30",
-          "timestamp": "Mon 30 Nov 2026 05:33 AM Monday",
-          "price": 9990,
-          "regular_price": 10989,
-          "stock_status": "In Stock",
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 0,
+          "regular_price": 0,
+          "stock_status": "Out Of Stock",
           "event": "FIRST_SEEN"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44393",
       "brand": "Netac",
@@ -12046,7 +12118,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "51017",
       "brand": "Team",
@@ -12094,7 +12166,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44391",
       "brand": "Netac",
@@ -12134,7 +12206,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44395",
       "brand": "Netac",
@@ -12190,7 +12262,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44394",
       "brand": "Netac",
@@ -12230,15 +12302,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44401",
       "brand": "Netac",
       "model": "NV7000 1TB",
       "title": "Netac NV7000 1TB M.2 NVMe PCIe Gen 4 x4 SSD",
-      "current_price": 22900,
+      "current_price": 22800,
       "regular_price": 25170,
-      "discount_bdt": 2270,
+      "discount_bdt": 2370,
       "stock_status": "In Stock",
       "specs": {
         "Interface": "PCIe Gen4×4",
@@ -12251,10 +12323,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/netac/nv7000/nv7000-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 22900,
-      "lowest_price": 22900,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 22800,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 22900,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -12266,19 +12338,27 @@
           "regular_price": 25170,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 22800,
+          "regular_price": 25170,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44403",
       "brand": "Netac",
       "model": "NV7000 2TB",
       "title": "Netac NV7000 2TB M.2 NVMe PCIe Gen 4 x4 SSD",
-      "current_price": 38500,
+      "current_price": 38499,
       "regular_price": 41770,
-      "discount_bdt": 3270,
+      "discount_bdt": 3271,
       "stock_status": "In Stock",
       "specs": {
         "Interface": "PCIe Gen4×4",
@@ -12291,10 +12371,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/netac/nv7000/nv7000-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 38500,
-      "lowest_price": 38500,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 38499,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 38500,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -12306,11 +12386,19 @@
           "regular_price": 41770,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 38499,
+          "regular_price": 41770,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "45825",
       "brand": "Netac",
@@ -12350,15 +12438,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "39161",
       "brand": "Seagate",
       "model": "Nytro 1361 1920GB 2.5\"",
       "title": "Seagate Nytro 1361 1920GB 2.5\" SATA Enterprise SSD",
-      "current_price": 45990,
-      "regular_price": 50780,
-      "discount_bdt": 4790,
+      "current_price": 45800,
+      "regular_price": 49800,
+      "discount_bdt": 4000,
       "stock_status": "In Stock",
       "specs": {
         "Capacity": "1920GB",
@@ -12371,10 +12459,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/seagate/nytro-1361/nytro-1361-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 45990,
-      "lowest_price": 45990,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 45800,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 45990,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -12386,11 +12474,19 @@
           "regular_price": 50780,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 45800,
+          "regular_price": 49800,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "49746",
       "brand": "Seagate",
@@ -12430,7 +12526,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "39156",
       "brand": "Seagate",
@@ -12470,7 +12566,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "39158",
       "brand": "Seagate",
@@ -12510,7 +12606,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43477",
       "brand": "OSCOO",
@@ -12550,7 +12646,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "45597",
       "brand": "OSCOO",
@@ -12590,7 +12686,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43476",
       "brand": "OSCOO",
@@ -12630,7 +12726,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43478",
       "brand": "OSCOO",
@@ -12670,7 +12766,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43479",
       "brand": "OSCOO",
@@ -12710,7 +12806,55 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
+      "category": "ssd",
+      "product_id": "53440",
+      "brand": "Memory Ghost",
+      "model": "ON1000X 1TB",
+      "title": "Memory Ghost ON1000X 1TB PCIe Gen4 M.2 NVMe SSD",
+      "current_price": 22000,
+      "regular_price": 24098,
+      "discount_bdt": 2098,
+      "stock_status": "In Stock",
+      "specs": {
+        "Capacity": "1TB, Form Factor M.2 2280",
+        "Interface": "NVMe PCIe Gen4.0x4",
+        "Read Speed": "Up to 7400MB/s",
+        "Write Speed": "Up to 6400MB/s"
+      },
+      "specs_summary": "Capacity: 1TB, Form Factor M.2 2280 | Interface: NVMe PCIe Gen4.0x4 | Read Speed: Up to 7400MB/s | Write Speed: Up to 6400MB/s",
+      "url": "https://www.startech.com.bd/memory-ghost-on1000x-1tb-gen4-ssd",
+      "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/memory-ghost/on1000x/on1000x-01-228x228.webp",
+      "detail_fetched": true,
+      "first_seen": "2026-11-06",
+      "last_changed": "2026-12-01",
+      "previous_price": 22500,
+      "lowest_price": 22000,
+      "lowest_price_date": "2026-12-01",
+      "highest_price": 22500,
+      "highest_price_date": "2026-11-06",
+      "previous_stock_status": "In Stock",
+      "price_history": [
+        {
+          "date": "2026-11-06",
+          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
+          "price": 22500,
+          "regular_price": 24098,
+          "stock_status": "In Stock",
+          "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 22000,
+          "regular_price": 24098,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
+        }
+      ]
+    },
+    {
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44966",
       "brand": "OSCOO",
@@ -12750,7 +12894,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44963",
       "brand": "OSCOO",
@@ -12790,7 +12934,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "45246",
       "brand": "OSCOO",
@@ -12830,7 +12974,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "47697",
       "brand": "OSCOO",
@@ -12870,7 +13014,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43475",
       "brand": "OSCOO",
@@ -12910,7 +13054,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43473",
       "brand": "OSCOO",
@@ -12950,7 +13094,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43474",
       "brand": "OSCOO",
@@ -12990,7 +13134,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44282",
       "brand": "OSCOO",
@@ -13030,7 +13174,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44279",
       "brand": "OSCOO",
@@ -13070,7 +13214,55 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
+      "category": "ssd",
+      "product_id": "53444",
+      "brand": "Memory Ghost",
+      "model": "ON901 512GB",
+      "title": "Memory Ghost ON901 512GB PCIe Gen3 M.2 NVMe SSD",
+      "current_price": 9700,
+      "regular_price": 10980,
+      "discount_bdt": 1280,
+      "stock_status": "In Stock",
+      "specs": {
+        "Capacity": "512GB, Form Factor M.2 2280",
+        "Interface": "NVMe PCIe Gen3.0x4",
+        "Read Speed": "Up to 3400MB/s",
+        "Write Speed": "Up to 2800MB/s"
+      },
+      "specs_summary": "Capacity: 512GB, Form Factor M.2 2280 | Interface: NVMe PCIe Gen3.0x4 | Read Speed: Up to 3400MB/s | Write Speed: Up to 2800MB/s",
+      "url": "https://www.startech.com.bd/memory-ghost-on901-512gb-ssd",
+      "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/memory-ghost/on901/on901-01-228x228.webp",
+      "detail_fetched": true,
+      "first_seen": "2026-11-06",
+      "last_changed": "2026-12-01",
+      "previous_price": 9900,
+      "lowest_price": 9700,
+      "lowest_price_date": "2026-12-01",
+      "highest_price": 9900,
+      "highest_price_date": "2026-11-06",
+      "previous_stock_status": "In Stock",
+      "price_history": [
+        {
+          "date": "2026-11-06",
+          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
+          "price": 9900,
+          "regular_price": 10980,
+          "stock_status": "In Stock",
+          "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 9700,
+          "regular_price": 10980,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
+        }
+      ]
+    },
+    {
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "45143",
       "brand": "OSCOO",
@@ -13110,7 +13302,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44962",
       "brand": "OSCOO",
@@ -13150,7 +13342,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44959",
       "brand": "OSCOO",
@@ -13189,7 +13381,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44961",
       "brand": "OSCOO",
@@ -13229,7 +13421,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "47699",
       "brand": "OSCOO",
@@ -13269,7 +13461,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43469",
       "brand": "OSCOO",
@@ -13309,7 +13501,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43472",
       "brand": "OSCOO",
@@ -13348,7 +13540,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43471",
       "brand": "OSCOO",
@@ -13388,7 +13580,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43467",
       "brand": "OSCOO",
@@ -13428,7 +13620,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "53714",
       "brand": "Silicon Power",
@@ -13467,7 +13659,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "48765",
       "brand": "Lexar",
@@ -13507,7 +13699,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "48764",
       "brand": "Lexar",
@@ -13547,7 +13739,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "50214",
       "brand": "Biostar",
@@ -13587,7 +13779,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "50215",
       "brand": "Biostar",
@@ -13627,7 +13819,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "49062",
       "brand": "Addlink",
@@ -13682,7 +13874,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "25954",
       "brand": "Netac",
@@ -13722,7 +13914,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "25980",
       "brand": "Netac",
@@ -13761,15 +13953,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "25985",
       "brand": "Netac",
       "model": "SA500 1TB",
       "title": "Netac SA500 1TB 2.5-inch SATAIII SSD",
-      "current_price": 15700,
-      "regular_price": 17040,
-      "discount_bdt": 1340,
+      "current_price": 13900,
+      "regular_price": 15210,
+      "discount_bdt": 1310,
       "stock_status": "In Stock",
       "specs": {
         "Capacity": "1TB",
@@ -13782,10 +13974,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/netac/ls-ne-sa500/ls-ne-sa500-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 15700,
-      "lowest_price": 15700,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 13900,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 15700,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -13797,11 +13989,19 @@
           "regular_price": 17040,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 13900,
+          "regular_price": 15210,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "25982",
       "brand": "Netac",
@@ -13849,15 +14049,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "25983",
       "brand": "Netac",
       "model": "SA500 256GB",
       "title": "Netac SA500 256GB 2.5-inch SATAIII SSD",
-      "current_price": 4400,
-      "regular_price": 5810,
-      "discount_bdt": 1410,
+      "current_price": 4350,
+      "regular_price": 5098,
+      "discount_bdt": 748,
       "stock_status": "In Stock",
       "specs": {
         "Capacity": "256GB",
@@ -13870,10 +14070,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/netac/ls-ne-sa500/ls-ne-sa500-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "2026-11-12",
-      "previous_price": 4500,
-      "lowest_price": 4400,
-      "lowest_price_date": "2026-11-12",
+      "last_changed": "2026-12-01",
+      "previous_price": 4400,
+      "lowest_price": 4350,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 5450,
       "highest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
       "previous_stock_status": "In Stock",
@@ -13900,19 +14100,27 @@
           "regular_price": 5810,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 4350,
+          "regular_price": 5098,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33198",
       "brand": "Netac",
       "model": "SA500 480GB",
       "title": "Netac SA500 480GB 2.5-inch SATAIII SSD",
-      "current_price": 6900,
+      "current_price": 6800,
       "regular_price": 7590,
-      "discount_bdt": 690,
+      "discount_bdt": 790,
       "stock_status": "In Stock",
       "specs": {
         "Capacity": "480GB, Form Factor: 2.5-inch",
@@ -13925,10 +14133,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/netac/sa500/sa500-01-228x228.jpg",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-10",
-      "previous_price": 7750,
-      "lowest_price": 6900,
-      "lowest_price_date": "2026-11-10",
+      "last_changed": "2026-12-01",
+      "previous_price": 6900,
+      "lowest_price": 6800,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 7750,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -13948,19 +14156,27 @@
           "regular_price": 7590,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 6800,
+          "regular_price": 7590,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "25984",
       "brand": "Netac",
       "model": "SA500 512GB",
       "title": "Netac SA500 512GB 2.5-inch SATAIII SSD",
-      "current_price": 7500,
-      "regular_price": 8950,
-      "discount_bdt": 1450,
+      "current_price": 7400,
+      "regular_price": 8900,
+      "discount_bdt": 1500,
       "stock_status": "In Stock",
       "specs": {
         "Capacity": "512GB",
@@ -13973,10 +14189,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/netac/ls-ne-sa500/ls-ne-sa500-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-12",
-      "previous_price": 8450,
-      "lowest_price": 7500,
-      "lowest_price_date": "2026-11-12",
+      "last_changed": "2026-12-01",
+      "previous_price": 7500,
+      "lowest_price": 7400,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 8450,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -13996,11 +14212,19 @@
           "regular_price": 8950,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 7400,
+          "regular_price": 8900,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "13055",
       "brand": "Colorful",
@@ -14056,7 +14280,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "35789",
       "brand": "Colorful",
@@ -14096,7 +14320,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "35771",
       "brand": "Colorful",
@@ -14136,7 +14360,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "35777",
       "brand": "Colorful",
@@ -14176,7 +14400,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "37678",
       "brand": "Colorful",
@@ -14216,7 +14440,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "30784",
       "brand": "Colorful",
@@ -14256,7 +14480,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "13029",
       "brand": "Colorful",
@@ -14304,7 +14528,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "10429",
       "brand": "Colorful",
@@ -14352,7 +14576,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43813",
       "brand": "Western Digital",
@@ -14392,15 +14616,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43814",
       "brand": "WESTERN DIGITAL",
       "model": "SN7100 2TB",
       "title": "Western Digital SN7100 2TB NVMe PCIe Gen 4.0 SSD",
-      "current_price": 39000,
-      "regular_price": 42209,
-      "discount_bdt": 3209,
+      "current_price": 34999,
+      "regular_price": 39087,
+      "discount_bdt": 4088,
       "stock_status": "In Stock",
       "specs": {
         "Interface": "NVMe PCIe Gen4 x4",
@@ -14413,10 +14637,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/western-digital/sn7100/sn7100-0-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 39000,
-      "lowest_price": 39000,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 34999,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 39000,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -14428,19 +14652,27 @@
           "regular_price": 42209,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 34999,
+          "regular_price": 39087,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43941",
       "brand": "WESTERN DIGITAL",
       "model": "SN7100 500GB",
       "title": "Western Digital SN7100 500GB NVMe PCIe Gen 4.0 SSD",
-      "current_price": 15499,
+      "current_price": 14999,
       "regular_price": 16760,
-      "discount_bdt": 1261,
+      "discount_bdt": 1761,
       "stock_status": "In Stock",
       "specs": {
         "Interface": "NVMe PCIe Gen4 x4",
@@ -14453,10 +14685,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/western-digital/sn7100/sn7100-500gb-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-12",
-      "previous_price": 15500,
-      "lowest_price": 15499,
-      "lowest_price_date": "2026-11-12",
+      "last_changed": "2026-12-01",
+      "previous_price": 15499,
+      "lowest_price": 14999,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 15500,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -14476,11 +14708,19 @@
           "regular_price": 16760,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 14999,
+          "regular_price": 16760,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "53429",
       "brand": "MSI",
@@ -14568,15 +14808,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "53446",
       "brand": "MSI",
       "model": "SPATIUM M560 1TB",
       "title": "MSI SPATIUM M560 1TB PCIe 5.0 NVMe M.2 SSD",
-      "current_price": 32499,
+      "current_price": 31999,
       "regular_price": 37760,
-      "discount_bdt": 5261,
+      "discount_bdt": 5761,
       "stock_status": "In Stock",
       "specs": {
         "Capacity": "1TB",
@@ -14589,10 +14829,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/msi/spatium-m560/spatium-m560-02-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-13",
-      "previous_price": 32500,
-      "lowest_price": 32499,
-      "lowest_price_date": "2026-11-13",
+      "last_changed": "2026-12-01",
+      "previous_price": 32499,
+      "lowest_price": 31999,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 33999,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -14620,11 +14860,19 @@
           "regular_price": 37760,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 31999,
+          "regular_price": 37760,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "53428",
       "brand": "MSI",
@@ -14664,7 +14912,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "53427",
       "brand": "MSI",
@@ -14752,7 +15000,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "14337",
       "brand": "Transcend",
@@ -14792,7 +15040,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "20651",
       "brand": "Transcend",
@@ -14832,7 +15080,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "18990",
       "brand": "Transcend",
@@ -14872,7 +15120,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "9943",
       "brand": "Transcend",
@@ -14912,7 +15160,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "7726",
       "brand": "Transcend",
@@ -14952,7 +15200,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "9940",
       "brand": "Transcend",
@@ -14991,7 +15239,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "13655",
       "brand": "Transcend",
@@ -15031,7 +15279,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "10884",
       "brand": "Transcend",
@@ -15069,7 +15317,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "25834",
       "brand": "Kingston",
@@ -15109,7 +15357,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "19540",
       "brand": "Team",
@@ -15149,7 +15397,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "19983",
       "brand": "Team",
@@ -15189,7 +15437,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "41267",
       "brand": "Team",
@@ -15229,7 +15477,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33249",
       "brand": "Team",
@@ -15269,7 +15517,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33253",
       "brand": "Team",
@@ -15309,7 +15557,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "38942",
       "brand": "Team",
@@ -15349,7 +15597,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "38935",
       "brand": "Team",
@@ -15389,7 +15637,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "30743",
       "brand": "Team",
@@ -15429,7 +15677,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "29516",
       "brand": "Team",
@@ -15469,7 +15717,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "19549",
       "brand": "Team",
@@ -15509,7 +15757,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "22940",
       "brand": "Team",
@@ -15549,7 +15797,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "48612",
       "brand": "Team",
@@ -15589,7 +15837,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "39126",
       "brand": "Team",
@@ -15629,7 +15877,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "37651",
       "brand": "Team",
@@ -15669,7 +15917,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "47112",
       "brand": "Team",
@@ -15709,7 +15957,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "48610",
       "brand": "Team",
@@ -15757,7 +16005,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "35956",
       "brand": "Team",
@@ -15797,7 +16045,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "38956",
       "brand": "Team",
@@ -15837,7 +16085,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "24788",
       "brand": "Team",
@@ -15877,7 +16125,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "55008",
       "brand": "Team",
@@ -15917,7 +16165,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33255",
       "brand": "Team",
@@ -15957,7 +16205,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "10011",
       "brand": "Transcend",
@@ -15996,7 +16244,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "53720",
       "brand": "Silicon Power",
@@ -16036,7 +16284,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "53722",
       "brand": "Silicon Power",
@@ -16076,7 +16324,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "53723",
       "brand": "Silicon Power",
@@ -16116,7 +16364,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "53728",
       "brand": "Silicon Power",
@@ -16156,7 +16404,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "54599",
       "brand": "Silicon Power",
@@ -16204,7 +16452,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "53729",
       "brand": "Silicon Power",
@@ -16244,7 +16492,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "53732",
       "brand": "Silicon Power",
@@ -16284,7 +16532,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43716",
       "brand": "Kingston",
@@ -16324,7 +16572,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43715",
       "brand": "Kingston",
@@ -16364,7 +16612,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "43713",
       "brand": "Kingston",
@@ -16404,7 +16652,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "34090",
       "brand": "OCPC",
@@ -16444,7 +16692,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33349",
       "brand": "OCPC",
@@ -16496,7 +16744,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33353",
       "brand": "OCPC",
@@ -16533,7 +16781,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33351",
       "brand": "OCPC",
@@ -16585,7 +16833,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "33352",
       "brand": "OCPC",
@@ -16638,15 +16886,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44571",
       "brand": "Netac",
       "model": "Z11 1TB USB 3.2 Gen 2 Type-C",
       "title": "Netac Z11 1TB USB 3.2 Gen 2 Type-C Portable SSD",
-      "current_price": 21900,
+      "current_price": 21800,
       "regular_price": 24000,
-      "discount_bdt": 2100,
+      "discount_bdt": 2200,
       "stock_status": "In Stock",
       "specs": {
         "Interface": "USB Type-C 3.2 Gen 2",
@@ -16659,10 +16907,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/netac/z11/z11-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 21900,
-      "lowest_price": 21900,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 21800,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 21900,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -16674,11 +16922,19 @@
           "regular_price": 24000,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 21800,
+          "regular_price": 24000,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44565",
       "brand": "Netac",
@@ -16718,7 +16974,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44569",
       "brand": "Netac",
@@ -16758,7 +17014,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "35787",
       "brand": "Team",
@@ -16798,7 +17054,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "32315",
       "brand": "Team",
@@ -16838,7 +17094,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44754",
       "brand": "Netac",
@@ -16878,7 +17134,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44755",
       "brand": "Netac",
@@ -16918,7 +17174,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44779",
       "brand": "Netac",
@@ -16958,7 +17214,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44760",
       "brand": "Netac",
@@ -16998,15 +17254,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44761",
       "brand": "Netac",
       "model": "Z7S 960GB USB 3.2 Type-C",
       "title": "Netac Z7S 960GB USB 3.2 Type-C Portable SSD",
-      "current_price": 16800,
+      "current_price": 16750,
       "regular_price": 18230,
-      "discount_bdt": 1430,
+      "discount_bdt": 1480,
       "stock_status": "In Stock",
       "specs": {
         "Interface": "USB Type-C 3.2 Gen 2",
@@ -17019,10 +17275,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/netac/z7s/z7s-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 16800,
-      "lowest_price": 16800,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 16750,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 16800,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -17034,19 +17290,27 @@
           "regular_price": 18230,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 16750,
+          "regular_price": 18230,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44745",
       "brand": "Netac",
       "model": "Z9 1TB USB 3.2 Gen 2 Type-C",
       "title": "Netac Z9 1TB USB 3.2 Gen 2 Type-C Portable SSD",
-      "current_price": 16750,
+      "current_price": 16700,
       "regular_price": 18230,
-      "discount_bdt": 1480,
+      "discount_bdt": 1530,
       "stock_status": "In Stock",
       "specs": {
         "Interface": "USB Type-C 3.2 Gen 2",
@@ -17059,10 +17323,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ssd/netac/z9-series/z9-02-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 16750,
-      "lowest_price": 16750,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 16700,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 16750,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -17074,11 +17338,19 @@
           "regular_price": 18230,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 16700,
+          "regular_price": 18230,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44742",
       "brand": "Netac",
@@ -17118,7 +17390,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44746",
       "brand": "Netac",
@@ -17158,7 +17430,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "ssd",
       "product_id": "44744",
       "brand": "Netac",

@@ -1,19 +1,19 @@
 {
-  "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+  "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
   "category": "processor",
   "sorted_by": "model",
   "total_items": 139,
   "products": [
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "13306",
       "brand": "INTEL",
       "model": "10th Gen Core i3 10100",
       "title": "Intel 10th Gen Core i3 10100 Processor",
-      "current_price": 9400,
+      "current_price": 9200,
       "regular_price": 10800,
-      "discount_bdt": 1400,
+      "discount_bdt": 1600,
       "stock_status": "In Stock",
       "specs": {
         "Cores": "4 & Threads: 8",
@@ -24,10 +24,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/Intel/i3-10100/i3-10100-228x228.jpg",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "Fri 06 Nov 2026 12:49 PM Friday",
+      "last_changed": "2026-12-01",
       "previous_price": 9400,
-      "lowest_price": 9400,
-      "lowest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
+      "lowest_price": 9200,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 9400,
       "highest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
       "previous_stock_status": "In Stock",
@@ -38,11 +38,19 @@
           "regular_price": 10800,
           "stock_status": "In Stock",
           "event": "INITIAL"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 9200,
+          "regular_price": 10800,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "14955",
       "brand": "Intel",
@@ -79,7 +87,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "31472",
       "brand": "INTEL",
@@ -126,7 +134,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "13120",
       "brand": "INTEL",
@@ -164,7 +172,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "13121",
       "brand": "Intel",
@@ -203,7 +211,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "13124",
       "brand": "INTEL",
@@ -242,7 +250,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "47335",
       "brand": "INTEL",
@@ -290,7 +298,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "13127",
       "brand": "INTEL",
@@ -329,7 +337,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "13123",
       "brand": "Intel",
@@ -367,7 +375,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "16749",
       "brand": "INTEL",
@@ -407,7 +415,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "16792",
       "brand": "INTEL",
@@ -446,7 +454,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "16789",
       "brand": "INTEL",
@@ -486,7 +494,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "16039",
       "brand": "INTEL",
@@ -542,7 +550,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "16037",
       "brand": "Intel",
@@ -582,15 +590,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "19531",
       "brand": "INTEL",
       "model": "12th Gen Core i5-12400 Alder Lake",
       "title": "Intel 12th Gen Core i5-12400 Alder Lake Processor",
-      "current_price": 17400,
-      "regular_price": 19300,
-      "discount_bdt": 1900,
+      "current_price": 16899,
+      "regular_price": 18880,
+      "discount_bdt": 1981,
       "stock_status": "In Stock",
       "specs": {
         "Clock Speed": "2.50 GHz Up to 4.40 GHz",
@@ -603,10 +611,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/intel/i5-12400/i5-12400-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 17400,
-      "lowest_price": 17400,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 16899,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 17400,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -618,11 +626,19 @@
           "regular_price": 19300,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 16899,
+          "regular_price": 18880,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "22301",
       "brand": "INTEL",
@@ -662,7 +678,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "21065",
       "brand": "INTEL",
@@ -710,7 +726,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "19703",
       "brand": "Intel",
@@ -750,15 +766,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "19501",
       "brand": "INTEL",
       "model": "12th Gen Core i7-12700 Alder Lake",
       "title": "Intel 12th Gen Core i7-12700 Alder Lake Processor",
-      "current_price": 29600,
+      "current_price": 29300,
       "regular_price": 33000,
-      "discount_bdt": 3400,
+      "discount_bdt": 3700,
       "stock_status": "In Stock",
       "specs": {
         "Clock Speed": "2.10 GHz Up to 4.80 GHz",
@@ -771,10 +787,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/intel/i7-12700/i7-12700-01-228x228.jpg",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-20",
-      "previous_price": 32400,
-      "lowest_price": 29600,
-      "lowest_price_date": "2026-11-20",
+      "last_changed": "2026-12-01",
+      "previous_price": 29600,
+      "lowest_price": 29300,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 32400,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -794,11 +810,19 @@
           "regular_price": 33000,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 29300,
+          "regular_price": 33000,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "19449",
       "brand": "INTEL",
@@ -854,7 +878,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "19446",
       "brand": "INTEL",
@@ -902,7 +926,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "26358",
       "brand": "Intel",
@@ -942,7 +966,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "26209",
       "brand": "INTEL",
@@ -998,7 +1022,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "26210",
       "brand": "Intel",
@@ -1038,7 +1062,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "26213",
       "brand": "Intel",
@@ -1078,7 +1102,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "24880",
       "brand": "Intel",
@@ -1118,7 +1142,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "24878",
       "brand": "Intel",
@@ -1158,7 +1182,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "26214",
       "brand": "Intel",
@@ -1198,7 +1222,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "24870",
       "brand": "Intel",
@@ -1238,7 +1262,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "24867",
       "brand": "INTEL",
@@ -1278,7 +1302,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "24864",
       "brand": "Intel",
@@ -1318,7 +1342,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "24883",
       "brand": "Intel",
@@ -1358,7 +1382,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "13593",
       "brand": "AMD",
@@ -1398,7 +1422,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "13313",
       "brand": "AMD",
@@ -1434,7 +1458,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "19089",
       "brand": "INTEL",
@@ -1470,7 +1494,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "16528",
       "brand": "Intel",
@@ -1507,7 +1531,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "51563",
       "brand": "INTEL",
@@ -1546,7 +1570,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "41827",
       "brand": "Intel",
@@ -1586,15 +1610,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "33732",
       "brand": "INTEL",
       "model": "Core i3 14100 14th Gen Raptor Lake",
       "title": "Intel Core i3 14100 14th Gen Raptor Lake Processor",
-      "current_price": 12400,
+      "current_price": 12100,
       "regular_price": 13900,
-      "discount_bdt": 1500,
+      "discount_bdt": 1800,
       "stock_status": "In Stock",
       "specs": {
         "Clock Speed": "3.5 GHz up to 4.7 GHz",
@@ -1607,10 +1631,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/intel/i3-14100f/i3-14100f-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-19",
-      "previous_price": 13400,
-      "lowest_price": 12400,
-      "lowest_price_date": "2026-11-19",
+      "last_changed": "2026-12-01",
+      "previous_price": 12400,
+      "lowest_price": 12100,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 13400,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -1630,11 +1654,19 @@
           "regular_price": 13900,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 12100,
+          "regular_price": 13900,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "33376",
       "brand": "Intel",
@@ -1674,7 +1706,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "20997",
       "brand": "INTEL",
@@ -1713,7 +1745,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "35122",
       "brand": "Intel",
@@ -1753,7 +1785,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "20998",
       "brand": "Intel",
@@ -1793,15 +1825,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "33377",
       "brand": "INTEL",
       "model": "Core i5 14400 14th Gen Raptor Lake",
       "title": "Intel Core i5 14400 14th Gen Raptor Lake Processor",
-      "current_price": 18500,
+      "current_price": 17899,
       "regular_price": 20510,
-      "discount_bdt": 2010,
+      "discount_bdt": 2611,
       "stock_status": "In Stock",
       "specs": {
         "Clock Speed": "3.5 GHz up to 4.7 GHz",
@@ -1814,10 +1846,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/intel/i5-14400/i5-14400-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-23",
-      "previous_price": 18800,
-      "lowest_price": 18500,
-      "lowest_price_date": "2026-11-23",
+      "last_changed": "2026-12-01",
+      "previous_price": 18500,
+      "lowest_price": 17899,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 18800,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -1837,19 +1869,27 @@
           "regular_price": 20510,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 17899,
+          "regular_price": 20510,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "33795",
       "brand": "INTEL",
       "model": "Core i5 14400F 14th Gen Raptor Lake",
       "title": "Intel Core i5 14400F 14th Gen Raptor Lake Processor",
-      "current_price": 17400,
+      "current_price": 15899,
       "regular_price": 19200,
-      "discount_bdt": 1800,
+      "discount_bdt": 3301,
       "stock_status": "In Stock",
       "specs": {
         "Clock Speed": "3.5 GHz up to 4.7 GHz",
@@ -1862,10 +1902,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/intel/i5-14400/i5-14400-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 17400,
-      "lowest_price": 17400,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 15899,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 17400,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -1877,11 +1917,19 @@
           "regular_price": 19200,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 15899,
+          "regular_price": 19200,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "33381",
       "brand": "INTEL",
@@ -1921,7 +1969,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "41553",
       "brand": "Intel",
@@ -1961,7 +2009,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "31699",
       "brand": "INTEL",
@@ -2009,7 +2057,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "31700",
       "brand": "Intel",
@@ -2049,7 +2097,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "52086",
       "brand": "INTEL",
@@ -2096,7 +2144,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "52613",
       "brand": "INTEL",
@@ -2136,7 +2184,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "33382",
       "brand": "INTEL",
@@ -2176,7 +2224,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "33385",
       "brand": "Intel",
@@ -2216,15 +2264,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "31702",
       "brand": "INTEL",
       "model": "Core i7 14700K 14th Gen Raptor Lake",
       "title": "Intel Core i7 14700K 14th Gen Raptor Lake Processor",
-      "current_price": 42500,
-      "regular_price": 47000,
-      "discount_bdt": 4500,
+      "current_price": 39999,
+      "regular_price": 56098,
+      "discount_bdt": 16099,
       "stock_status": "In Stock",
       "specs": {
         "Clock Speed": "3.4 GHz up to 5.6 GHz",
@@ -2237,10 +2285,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/Intel/core-i7-14700k/core-i7-14700k-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 42500,
-      "lowest_price": 42500,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 39999,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 42500,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -2252,11 +2300,19 @@
           "regular_price": 47000,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 39999,
+          "regular_price": 56098,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "31703",
       "brand": "INTEL",
@@ -2312,7 +2368,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "33387",
       "brand": "Intel",
@@ -2352,15 +2408,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "31705",
       "brand": "INTEL",
       "model": "Core i9 14900K 14th Gen Raptor Lake",
       "title": "Intel Core i9 14900K 14th Gen Raptor Lake Processor",
-      "current_price": 55700,
+      "current_price": 54499,
       "regular_price": 60440,
-      "discount_bdt": 4740,
+      "discount_bdt": 5941,
       "stock_status": "In Stock",
       "specs": {
         "Clock Speed": "3.20 GHz up to 6.00 GHz",
@@ -2373,10 +2429,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/intel/core-i9-14900k/core-i9-14900k-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 55700,
-      "lowest_price": 55700,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 54499,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 55700,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -2388,11 +2444,19 @@
           "regular_price": 60440,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 54499,
+          "regular_price": 60440,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "31706",
       "brand": "INTEL",
@@ -2432,7 +2496,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "44354",
       "brand": "INTEL",
@@ -2480,7 +2544,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "38274",
       "brand": "INTEL",
@@ -2528,7 +2592,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "38278",
       "brand": "Intel",
@@ -2568,15 +2632,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "48785",
       "brand": "INTEL",
       "model": "Core Ultra 5 250K Plus Arrow Lake",
       "title": "Intel Core Ultra 5 250K Plus Arrow Lake Processor",
-      "current_price": 27400,
-      "regular_price": 30160,
-      "discount_bdt": 2760,
+      "current_price": 26900,
+      "regular_price": 29730,
+      "discount_bdt": 2830,
       "stock_status": "In Stock",
       "specs": {
         "Clock Speed": "3.3 GHz up to 5.3 GHz",
@@ -2589,10 +2653,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/intel/core-ultra-5-250k-plus/core-ultra-5-250k-plus-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 27400,
-      "lowest_price": 27400,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 26900,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 27400,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -2604,19 +2668,27 @@
           "regular_price": 30160,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 26900,
+          "regular_price": 29730,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "38282",
       "brand": "INTEL",
       "model": "Core Ultra 7 265K Arrow Lake",
       "title": "Intel Core Ultra 7 265K Arrow Lake Processor",
-      "current_price": 33200,
+      "current_price": 32400,
       "regular_price": 36130,
-      "discount_bdt": 2930,
+      "discount_bdt": 3730,
       "stock_status": "In Stock",
       "specs": {
         "Clock Speed": "3.3GHz up to 5.5GHz",
@@ -2629,10 +2701,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/intel/core-ultra-7-265k/intel-core-ultra-7-265k-processor-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 33200,
-      "lowest_price": 33200,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 32400,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 33200,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -2644,11 +2716,19 @@
           "regular_price": 36130,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 32400,
+          "regular_price": 36130,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "38281",
       "brand": "Intel",
@@ -2688,15 +2768,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "48787",
       "brand": "INTEL",
       "model": "Core Ultra 7 270K Plus Arrow Lake",
       "title": "Intel Core Ultra 7 270K Plus Arrow Lake Processor",
-      "current_price": 38400,
+      "current_price": 37300,
       "regular_price": 41770,
-      "discount_bdt": 3370,
+      "discount_bdt": 4470,
       "stock_status": "In Stock",
       "specs": {
         "Clock Speed": "4.7 GHz up to 5.5 GHz",
@@ -2709,10 +2789,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/intel/core-ultra-7-270k-plus/core-ultra-7-270k-plus-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 38400,
-      "lowest_price": 38400,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 37300,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 38400,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -2724,19 +2804,27 @@
           "regular_price": 41770,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 37300,
+          "regular_price": 41770,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "38284",
       "brand": "INTEL",
       "model": "Core Ultra 9 285K Arrow Lake",
       "title": "Intel Core Ultra 9 285K Arrow Lake Processor",
-      "current_price": 60899,
+      "current_price": 61999,
       "regular_price": 68140,
-      "discount_bdt": 7241,
+      "discount_bdt": 6141,
       "stock_status": "In Stock",
       "specs": {
         "Clock Speed": "3.2GHz up to 5.7GHz",
@@ -2749,12 +2837,12 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/intel/core-ultra-9-285k/core-ultra-9-001-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-29",
-      "previous_price": 60999,
+      "last_changed": "2026-12-01",
+      "previous_price": 60899,
       "lowest_price": 57900,
       "lowest_price_date": "2026-11-06",
-      "highest_price": 60999,
-      "highest_price_date": "2026-11-26",
+      "highest_price": 61999,
+      "highest_price_date": "2026-12-01",
       "previous_stock_status": "In Stock",
       "price_history": [
         {
@@ -2780,11 +2868,19 @@
           "regular_price": 68140,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 61999,
+          "regular_price": 68140,
+          "stock_status": "In Stock",
+          "event": "PRICE_INCREASE"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "15250",
       "brand": "INTEL",
@@ -2828,7 +2924,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "19087",
       "brand": "Intel",
@@ -2865,7 +2961,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "22305",
       "brand": "Intel",
@@ -2905,7 +3001,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "7217",
       "brand": "AMD",
@@ -2951,7 +3047,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "10295",
       "brand": "AMD",
@@ -2989,7 +3085,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "22855",
       "brand": "AMD",
@@ -3028,15 +3124,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "7219",
       "brand": "AMD",
       "model": "Ryzen 5 2400G",
       "title": "AMD Ryzen 5 2400G Desktop Processor with Radeon RX Vega 11 Graphics",
-      "current_price": 5900,
+      "current_price": 5799,
       "regular_price": 6490,
-      "discount_bdt": 590,
+      "discount_bdt": 691,
       "stock_status": "In Stock",
       "specs": {
         "Speed": "3.6GHz Up To 3.9GHz",
@@ -3048,10 +3144,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/amd/ryzen-5-2400g/ryzen-5-2400g-001-228x228.webp",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "Fri 06 Nov 2026 12:49 PM Friday",
+      "last_changed": "2026-12-01",
       "previous_price": 5900,
-      "lowest_price": 5900,
-      "lowest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
+      "lowest_price": 5799,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 5900,
       "highest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
       "previous_stock_status": "In Stock",
@@ -3062,11 +3158,19 @@
           "regular_price": 6490,
           "stock_status": "In Stock",
           "event": "INITIAL"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 5799,
+          "regular_price": 6490,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "10293",
       "brand": "AMD",
@@ -3105,7 +3209,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "11601",
       "brand": "AMD",
@@ -3145,7 +3249,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "10171",
       "brand": "AMD",
@@ -3185,7 +3289,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "17040",
       "brand": "AMD",
@@ -3225,7 +3329,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "22330",
       "brand": "AMD",
@@ -3264,7 +3368,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "38261",
       "brand": "AMD",
@@ -3304,7 +3408,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "23200",
       "brand": "AMD",
@@ -3343,7 +3447,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "27569",
       "brand": "AMD",
@@ -3391,7 +3495,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "16891",
       "brand": "AMD",
@@ -3439,15 +3543,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "37788",
       "brand": "AMD",
       "model": "Ryzen 5 5600GT AM4",
       "title": "AMD Ryzen 5 5600GT AM4 Processor with Radeon Graphics",
-      "current_price": 18999,
+      "current_price": 18700,
       "regular_price": 21380,
-      "discount_bdt": 2381,
+      "discount_bdt": 2680,
       "stock_status": "In Stock",
       "specs": {
         "Clock Speed": "3.6GHz; Up to 4.6GHz",
@@ -3460,8 +3564,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/amd/ryzen-5-5600gt/ryzen-5-5600gt-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-27",
-      "previous_price": 18400,
+      "last_changed": "2026-12-01",
+      "previous_price": 18999,
       "lowest_price": 17900,
       "lowest_price_date": "2026-11-06",
       "highest_price": 18999,
@@ -3507,19 +3611,27 @@
           "regular_price": 21380,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 18700,
+          "regular_price": 21380,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "15072",
       "brand": "AMD",
       "model": "Ryzen 5 5600X",
       "title": "AMD Ryzen 5 5600X Processor",
-      "current_price": 13500,
+      "current_price": 13400,
       "regular_price": 14800,
-      "discount_bdt": 1300,
+      "discount_bdt": 1400,
       "stock_status": "In Stock",
       "specs": {
         "Speed": "3.7GHz Up to 4.6GHz",
@@ -3532,10 +3644,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/amd/5600x/5600x-001-228x228.jpg",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "2026-11-23",
-      "previous_price": 13700,
-      "lowest_price": 13500,
-      "lowest_price_date": "2026-11-23",
+      "last_changed": "2026-12-01",
+      "previous_price": 13500,
+      "lowest_price": 13400,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 13700,
       "highest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
       "previous_stock_status": "In Stock",
@@ -3554,11 +3666,19 @@
           "regular_price": 14800,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 13400,
+          "regular_price": 14800,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "39868",
       "brand": "AMD",
@@ -3598,7 +3718,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "30809",
       "brand": "AMD",
@@ -3637,7 +3757,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "28626",
       "brand": "AMD",
@@ -3677,7 +3797,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "24219",
       "brand": "AMD",
@@ -3717,7 +3837,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "38732",
       "brand": "AMD",
@@ -3757,7 +3877,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "39171",
       "brand": "AMD",
@@ -3796,15 +3916,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "34536",
       "brand": "AMD",
       "model": "Ryzen 5 8500G",
       "title": "AMD Ryzen 5 8500G Processor with Radeon Graphics",
-      "current_price": 13500,
+      "current_price": 13400,
       "regular_price": 14900,
-      "discount_bdt": 1400,
+      "discount_bdt": 1500,
       "stock_status": "In Stock",
       "specs": {
         "Clock Speed": "3.5GHz up to 5.0GHz",
@@ -3817,10 +3937,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/amd/ryzen-5-8500g/ryzen-5-8500g-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 13500,
-      "lowest_price": 13500,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 13400,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 13500,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -3832,11 +3952,19 @@
           "regular_price": 14900,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 13400,
+          "regular_price": 14900,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "33926",
       "brand": "AMD",
@@ -3876,15 +4004,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "37147",
       "brand": "AMD",
       "model": "Ryzen 5 9600X AM5 Desktop",
       "title": "AMD Ryzen 5 9600X AM5 Desktop Gaming Processor",
-      "current_price": 21200,
+      "current_price": 19999,
       "regular_price": 23300,
-      "discount_bdt": 2100,
+      "discount_bdt": 3301,
       "stock_status": "In Stock",
       "specs": {
         "Clock Speed": "3.9 GHz Up to 5.4 GHz",
@@ -3897,10 +4025,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/amd/ryzen-5-9600x/ryzen-5-9600x-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 21200,
-      "lowest_price": 21200,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 19999,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 21200,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -3912,19 +4040,27 @@
           "regular_price": 23300,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 19999,
+          "regular_price": 23300,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "52768",
       "brand": "AMD",
       "model": "Ryzen 5 Pro 2400GE",
       "title": "AMD Ryzen 5 Pro 2400GE Desktop Processor with Radeon RX Vega 11 Graphics",
-      "current_price": 5900,
+      "current_price": 5699,
       "regular_price": 6620,
-      "discount_bdt": 720,
+      "discount_bdt": 921,
       "stock_status": "In Stock",
       "specs": {
         "Speed": "3.2GHz Up To 3.8GHz",
@@ -3936,10 +4072,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/amd/ryzen-5-2400g/ryzen-5-2400g-001-228x228.webp",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "Fri 06 Nov 2026 12:49 PM Friday",
+      "last_changed": "2026-12-01",
       "previous_price": 5900,
-      "lowest_price": 5900,
-      "lowest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
+      "lowest_price": 5699,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 5900,
       "highest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
       "previous_stock_status": "In Stock",
@@ -3950,11 +4086,19 @@
           "regular_price": 6620,
           "stock_status": "In Stock",
           "event": "INITIAL"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 5699,
+          "regular_price": 6620,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "16873",
       "brand": "AMD",
@@ -3994,7 +4138,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "23963",
       "brand": "AMD",
@@ -4042,7 +4186,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "23964",
       "brand": "AMD",
@@ -4122,7 +4266,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "10168",
       "brand": "AMD",
@@ -4170,15 +4314,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "16892",
       "brand": "AMD",
       "model": "Ryzen 7 5700G",
       "title": "AMD Ryzen 7 5700G Processor with Radeon Graphics",
-      "current_price": 20600,
+      "current_price": 21500,
       "regular_price": 22700,
-      "discount_bdt": 2100,
+      "discount_bdt": 1200,
       "stock_status": "In Stock",
       "specs": {
         "Speed": "3.8GHz up to 4.6GHz",
@@ -4191,12 +4335,12 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/amd/ryzen-7-5700ge/ryzen-7-5700g-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 20600,
       "lowest_price": 20600,
       "lowest_price_date": "2026-11-06",
-      "highest_price": 20600,
-      "highest_price_date": "2026-11-06",
+      "highest_price": 21500,
+      "highest_price_date": "2026-12-01",
       "previous_stock_status": "In Stock",
       "price_history": [
         {
@@ -4206,11 +4350,19 @@
           "regular_price": 22700,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 21500,
+          "regular_price": 22700,
+          "stock_status": "In Stock",
+          "event": "PRICE_INCREASE"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "37398",
       "brand": "AMD",
@@ -4250,7 +4402,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "22326",
       "brand": "AMD",
@@ -4298,7 +4450,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "34168",
       "brand": "AMD",
@@ -4354,7 +4506,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "15077",
       "brand": "AMD",
@@ -4394,7 +4546,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "22564",
       "brand": "AMD",
@@ -4434,7 +4586,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "28627",
       "brand": "AMD",
@@ -4482,15 +4634,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "24216",
       "brand": "AMD",
       "model": "Ryzen 7 7700X",
       "title": "AMD Ryzen 7 7700X Processor",
-      "current_price": 23000,
+      "current_price": 22400,
       "regular_price": 25600,
-      "discount_bdt": 2600,
+      "discount_bdt": 3200,
       "stock_status": "In Stock",
       "specs": {
         "Clock Speed": "4.5GHz Up to 5.4GHz",
@@ -4503,10 +4655,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/amd/ryzen-7-7700x/ryzen-7-7700x-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 23000,
-      "lowest_price": 23000,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 22400,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 23000,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -4518,11 +4670,19 @@
           "regular_price": 25600,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 22400,
+          "regular_price": 25600,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "27897",
       "brand": "AMD",
@@ -4562,15 +4722,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "33923",
       "brand": "AMD",
       "model": "Ryzen 7 8700G",
       "title": "AMD Ryzen 7 8700G Processor with Radeon Graphics",
-      "current_price": 26999,
+      "current_price": 26400,
       "regular_price": 29700,
-      "discount_bdt": 2701,
+      "discount_bdt": 3300,
       "stock_status": "In Stock",
       "specs": {
         "Clock Speed": "4.2GHz Up to 5.1GHz",
@@ -4583,10 +4743,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/AMD/ryzen-7-8700g/ryzen-7-8700g-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 26999,
-      "lowest_price": 26999,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 26400,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 26999,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -4598,11 +4758,19 @@
           "regular_price": 29700,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 26400,
+          "regular_price": 29700,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "37148",
       "brand": "AMD",
@@ -4650,7 +4818,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "38538",
       "brand": "AMD",
@@ -4690,7 +4858,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "47956",
       "brand": "AMD",
@@ -4738,7 +4906,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "23965",
       "brand": "AMD",
@@ -4778,7 +4946,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "50691",
       "brand": "AMD",
@@ -4818,7 +4986,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "15078",
       "brand": "AMD",
@@ -4866,7 +5034,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "15099",
       "brand": "AMD",
@@ -4906,7 +5074,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "24215",
       "brand": "AMD",
@@ -4962,7 +5130,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "36354",
       "brand": "AMD",
@@ -5002,7 +5170,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "24212",
       "brand": "AMD",
@@ -5042,7 +5210,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "31172",
       "brand": "AMD",
@@ -5098,7 +5266,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "38004",
       "brand": "AMD",
@@ -5154,15 +5322,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "41016",
       "brand": "AMD",
       "model": "Ryzen 9 9900X3D",
       "title": "AMD Ryzen 9 9900X3D Gaming Processor",
-      "current_price": 57300,
+      "current_price": 56400,
       "regular_price": 63500,
-      "discount_bdt": 6200,
+      "discount_bdt": 7100,
       "stock_status": "In Stock",
       "specs": {
         "Clock Speed": "4.4GHz Up to 5.5GHz",
@@ -5175,10 +5343,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/amd/ryzen-9-9900x3d/ryzen-9-9900x3d-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-15",
-      "previous_price": 58000,
-      "lowest_price": 57300,
-      "lowest_price_date": "2026-11-15",
+      "last_changed": "2026-12-01",
+      "previous_price": 57300,
+      "lowest_price": 56400,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 58000,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -5198,11 +5366,19 @@
           "regular_price": 63500,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 56400,
+          "regular_price": 63500,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "37488",
       "brand": "AMD",
@@ -5250,15 +5426,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "40879",
       "brand": "AMD",
       "model": "Ryzen 9 9950X3D",
       "title": "AMD Ryzen 9 9950X3D Gaming Processor",
-      "current_price": 72300,
+      "current_price": 70900,
       "regular_price": 79860,
-      "discount_bdt": 7560,
+      "discount_bdt": 8960,
       "stock_status": "In Stock",
       "specs": {
         "Clock Speed": "4.3GHz Up to 5.7GHz",
@@ -5271,10 +5447,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/processor/amd/ryzen-9-9950x3d/ryzen-9-9950x3d-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-27",
-      "previous_price": 73500,
-      "lowest_price": 72300,
-      "lowest_price_date": "2026-11-19",
+      "last_changed": "2026-12-01",
+      "previous_price": 72300,
+      "lowest_price": 70900,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 73500,
       "highest_price_date": "2026-11-24",
       "previous_stock_status": "In Stock",
@@ -5310,11 +5486,19 @@
           "regular_price": 79860,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 70900,
+          "regular_price": 79860,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "53838",
       "brand": "AMD",
@@ -5354,7 +5538,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "6746",
       "brand": "AMD",
@@ -5391,7 +5575,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "54109",
       "brand": "AMD",
@@ -5431,7 +5615,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "54124",
       "brand": "AMD",
@@ -5471,7 +5655,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "54126",
       "brand": "AMD",
@@ -5511,7 +5695,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "54128",
       "brand": "AMD",
@@ -5551,7 +5735,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "54130",
       "brand": "AMD",
@@ -5591,7 +5775,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "29002",
       "brand": "AMD",
@@ -5631,7 +5815,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "54133",
       "brand": "AMD",
@@ -5671,7 +5855,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "54136",
       "brand": "AMD",
@@ -5711,7 +5895,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "54139",
       "brand": "AMD",
@@ -5751,7 +5935,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "54182",
       "brand": "AMD",
@@ -5791,7 +5975,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "54185",
       "brand": "AMD",
@@ -5831,7 +6015,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "54186",
       "brand": "AMD",
@@ -5871,7 +6055,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "54188",
       "brand": "AMD",
@@ -5911,7 +6095,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "processor",
       "product_id": "54189",
       "brand": "AMD",

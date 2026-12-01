@@ -1,19 +1,19 @@
 {
-  "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+  "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
   "category": "desktops",
   "sorted_by": "model",
   "total_items": 189,
   "products": [
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "31209",
       "brand": "INTEL",
       "model": "10th Gen Core i5-10400",
       "title": "Intel 10th Gen Core i5-10400 Desktop PC",
-      "current_price": 40700,
+      "current_price": 40499,
       "regular_price": 45300,
-      "discount_bdt": 4600,
+      "discount_bdt": 4801,
       "stock_status": "In Stock",
       "specs": {
         "Features": "Intel 10th Gen Core i5-10400 Processor | ASUS PRIME H510M-K R2.0 10th and 11th Gen Micro-ATX Motherboard | Corsair Vengeance LPX 8GB 3200MHz DDR4 RAM | Colorful CN600 PRO 256GB M.2 NVMe SSD"
@@ -23,8 +23,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/31209-04-228x228.webp",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "2026-11-30",
-      "previous_price": 41600,
+      "last_changed": "2026-12-01",
+      "previous_price": 40700,
       "lowest_price": 39999,
       "lowest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
       "highest_price": 41600,
@@ -53,11 +53,19 @@
           "regular_price": 45300,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 40499,
+          "regular_price": 45300,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "38909",
       "brand": "INTEL",
@@ -109,7 +117,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "38783",
       "brand": "Intel",
@@ -146,7 +154,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "42515",
       "brand": "HP",
@@ -218,7 +226,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "42516",
       "brand": "HP",
@@ -274,7 +282,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "47477",
       "brand": "Lenovo",
@@ -314,7 +322,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "53912",
       "brand": "Lenovo",
@@ -362,7 +370,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "40068",
       "brand": "AOC",
@@ -402,7 +410,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "40066",
       "brand": "AOC",
@@ -442,7 +450,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "44899",
       "brand": "AOC",
@@ -482,7 +490,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "50870",
       "brand": "GIGABYTE",
@@ -522,7 +530,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "50871",
       "brand": "GIGABYTE",
@@ -562,7 +570,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "50872",
       "brand": "GIGABYTE",
@@ -602,7 +610,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "50869",
       "brand": "GIGABYTE",
@@ -642,7 +650,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "43669",
       "brand": "Gigabyte",
@@ -682,7 +690,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52126",
       "brand": "Gigabyte",
@@ -722,7 +730,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "54984",
       "brand": "GIGABYTE",
@@ -762,7 +770,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "51386",
       "brand": "HP",
@@ -802,7 +810,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "48568",
       "brand": "HP",
@@ -842,7 +850,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "51394",
       "brand": "HP",
@@ -882,7 +890,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "51389",
       "brand": "HP",
@@ -938,7 +946,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "37335",
       "brand": "HP",
@@ -978,7 +986,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "47895",
       "brand": "Gigabyte",
@@ -1018,15 +1026,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "54297",
       "brand": "AMD",
       "model": "Athlon PRO 300GE",
       "title": "AMD Athlon PRO 300GE Budget Desktop PC",
-      "current_price": 22499,
-      "regular_price": 26400,
-      "discount_bdt": 3901,
+      "current_price": 20999,
+      "regular_price": 26600,
+      "discount_bdt": 5601,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Athlon PRO 300GE Processor with Radeon Graphics | XENTHRA XN-B450M-PRO AMD AM4 mATX Motherboard | KingBank KJXB 8GB DDR4 3200MHz Desktop RAM | COLORFUL SL500 256GB 2.5\" SATA III SSD"
@@ -1036,10 +1044,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/54297-03-228x228.webp",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "2026-11-30",
-      "previous_price": 23999,
-      "lowest_price": 22499,
-      "lowest_price_date": "2026-11-30",
+      "last_changed": "2026-12-01",
+      "previous_price": 22499,
+      "lowest_price": 20999,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 23999,
       "highest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
       "previous_stock_status": "In Stock",
@@ -1058,19 +1066,27 @@
           "regular_price": 26400,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 20999,
+          "regular_price": 26600,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "54996",
       "brand": "AMD",
       "model": "Athlon PRO 300GE",
       "title": "AMD Athlon PRO 300GE Desktop PC",
-      "current_price": 27999,
+      "current_price": 27499,
       "regular_price": 36628,
-      "discount_bdt": 8629,
+      "discount_bdt": 9129,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Athlon PRO 300GE Processor with Radeon Vega 3 Graphics | XENTHRA XN-B450M-PRO AMD AM4 mATX Motherboard | KingBank KJXB 8GB DDR4 3200MHz Desktop RAM | Alimoto 22C 21.5\" 100Hz FHD IPS Monitor"
@@ -1080,10 +1096,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/54996-00-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-29",
-      "last_changed": "2026-11-29",
+      "last_changed": "2026-12-01",
       "previous_price": 27999,
-      "lowest_price": 27999,
-      "lowest_price_date": "2026-11-29",
+      "lowest_price": 27499,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 27999,
       "highest_price_date": "2026-11-29",
       "previous_stock_status": "In Stock",
@@ -1095,11 +1111,19 @@
           "regular_price": 36628,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 27499,
+          "regular_price": 36628,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "40060",
       "brand": "AOC",
@@ -1139,7 +1163,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "54632",
       "brand": "AOC",
@@ -1179,7 +1203,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "40062",
       "brand": "AOC",
@@ -1219,7 +1243,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "40058",
       "brand": "AOC",
@@ -1259,7 +1283,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "40055",
       "brand": "AOC",
@@ -1299,7 +1323,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "49502",
       "brand": "MSI",
@@ -1339,15 +1363,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "35123",
       "brand": "INTEL",
       "model": "Core i3-12100 12th Gen",
       "title": "Intel Core i3-12100 12th Gen Budget Desktop PC",
-      "current_price": 39000,
+      "current_price": 38699,
       "regular_price": 43450,
-      "discount_bdt": 4450,
+      "discount_bdt": 4751,
       "stock_status": "In Stock",
       "specs": {
         "Features": "Intel Core i3-12100 12th Gen Alder Lake Processor (Tray Box) | MSI PRO H610M-S DDR4 m-ATX Motherboard | Corsair Vengeance LPX 8GB 3200MHz DDR4 Desktop RAM | Colorful CN600 PRO 256GB M.2 NVMe SSD"
@@ -1357,10 +1381,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/35123-05-228x228.webp",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "2026-11-30",
-      "previous_price": 41750,
-      "lowest_price": 38999,
-      "lowest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
+      "last_changed": "2026-12-01",
+      "previous_price": 39000,
+      "lowest_price": 38699,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 41750,
       "highest_price_date": "2026-11-21",
       "previous_stock_status": "In Stock",
@@ -1387,19 +1411,27 @@
           "regular_price": 43450,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 38699,
+          "regular_price": 43450,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "42223",
       "brand": "INTEL",
       "model": "Core i5 14400 14th Gen",
       "title": "Intel Core i5 14400 14th Gen Gaming Desktop PC",
-      "current_price": 185900,
+      "current_price": 184999,
       "regular_price": 205140,
-      "discount_bdt": 19240,
+      "discount_bdt": 20141,
       "stock_status": "In Stock",
       "specs": {
         "Features": "Intel Core i5 14400 14th Gen Raptor Lake Processor | MSI B760 GAMING PLUS WIFI ATX Motherboard | Corsair VENGEANCE 16GB DDR5 6000MHz CL36 Desktop RAM | MSI GeForce RTX 5060 8G VENTUS 2X OC V1 GDDR7 Graphics Card"
@@ -1409,8 +1441,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/42223-07-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-29",
-      "previous_price": 183400,
+      "last_changed": "2026-12-01",
+      "previous_price": 185900,
       "lowest_price": 165999,
       "lowest_price_date": "2026-11-06",
       "highest_price": 185900,
@@ -1448,19 +1480,27 @@
           "regular_price": 205140,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 184999,
+          "regular_price": 205140,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "41588",
       "brand": "INTEL",
       "model": "Core i5 14500 14th Gen",
       "title": "Intel Core i5 14500 14th Gen Desktop PC",
-      "current_price": 63200,
+      "current_price": 62499,
       "regular_price": 71200,
-      "discount_bdt": 8000,
+      "discount_bdt": 8701,
       "stock_status": "In Stock",
       "specs": {
         "Features": "Intel 14th Gen Core i5-14500 Raptor Lake Processor (Tray With Fan) | MSI PRO H610M-S DDR4 m-ATX Motherboard | Colorful CN600 PRO 256GB M.2 NVMe SSD | MSI PAG PANO M110A Micro-ATX Mid Tower Gaming Casing"
@@ -1470,10 +1510,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/41588-228x228.webp",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "2026-11-30",
-      "previous_price": 63500,
-      "lowest_price": 62999,
-      "lowest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
+      "last_changed": "2026-12-01",
+      "previous_price": 63200,
+      "lowest_price": 62499,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 63500,
       "highest_price_date": "2026-11-21",
       "previous_stock_status": "In Stock",
@@ -1500,11 +1540,19 @@
           "regular_price": 71200,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 62499,
+          "regular_price": 71200,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52367",
       "brand": "INTEL",
@@ -1557,15 +1605,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "38993",
       "brand": "INTEL",
       "model": "Core i7 14700K 14th Gen",
       "title": "Intel Core i7 14700K 14th Gen Gaming Desktop PC",
-      "current_price": 215000,
+      "current_price": 212999,
       "regular_price": 236500,
-      "discount_bdt": 21500,
+      "discount_bdt": 23501,
       "stock_status": "In Stock",
       "specs": {
         "Features": "Intel Core i7 14700K 14th Gen Raptor Lake Processor | MSI Z790 GAMING PLUS WIFI DDR5 ATX Motherboard | Corsair VENGEANCE 16GB DDR5 6000MHz CL36 Desktop RAM | MSI GeForce RTX 3060 VENTUS 2X OC 12GB GDDR6 Graphics Card"
@@ -1575,8 +1623,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/38993-05-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-29",
-      "previous_price": 217999,
+      "last_changed": "2026-12-01",
+      "previous_price": 215000,
       "lowest_price": 206999,
       "lowest_price_date": "2026-11-06",
       "highest_price": 217999,
@@ -1614,17 +1662,25 @@
           "regular_price": 236500,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 212999,
+          "regular_price": 236500,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "49920",
       "brand": "INTEL",
       "model": "Core i9 14900K 14th Gen",
       "title": "Intel Core i9 14900K 14th Gen Gaming PC",
-      "current_price": 480500,
+      "current_price": 478999,
       "regular_price": 52890,
       "discount_bdt": 0,
       "stock_status": "In Stock",
@@ -1636,8 +1692,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/49920-07-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-30",
-      "previous_price": 483300,
+      "last_changed": "2026-12-01",
+      "previous_price": 480500,
       "lowest_price": 453999,
       "lowest_price_date": "2026-11-06",
       "highest_price": 483300,
@@ -1675,19 +1731,27 @@
           "regular_price": 52890,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 478999,
+          "regular_price": 52890,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "41485",
       "brand": "INTEL",
       "model": "Core Ultra 5 245K",
       "title": "Intel Core Ultra 5 245K Desktop PC",
-      "current_price": 96999,
+      "current_price": 96499,
       "regular_price": 107800,
-      "discount_bdt": 10801,
+      "discount_bdt": 11301,
       "stock_status": "In Stock",
       "specs": {
         "Features": "Intel Core Ultra 5 245K Arrow Lake Processor | MSI PRO B860M-E LGA 1851 mATX Motherboard | V-Color Manta XSky RGB 16GB DDR5 6000MHz CL36 Desktop RAM | MiPhi MP500G4 512GB M.2 PCIe Gen4 NVMe SSD"
@@ -1697,8 +1761,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/41485-06-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-29",
-      "previous_price": 96000,
+      "last_changed": "2026-12-01",
+      "previous_price": 96999,
       "lowest_price": 93999,
       "lowest_price_date": "2026-11-06",
       "highest_price": 99650,
@@ -1736,19 +1800,27 @@
           "regular_price": 107800,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 96499,
+          "regular_price": 107800,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "39000",
       "brand": "INTEL",
       "model": "Core Ultra 7 265K",
       "title": "Intel Core Ultra 7 265K Gaming Desktop PC",
-      "current_price": 286000,
+      "current_price": 284999,
       "regular_price": 314500,
-      "discount_bdt": 28500,
+      "discount_bdt": 29501,
       "stock_status": "In Stock",
       "specs": {
         "Features": "Intel Core Ultra 7 265K Arrow Lake Processor | MSI MPG Z890 CARBON WIFI LGA 1851 ATX Motherboard | V-Color Manta XFinity DDR5 32GB 6000MHz CL30 RGB Desktop RAM | MSI GeForce RTX 3060 VENTUS 2X OC 12GB Graphics Card"
@@ -1758,8 +1830,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/39000-07-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-29",
-      "previous_price": 286200,
+      "last_changed": "2026-12-01",
+      "previous_price": 286000,
       "lowest_price": 277999,
       "lowest_price_date": "2026-11-06",
       "highest_price": 286200,
@@ -1797,34 +1869,42 @@
           "regular_price": 314500,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 284999,
+          "regular_price": 314500,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "54456",
       "brand": "INTEL",
       "model": "Core Ultra 9 285K",
       "title": "Intel Core Ultra 9 285K Gaming Desktop PC",
-      "current_price": 1999999,
+      "current_price": 2029000,
       "regular_price": 2210980,
-      "discount_bdt": 210981,
+      "discount_bdt": 181980,
       "stock_status": "In Stock",
       "specs": {
-        "Features": "Intel Core Ultra 9 285K Arrow Lake Processor | ASUS ROG MAXIMUS Z890 HERO BTF LGA1851 ATX Motherboard | 2 x Kingston FURY Beast 32GB DDR5 6000MHz CL30 RGB Desktop RAM | ASUS ROG Astral GeForce RTX 5090 32GB GDDR7 OC Edition Graphics Card"
+        "Features": "Intel Core Ultra 9 285K Arrow Lake Processor | ASUS ROG MAXIMUS Z890 HERO BTF LGA1851 ATX Motherboard | 2 x Corsair VENGEANCE RGB 32GB DDR5 6000MHz CL30 Desktop RAM | ASUS ROG Astral GeForce RTX 5090 32GB GDDR7 OC Edition Graphics Card"
       },
-      "specs_summary": "Features: Intel Core Ultra 9 285K Arrow Lake Processor | ASUS ROG MAXIMUS Z890 HERO BTF LGA1851 ATX Motherboard | 2 x Kingston FURY Beast 32GB DDR5 6000MHz CL30 RGB Desktop RAM | ASUS ROG Astral GeForce RTX 5090 32GB GDDR7 OC Edition Graphics Card",
+      "specs_summary": "Features: Intel Core Ultra 9 285K Arrow Lake Processor | ASUS ROG MAXIMUS Z890 HERO BTF LGA1851 ATX Motherboard | 2 x Corsair VENGEANCE RGB 32GB DDR5 6000MHz CL30 Desktop RAM | ASUS ROG Astral GeForce RTX 5090 32GB GDDR7 OC Edition Graphics Card",
       "url": "https://www.startech.com.bd/intel-core-ultra-9-285k-desktop-pc",
-      "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/54456-228x228.webp",
+      "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/54456-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 1999999,
       "lowest_price": 1999999,
       "lowest_price_date": "2026-11-06",
-      "highest_price": 1999999,
-      "highest_price_date": "2026-11-06",
+      "highest_price": 2029000,
+      "highest_price_date": "2026-12-01",
       "previous_stock_status": "In Stock",
       "price_history": [
         {
@@ -1834,11 +1914,19 @@
           "regular_price": 2210980,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 2029000,
+          "regular_price": 2210980,
+          "stock_status": "In Stock",
+          "event": "PRICE_INCREASE"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "45455",
       "brand": "Intel",
@@ -1875,7 +1963,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "53815",
       "brand": "Agent",
@@ -1915,7 +2003,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "51698",
       "brand": "Dell",
@@ -1955,7 +2043,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "49464",
       "brand": "Dell",
@@ -2011,7 +2099,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "47300",
       "brand": "Dell",
@@ -2051,7 +2139,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "47299",
       "brand": "Dell",
@@ -2091,7 +2179,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "47301",
       "brand": "Dell",
@@ -2139,7 +2227,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "46489",
       "brand": "Dell",
@@ -2179,7 +2267,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "46491",
       "brand": "Dell",
@@ -2219,7 +2307,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "46492",
       "brand": "Dell",
@@ -2259,15 +2347,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "51105",
       "brand": "Asus",
       "model": "ExpertCenter AiO P440VAT Core 3 100U 23.8\" FHD",
       "title": "ASUS ExpertCenter AiO P440VAT Core 3 100U 23.8\" FHD All-in-One PC",
-      "current_price": 95000,
+      "current_price": 94000,
       "regular_price": 101990,
-      "discount_bdt": 6990,
+      "discount_bdt": 7990,
       "stock_status": "In Stock",
       "specs": {
         "Processor": "Intel Core 3 100U (10MB Cache, up to 4.7GHz)",
@@ -2280,10 +2368,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/all-in-one-pc/asus/expertcenter-aio-p440vat/expertcenter-aio-p440vat-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-01",
       "previous_price": 95000,
-      "lowest_price": 95000,
-      "lowest_price_date": "2026-11-06",
+      "lowest_price": 94000,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 95000,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -2295,11 +2383,19 @@
           "regular_price": 101990,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 94000,
+          "regular_price": 101990,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52797",
       "brand": "Asus",
@@ -2339,7 +2435,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52803",
       "brand": "Asus",
@@ -2379,7 +2475,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "50441",
       "brand": "Asus",
@@ -2419,7 +2515,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52767",
       "brand": "Asus",
@@ -2459,7 +2555,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52771",
       "brand": "Asus",
@@ -2499,7 +2595,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "51343",
       "brand": "Asus",
@@ -2539,15 +2635,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "49419",
       "brand": "Asus",
       "model": "ExpertCenter P400 CORE 5 210H 23.8\" FHD",
       "title": "ASUS ExpertCenter P400 CORE 5 210H 23.8\" FHD All-in-One PC",
-      "current_price": 118000,
+      "current_price": 115000,
       "regular_price": 129250,
-      "discount_bdt": 11250,
+      "discount_bdt": 14250,
       "stock_status": "In Stock",
       "specs": {
         "Processor": "Intel Core 5 210H (12MB Cache, up to 4.80GHz)",
@@ -2560,8 +2656,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/all-in-one-pc/asus/expertcenter-p440vak/expertcenter-p440vak-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-21",
-      "previous_price": 115000,
+      "last_changed": "2026-12-01",
+      "previous_price": 118000,
       "lowest_price": 115000,
       "lowest_price_date": "2026-11-11",
       "highest_price": 118000,
@@ -2591,11 +2687,19 @@
           "regular_price": 129250,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 115000,
+          "regular_price": 129250,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "46692",
       "brand": "Asus",
@@ -2635,7 +2739,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "46465",
       "brand": "Asus",
@@ -2675,7 +2779,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52776",
       "brand": "Asus",
@@ -2715,7 +2819,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52775",
       "brand": "Asus",
@@ -2755,7 +2859,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "48669",
       "brand": "Asus",
@@ -2803,7 +2907,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52769",
       "brand": "Asus",
@@ -2843,7 +2947,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "46183",
       "brand": "Asus",
@@ -2882,7 +2986,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "36990",
       "brand": "Asus",
@@ -2922,7 +3026,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "36628",
       "brand": "Asus",
@@ -2970,7 +3074,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "48674",
       "brand": "Asus",
@@ -3010,7 +3114,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "40867",
       "brand": "Smart",
@@ -3050,15 +3154,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "40870",
       "brand": "Smart",
       "model": "FlaireSuite AIO Core i5 12th Gen 23.8\" All in One",
       "title": "Smart FlaireSuite AIO Core i5 12th Gen 23.8\" All in One PC",
-      "current_price": 75000,
+      "current_price": 70000,
       "regular_price": 80300,
-      "discount_bdt": 5300,
+      "discount_bdt": 10300,
       "stock_status": "In Stock",
       "specs": {
         "Processor": "Intel Core i5-1235U (12MB Smart Cache, Max Turbo Frequency 4.4 GHz)",
@@ -3071,8 +3175,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/all-in-one-pc/smart/flairesuite-aio/flairesuite-aio-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-19",
-      "previous_price": 70000,
+      "last_changed": "2026-12-01",
+      "previous_price": 75000,
       "lowest_price": 70000,
       "lowest_price_date": "2026-11-11",
       "highest_price": 75000,
@@ -3102,11 +3206,19 @@
           "regular_price": 80300,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 70000,
+          "regular_price": 80300,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "49109",
       "brand": "Value-Top",
@@ -3146,7 +3258,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "49840",
       "brand": "Value-Top",
@@ -3186,7 +3298,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "49103",
       "brand": "Value-Top",
@@ -3226,7 +3338,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "49105",
       "brand": "Value-Top",
@@ -3266,7 +3378,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "40325",
       "brand": "Value-Top",
@@ -3306,7 +3418,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "54453",
       "brand": "Value-Top",
@@ -3346,7 +3458,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "40324",
       "brand": "Value-Top",
@@ -3386,7 +3498,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "49101",
       "brand": "Value-Top",
@@ -3426,7 +3538,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "49107",
       "brand": "Value-Top",
@@ -3466,7 +3578,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "49106",
       "brand": "Value-Top",
@@ -3506,7 +3618,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "47321",
       "brand": "Lenovo",
@@ -3546,7 +3658,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "47320",
       "brand": "Lenovo",
@@ -3586,7 +3698,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "35610",
       "brand": "Lenovo",
@@ -3626,7 +3738,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52442",
       "brand": "Lenovo",
@@ -3666,7 +3778,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52452",
       "brand": "Lenovo",
@@ -3706,7 +3818,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "37061",
       "brand": "Lenovo",
@@ -3754,7 +3866,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "54901",
       "brand": "Lenovo",
@@ -3794,7 +3906,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "37063",
       "brand": "Lenovo",
@@ -3834,7 +3946,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "50604",
       "brand": "Lenovo",
@@ -3874,7 +3986,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52444",
       "brand": "Lenovo",
@@ -3930,7 +4042,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52447",
       "brand": "Lenovo",
@@ -3986,7 +4098,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "48806",
       "brand": "Lenovo",
@@ -4026,7 +4138,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "47322",
       "brand": "Lenovo",
@@ -4074,15 +4186,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "49812",
       "brand": "Lenovo",
       "model": "IdeaCentre Tower 08IAS10 Core Ultra 5 225",
       "title": "Lenovo IdeaCentre Tower 08IAS10 Core Ultra 5 225 Brand PC",
-      "current_price": 97500,
+      "current_price": 96500,
       "regular_price": 104700,
-      "discount_bdt": 7200,
+      "discount_bdt": 8200,
       "stock_status": "In Stock",
       "specs": {
         "Processor": "Intel Core Ultra 5 225 (20MB Cache, up to 4.9GHz)",
@@ -4095,8 +4207,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/brand-pc/lenovo/ideacentre-tower-08ias10/ideacentre-tower-08ias10-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-18",
-      "previous_price": 96500,
+      "last_changed": "2026-12-01",
+      "previous_price": 97500,
       "lowest_price": 96500,
       "lowest_price_date": "2026-11-06",
       "highest_price": 97500,
@@ -4118,11 +4230,19 @@
           "regular_price": 104700,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 96500,
+          "regular_price": 104700,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "47318",
       "brand": "Lenovo",
@@ -4178,7 +4298,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "39647",
       "brand": "Apple",
@@ -4218,7 +4338,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "39644",
       "brand": "Apple",
@@ -4258,7 +4378,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "39645",
       "brand": "Apple",
@@ -4314,7 +4434,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "39638",
       "brand": "Apple",
@@ -4354,7 +4474,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "54353",
       "brand": "Apple",
@@ -4394,7 +4514,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "40357",
       "brand": "Dell",
@@ -4434,7 +4554,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "54454",
       "brand": "Value-Top",
@@ -4474,7 +4594,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "54458",
       "brand": "Value-Top",
@@ -4514,7 +4634,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "54451",
       "brand": "Value-Top",
@@ -4554,7 +4674,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "38792",
       "brand": "Apple",
@@ -4592,7 +4712,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "38793",
       "brand": "Apple",
@@ -4630,7 +4750,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "38795",
       "brand": "Apple",
@@ -4668,7 +4788,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "53424",
       "brand": "Apple",
@@ -4708,7 +4828,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "53423",
       "brand": "Apple",
@@ -4748,7 +4868,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "28922",
       "brand": "Apple",
@@ -4787,7 +4907,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "53425",
       "brand": "Apple",
@@ -4843,7 +4963,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "48083",
       "brand": "MSI",
@@ -4883,7 +5003,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "48081",
       "brand": "MSI",
@@ -4923,7 +5043,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "48446",
       "brand": "AOC",
@@ -4963,7 +5083,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "47086",
       "brand": "Asus",
@@ -5003,7 +5123,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "41837",
       "brand": "Asus",
@@ -5043,7 +5163,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "47072",
       "brand": "Asus",
@@ -5083,7 +5203,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "41830",
       "brand": "Asus",
@@ -5131,7 +5251,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "46186",
       "brand": "Asus",
@@ -5171,7 +5291,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "47087",
       "brand": "Asus",
@@ -5211,7 +5331,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "41825",
       "brand": "Asus",
@@ -5250,7 +5370,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "46188",
       "brand": "Asus",
@@ -5290,7 +5410,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "50661",
       "brand": "Asus",
@@ -5330,7 +5450,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "54151",
       "brand": "Asus",
@@ -5386,7 +5506,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "50663",
       "brand": "Asus",
@@ -5425,7 +5545,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "41363",
       "brand": "Dell",
@@ -5465,7 +5585,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "39778",
       "brand": "Dell",
@@ -5505,7 +5625,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "48379",
       "brand": "Dell",
@@ -5545,7 +5665,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "40023",
       "brand": "Dell",
@@ -5585,7 +5705,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "53817",
       "brand": "Agent",
@@ -5625,7 +5745,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "48334",
       "brand": "Dell",
@@ -5681,7 +5801,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "48527",
       "brand": "Dell",
@@ -5721,15 +5841,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "44266",
       "brand": "HP",
       "model": "Pro Tower 280 G9 Core i7 14th Gen",
       "title": "HP Pro Tower 280 G9 Core i7 14th Gen Brand PC",
-      "current_price": 135000,
-      "regular_price": 148650,
-      "discount_bdt": 13650,
+      "current_price": 130000,
+      "regular_price": 143220,
+      "discount_bdt": 13220,
       "stock_status": "In Stock",
       "specs": {
         "Processor": "Intel Core i7-14700 (33MB L3 Cache, up to 5.4GHz)",
@@ -5742,10 +5862,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/brand-pc/hp-aio/pro-tower-290-g9/pro-tower-290-g9-03-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-25",
-      "previous_price": 133000,
-      "lowest_price": 133000,
-      "lowest_price_date": "2026-11-19",
+      "last_changed": "2026-12-01",
+      "previous_price": 135000,
+      "lowest_price": 130000,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 137000,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -5773,11 +5893,19 @@
           "regular_price": 148650,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 130000,
+          "regular_price": 143220,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "51376",
       "brand": "Dell",
@@ -5825,7 +5953,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "53414",
       "brand": "Dell",
@@ -5865,7 +5993,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "49466",
       "brand": "Dell",
@@ -5905,7 +6033,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "49468",
       "brand": "Dell",
@@ -5945,7 +6073,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "51379",
       "brand": "Dell",
@@ -5985,7 +6113,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "44714",
       "brand": "Asus",
@@ -6025,15 +6153,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "54301",
       "brand": "AMD",
       "model": "Ryzen 3 2200G",
       "title": "AMD Ryzen 3 2200G Budget Desktop PC",
-      "current_price": 22999,
-      "regular_price": 26800,
-      "discount_bdt": 3801,
+      "current_price": 22699,
+      "regular_price": 27500,
+      "discount_bdt": 4801,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 3 2200G Desktop Processor with Radeon Vega 8 Graphics | XENTHRA XN-B450M-PRO AMD AM4 mATX Motherboard | KingBank KJXB 8GB DDR4 3200MHz Desktop RAM | COLORFUL SL500 256GB 2.5'' SATA III SSD"
@@ -6043,10 +6171,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/54301-03-228x228.webp",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "2026-11-30",
-      "previous_price": 23499,
-      "lowest_price": 22999,
-      "lowest_price_date": "2026-11-30",
+      "last_changed": "2026-12-01",
+      "previous_price": 22999,
+      "lowest_price": 22699,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 23999,
       "highest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
       "previous_stock_status": "In Stock",
@@ -6073,11 +6201,19 @@
           "regular_price": 26800,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 22699,
+          "regular_price": 27500,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "47054",
       "brand": "AMD",
@@ -6113,7 +6249,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52802",
       "brand": "AMD",
@@ -6157,15 +6293,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "54300",
       "brand": "AMD",
       "model": "Ryzen 5 2400G",
       "title": "AMD Ryzen 5 2400G Budget Desktop PC",
-      "current_price": 24100,
+      "current_price": 23999,
       "regular_price": 26510,
-      "discount_bdt": 2410,
+      "discount_bdt": 2511,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 5 2400G Desktop Processor with Radeon RX Vega 11 Graphics | XENTHRA XN-B450M-PRO AMD AM4 mATX Motherboard | KingBank KJXB 8GB DDR4 3200MHz Desktop RAM | COLORFUL SL500 256GB 2.5'' SATA III SSD"
@@ -6175,10 +6311,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/54300-03-228x228.webp",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "2026-11-30",
-      "previous_price": 24999,
-      "lowest_price": 24100,
-      "lowest_price_date": "2026-11-30",
+      "last_changed": "2026-12-01",
+      "previous_price": 24100,
+      "lowest_price": 23999,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 24999,
       "highest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
       "previous_stock_status": "In Stock",
@@ -6197,19 +6333,27 @@
           "regular_price": 26510,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 23999,
+          "regular_price": 26510,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "31744",
       "brand": "AMD",
       "model": "Ryzen 5 2400G",
       "title": "AMD Ryzen 5 2400G Desktop PC",
-      "current_price": 30999,
+      "current_price": 30499,
       "regular_price": 39269,
-      "discount_bdt": 8270,
+      "discount_bdt": 8770,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 5 2400G Desktop Processor with Radeon RX Vega 11 Graphics | XENTHRA XN-B450M-PRO AMD AM4 mATX Motherboard | KingBank KJXB 8GB DDR4 3200MHz Desktop RAM | Alimoto 22C 21.5\" 100Hz FHD IPS Monitor"
@@ -6219,10 +6363,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/31744-00-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-29",
-      "last_changed": "2026-11-29",
+      "last_changed": "2026-12-01",
       "previous_price": 30999,
-      "lowest_price": 30999,
-      "lowest_price_date": "2026-11-29",
+      "lowest_price": 30499,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 30999,
       "highest_price_date": "2026-11-29",
       "previous_stock_status": "In Stock",
@@ -6234,19 +6378,27 @@
           "regular_price": 39269,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 30499,
+          "regular_price": 39269,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "44878",
       "brand": "AMD",
       "model": "Ryzen 5 3400G",
       "title": "AMD Ryzen 5 3400G Processor Gaming Desktop PC",
-      "current_price": 28999,
-      "regular_price": 31900,
-      "discount_bdt": 2901,
+      "current_price": 28799,
+      "regular_price": 33000,
+      "discount_bdt": 4201,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 5 3400G Processor with Radeon RX Vega 11 Graphics | MSI A520M-A Pro AM4 AMD Micro-ATX Motherboard | Netac Shadow III 8GB DDR4 3200MHz Desktop RAM | Colorful CN600 PRO 256GB M.2 NVMe SSD"
@@ -6256,10 +6408,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/44878-228x228.webp",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "Fri 06 Nov 2026 12:49 PM Friday",
+      "last_changed": "2026-12-01",
       "previous_price": 28999,
-      "lowest_price": 28999,
-      "lowest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
+      "lowest_price": 28799,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 28999,
       "highest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
       "previous_stock_status": "In Stock",
@@ -6270,19 +6422,27 @@
           "regular_price": 31900,
           "stock_status": "In Stock",
           "event": "INITIAL"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 28799,
+          "regular_price": 33000,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "47053",
       "brand": "AMD",
       "model": "Ryzen 5 3400G",
       "title": "AMD Ryzen 5 3400G Desktop PC",
-      "current_price": 35999,
+      "current_price": 35499,
       "regular_price": 42788,
-      "discount_bdt": 6789,
+      "discount_bdt": 7289,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 5 3400G Processor with Radeon RX Vega 11 Graphics | MSI A520M-A Pro AM4 AMD Micro-ATX Motherboard | KingBank KJXB 8GB DDR4 3200MHz Desktop RAM | Eurovision EV-GT2200 21.45\" 100Hz FHD Monitor"
@@ -6292,10 +6452,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/47053-00-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-29",
-      "last_changed": "2026-11-29",
+      "last_changed": "2026-12-01",
       "previous_price": 35999,
-      "lowest_price": 35999,
-      "lowest_price_date": "2026-11-29",
+      "lowest_price": 35499,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 35999,
       "highest_price_date": "2026-11-29",
       "previous_stock_status": "In Stock",
@@ -6307,11 +6467,19 @@
           "regular_price": 42788,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 35499,
+          "regular_price": 42788,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "40261",
       "brand": "AMD",
@@ -6347,15 +6515,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "49914",
       "brand": "AMD",
       "model": "Ryzen 5 5600",
       "title": "AMD Ryzen 5 5600 Desktop PC",
-      "current_price": 48410,
-      "regular_price": 54500,
-      "discount_bdt": 6090,
+      "current_price": 48499,
+      "regular_price": 54300,
+      "discount_bdt": 5801,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 5 5600 Processor | GIGABYTE B450M K AMD AM4 Micro ATX Motherboard | Corsair Vengeance LPX 8GB 3200MHz DDR4 Desktop RAM | MSI GT 710 2GD3H LP 2GB DDR3 Gaming Graphic Card"
@@ -6365,8 +6533,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/49914-05-228x228.webp",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "2026-11-30",
-      "previous_price": 52700,
+      "last_changed": "2026-12-01",
+      "previous_price": 48410,
       "lowest_price": 47999,
       "lowest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
       "highest_price": 52700,
@@ -6395,11 +6563,19 @@
           "regular_price": 54500,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 48499,
+          "regular_price": 54300,
+          "stock_status": "In Stock",
+          "event": "PRICE_INCREASE"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "38204",
       "brand": "AMD",
@@ -6443,15 +6619,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "38482",
       "brand": "AMD",
       "model": "Ryzen 5 7500F",
       "title": "AMD Ryzen 5 7500F Gaming PC",
-      "current_price": 128000,
+      "current_price": 127499,
       "regular_price": 140500,
-      "discount_bdt": 12500,
+      "discount_bdt": 13001,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 5 7500F Processor | Asus PRIME A620M-K AM5 mATX Motherboard | Corsair VENGEANCE RGB 16GB DDR5 6000MHz RAM | MSI GeForce RTX 3050 VENTUS 2X E 6G OC GDDR6 Graphics Card"
@@ -6461,8 +6637,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/38482-09-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-29",
-      "previous_price": 125500,
+      "last_changed": "2026-12-01",
+      "previous_price": 128000,
       "lowest_price": 118999,
       "lowest_price_date": "2026-11-06",
       "highest_price": 128000,
@@ -6500,11 +6676,19 @@
           "regular_price": 140500,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 127499,
+          "regular_price": 140500,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "46144",
       "brand": "AMD",
@@ -6549,7 +6733,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "38905",
       "brand": "AMD",
@@ -6594,15 +6778,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "44051",
       "brand": "AMD",
       "model": "Ryzen 5 8400F",
       "title": "AMD Ryzen 5 8400F Gaming Desktop PC",
-      "current_price": 150800,
+      "current_price": 149499,
       "regular_price": 165700,
-      "discount_bdt": 14900,
+      "discount_bdt": 16201,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 5 8400F Processor | MSI PRO B650M-B DDR5 AMD AM5 m-ATX Motherboard | Corsair VENGEANCE RGB 16GB DDR5 6000MHz CL36 Desktop RAM | MSI GeForce RTX 5050 8G VENTUS 2X OC 8GB GDDR6 Graphics Card"
@@ -6612,8 +6796,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/44051-09-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-29",
-      "previous_price": 147999,
+      "last_changed": "2026-12-01",
+      "previous_price": 150800,
       "lowest_price": 138700,
       "lowest_price_date": "2026-11-21",
       "highest_price": 150800,
@@ -6651,19 +6835,27 @@
           "regular_price": 165700,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 149499,
+          "regular_price": 165700,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "45276",
       "brand": "AMD",
       "model": "Ryzen 5 8500G",
       "title": "AMD Ryzen 5 8500G Gaming Desktop PC",
-      "current_price": 59700,
+      "current_price": 58999,
       "regular_price": 65670,
-      "discount_bdt": 5970,
+      "discount_bdt": 6671,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 5 8500G Processor with Radeon Graphics | MSI PRO B650M-B DDR5 AMD AM5 m-ATX Motherboard | V-Color Manta XFinity RGB 8GB DDR5 6000MHz CL36 Desktop RAM | Colorful CN600 512GB M.2 NVMe SSD"
@@ -6673,8 +6865,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/45276-05-228x228.webp",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "2026-11-30",
-      "previous_price": 61999,
+      "last_changed": "2026-12-01",
+      "previous_price": 59700,
       "lowest_price": 57999,
       "lowest_price_date": "Fri 06 Nov 2026 12:49 PM Friday",
       "highest_price": 61999,
@@ -6703,19 +6895,27 @@
           "regular_price": 65670,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 58999,
+          "regular_price": 65670,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "35550",
       "brand": "AMD",
       "model": "Ryzen 5 8500G",
       "title": "AMD Ryzen 5 8500G Budget Desktop PC",
-      "current_price": 67999,
+      "current_price": 67499,
       "regular_price": 77933,
-      "discount_bdt": 9934,
+      "discount_bdt": 10434,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 5 8500G Processor with Radeon Graphics | MSI PRO B650M-B DDR5 AMD AM5 m-ATX Motherboard | V-Color Manta XFinity RGB 8GB DDR5 6000MHz CL36 Desktop RAM | GEESUU BAFANG M215LF2 21.5\" 100Hz FHD IPS Monitor"
@@ -6725,10 +6925,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/35550-00-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-29",
-      "last_changed": "2026-11-29",
+      "last_changed": "2026-12-01",
       "previous_price": 67999,
-      "lowest_price": 67999,
-      "lowest_price_date": "2026-11-29",
+      "lowest_price": 67499,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 67999,
       "highest_price_date": "2026-11-29",
       "previous_stock_status": "In Stock",
@@ -6740,11 +6940,19 @@
           "regular_price": 77933,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 67499,
+          "regular_price": 77933,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "34922",
       "brand": "AMD",
@@ -6789,7 +6997,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "37269",
       "brand": "AMD",
@@ -6826,7 +7034,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "50486",
       "brand": "AMD",
@@ -6870,15 +7078,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52291",
       "brand": "AMD",
       "model": "Ryzen 5 PRO 5650GE",
       "title": "AMD Ryzen 5 PRO 5650GE Desktop PC",
-      "current_price": 40550,
+      "current_price": 39999,
       "regular_price": 45200,
-      "discount_bdt": 4650,
+      "discount_bdt": 5201,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 5 PRO 5650GE Processor with Radeon Graphics | GIGABYTE B450M K AMD AM4 Micro ATX Motherboard | KingBank KJXB 8GB DDR4 3200MHz Desktop RAM | Colorful CN600 PRO 256GB M.2 NVMe SSD"
@@ -6888,8 +7096,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/52291-03-228x228.webp",
       "detail_fetched": true,
       "first_seen": "Fri 06 Nov 2026 12:49 PM Friday",
-      "last_changed": "2026-11-30",
-      "previous_price": 38999,
+      "last_changed": "2026-12-01",
+      "previous_price": 40550,
       "lowest_price": 36999,
       "lowest_price_date": "2026-11-11",
       "highest_price": 40550,
@@ -6934,11 +7142,19 @@
           "regular_price": 45200,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 39999,
+          "regular_price": 45200,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "31452",
       "brand": "AMD",
@@ -6982,15 +7198,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "39796",
       "brand": "AMD",
       "model": "Ryzen 7 7700",
       "title": "AMD Ryzen 7 7700 Gaming PC",
-      "current_price": 213199,
+      "current_price": 212999,
       "regular_price": 232719,
-      "discount_bdt": 19520,
+      "discount_bdt": 19720,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 7 7700 Gaming Processor | GIGABYTE B850M GAMING X WIFI6E AMD AM5 DDR5 Micro ATX Motherboard | Corsair VENGEANCE RGB 16GB DDR5 6000MHz RAM | MSI GeForce RTX 5060 8G VENTUS 2X OC V1 GDDR7 Graphics Card"
@@ -7000,8 +7216,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/39796-08-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-29",
-      "previous_price": 197999,
+      "last_changed": "2026-12-01",
+      "previous_price": 213199,
       "lowest_price": 197999,
       "lowest_price_date": "2026-11-06",
       "highest_price": 213199,
@@ -7023,19 +7239,27 @@
           "regular_price": 232719,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 212999,
+          "regular_price": 232719,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "38906",
       "brand": "AMD",
       "model": "Ryzen 7 7700",
       "title": "AMD Ryzen 7 7700 Budget Desktop PC",
-      "current_price": 74999,
+      "current_price": 74499,
       "regular_price": 86429,
-      "discount_bdt": 11430,
+      "discount_bdt": 11930,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 7 7700 Gaming Processor | GIGABYTE B650M H AM5 Micro-ATX Motherboard | V-Color Manta XFinity RGB 8GB DDR5 6000MHz CL36 Desktop RAM | MSI PRO MP225 E12L 22\" 120hz FHD IPS Business Monitor"
@@ -7045,10 +7269,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/38906-00-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-29",
-      "last_changed": "2026-11-29",
+      "last_changed": "2026-12-01",
       "previous_price": 74999,
-      "lowest_price": 74999,
-      "lowest_price_date": "2026-11-29",
+      "lowest_price": 74499,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 74999,
       "highest_price_date": "2026-11-29",
       "previous_stock_status": "In Stock",
@@ -7060,19 +7284,27 @@
           "regular_price": 86429,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 74499,
+          "regular_price": 86429,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "39241",
       "brand": "AMD",
       "model": "Ryzen 7 7700 Budget",
       "title": "AMD Ryzen 7 7700 Budget Gaming Desktop PC",
-      "current_price": 65800,
+      "current_price": 65499,
       "regular_price": 72380,
-      "discount_bdt": 6580,
+      "discount_bdt": 6881,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 7 7700 Gaming Processor | MSI PRO B650M-B DDR5 AMD AM5 m-ATX Motherboard | V-Color Manta XFinity RGB 8GB DDR5 6000MHz CL36 Desktop RAM | Colorful CN600 512GB M.2 NVMe SSD"
@@ -7082,10 +7314,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/39241-07-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-30",
-      "previous_price": 70200,
-      "lowest_price": 65800,
-      "lowest_price_date": "2026-11-30",
+      "last_changed": "2026-12-01",
+      "previous_price": 65800,
+      "lowest_price": 65499,
+      "lowest_price_date": "2026-12-01",
       "highest_price": 70200,
       "highest_price_date": "2026-11-21",
       "previous_stock_status": "In Stock",
@@ -7113,19 +7345,27 @@
           "regular_price": 72380,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 65499,
+          "regular_price": 72380,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "53900",
       "brand": "AMD",
       "model": "Ryzen 7 7800X3D",
       "title": "AMD Ryzen 7 7800X3D Gaming PC",
-      "current_price": 249999,
+      "current_price": 247999,
       "regular_price": 273900,
-      "discount_bdt": 23901,
+      "discount_bdt": 25901,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 7 7800X3D Processor | GIGABYTE B650M D3HP DDR5 AM5 Motherboard | V-Color Manta XSky RGB 16GB DDR5 6000MHz CL36 Desktop RAM | PNY GeForce RTX 5060 Ti 16GB OC Dual Fan GDDR7 Graphics Card"
@@ -7135,8 +7375,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/53900-02-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-29",
-      "previous_price": 249000,
+      "last_changed": "2026-12-01",
+      "previous_price": 249999,
       "lowest_price": 234999,
       "lowest_price_date": "2026-11-06",
       "highest_price": 249999,
@@ -7174,19 +7414,27 @@
           "regular_price": 273900,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 247999,
+          "regular_price": 273900,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "38908",
       "brand": "AMD",
       "model": "Ryzen 7 8700G",
       "title": "AMD Ryzen 7 8700G Budget Desktop PC",
-      "current_price": 93500,
+      "current_price": 92999,
       "regular_price": 101799,
-      "discount_bdt": 8299,
+      "discount_bdt": 8800,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 7 8700G Processor with Radeon Graphics | GIGABYTE A620M H AM5 Micro-ATX Motherboard | Corsair VENGEANCE 16GB DDR5 6000MHz CL38 Desktop RAM | Team MP44L 500GB M.2 PCIe Gen4 NVMe SSD"
@@ -7196,8 +7444,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/38908-06-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-29",
-      "previous_price": 92500,
+      "last_changed": "2026-12-01",
+      "previous_price": 93500,
       "lowest_price": 89999,
       "lowest_price_date": "2026-11-06",
       "highest_price": 93500,
@@ -7235,11 +7483,19 @@
           "regular_price": 101799,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 92999,
+          "regular_price": 101799,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "53896",
       "brand": "AMD",
@@ -7284,15 +7540,15 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "53904",
       "brand": "AMD",
       "model": "Ryzen 9 7950X",
       "title": "AMD Ryzen 9 7950X Gaming PC",
-      "current_price": 372400,
+      "current_price": 371999,
       "regular_price": 409500,
-      "discount_bdt": 37100,
+      "discount_bdt": 37501,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 9 7950X Processor | MSI B850M GAMING PLUS WIFI7 AM5 mATX Motherboard | V-Color Manta XSky RGB 16GB DDR5 6000MHz CL28 Desktop RAM | MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC 16GB GDDR7 Graphics Card"
@@ -7302,8 +7558,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/53904-02-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-23",
-      "previous_price": 357200,
+      "last_changed": "2026-12-01",
+      "previous_price": 372400,
       "lowest_price": 355999,
       "lowest_price_date": "2026-11-06",
       "highest_price": 372400,
@@ -7333,19 +7589,27 @@
           "regular_price": 409500,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 371999,
+          "regular_price": 409500,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "53902",
       "brand": "AMD",
       "model": "Ryzen 9 7950X3D",
       "title": "AMD Ryzen 9 7950X3D Gaming PC",
-      "current_price": 458000,
+      "current_price": 456999,
       "regular_price": 503000,
-      "discount_bdt": 45000,
+      "discount_bdt": 46001,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 9 7950X3D Gaming Processor | ASRock X870 RIPTIDE WIFI AM5 ATX Motherboard | TEAM T-FORCE DELTA RGB 32GB DDR5 6000MHz CL30 Gaming Desktop RAM | MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC 16GB GDDR7 Graphics Card"
@@ -7355,8 +7619,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/53902-02-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-30",
-      "previous_price": 463400,
+      "last_changed": "2026-12-01",
+      "previous_price": 458000,
       "lowest_price": 417999,
       "lowest_price_date": "2026-11-06",
       "highest_price": 463400,
@@ -7394,19 +7658,27 @@
           "regular_price": 503000,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 456999,
+          "regular_price": 503000,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "49915",
       "brand": "AMD",
       "model": "Ryzen 9 9900X",
       "title": "AMD Ryzen 9 9900X Gaming PC",
-      "current_price": 514000,
+      "current_price": 512999,
       "regular_price": 565300,
-      "discount_bdt": 51300,
+      "discount_bdt": 52301,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 9 9900X Gaming Processor | ASRock X870 Steel Legend WiFi AM5 DDR5 ATX Motherboard | TEAM T-FORCE DELTA RGB 32GB DDR5 6000MHz CL30 Gaming Desktop RAM | MSI GeForce RTX 5080 16G VENTUS 3X OC 16GB GDDR7 Graphics Card"
@@ -7416,8 +7688,8 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/49915-06-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-30",
-      "previous_price": 512499,
+      "last_changed": "2026-12-01",
+      "previous_price": 514000,
       "lowest_price": 465999,
       "lowest_price_date": "2026-11-21",
       "highest_price": 514000,
@@ -7455,19 +7727,27 @@
           "regular_price": 565300,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 512999,
+          "regular_price": 565300,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "53908",
       "brand": "AMD",
       "model": "Ryzen 9 9950X3D2",
       "title": "AMD Ryzen 9 9950X3D2 Gaming PC With Monitor",
-      "current_price": 1035500,
+      "current_price": 1054000,
       "regular_price": 1212200,
-      "discount_bdt": 176700,
+      "discount_bdt": 158200,
       "stock_status": "In Stock",
       "specs": {
         "Features": "AMD Ryzen 9 9950X3D2 Dual Edition Desktop Processor (Tray Box) | MSI MEG X870E ACE MAX AMD AM5 ATX Motherboard | MSI GeForce RTX 5080 16G VENTUS 3X OC 16GB GDDR7 Graphics Card | MSI MPG 491CQPX QD-OLED 49\" DQHD 240Hz Curved Gaming Monitor"
@@ -7477,12 +7757,12 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/53908-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-21",
-      "previous_price": 1029999,
+      "last_changed": "2026-12-01",
+      "previous_price": 1035500,
       "lowest_price": 1029999,
       "lowest_price_date": "2026-11-06",
-      "highest_price": 1035500,
-      "highest_price_date": "2026-11-21",
+      "highest_price": 1054000,
+      "highest_price_date": "2026-12-01",
       "previous_stock_status": "In Stock",
       "price_history": [
         {
@@ -7500,11 +7780,19 @@
           "regular_price": 1212200,
           "stock_status": "In Stock",
           "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-12-01",
+          "timestamp": "Tue 01 Dec 2026 02:13 PM Tuesday",
+          "price": 1054000,
+          "regular_price": 1212200,
+          "stock_status": "In Stock",
+          "event": "PRICE_INCREASE"
         }
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "53812",
       "brand": "My",
@@ -7544,7 +7832,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "38361",
       "brand": "Intel",
@@ -7584,7 +7872,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "33221",
       "brand": "Lenovo",
@@ -7624,7 +7912,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "44872",
       "brand": "Lenovo",
@@ -7664,7 +7952,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "44875",
       "brand": "Lenovo",
@@ -7712,7 +8000,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "47451",
       "brand": "Lenovo",
@@ -7752,7 +8040,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "36423",
       "brand": "Lenovo",
@@ -7792,7 +8080,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "44874",
       "brand": "Lenovo",
@@ -7832,7 +8120,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "48915",
       "brand": "Lenovo",
@@ -7872,7 +8160,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "50705",
       "brand": "Lenovo",
@@ -7936,7 +8224,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "49950",
       "brand": "Lenovo",
@@ -7976,7 +8264,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52981",
       "brand": "Walton",
@@ -8016,7 +8304,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52988",
       "brand": "Walton",
@@ -8056,7 +8344,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52997",
       "brand": "Walton",
@@ -8096,7 +8384,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "35491",
       "brand": "Walton",
@@ -8136,7 +8424,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52994",
       "brand": "Walton",
@@ -8176,7 +8464,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "50400",
       "brand": "Acer",
@@ -8215,7 +8503,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "52120",
       "brand": "Acer",
@@ -8255,7 +8543,7 @@
       ]
     },
     {
-      "extract-date": "Mon 30 Nov 2026 05:33 AM Monday",
+      "extract-date": "Tue 01 Dec 2026 02:13 PM Tuesday",
       "category": "desktops",
       "product_id": "51702",
       "brand": "Acer",
