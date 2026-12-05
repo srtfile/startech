@@ -1,11 +1,11 @@
 {
-  "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+  "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
   "category": "ram",
   "sorted_by": "model",
   "total_items": 444,
   "products": [
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53610",
       "brand": "Huadisk",
@@ -53,7 +53,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "35969",
       "brand": "Lexar",
@@ -93,7 +93,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25677",
       "brand": "Lexar",
@@ -133,7 +133,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25682",
       "brand": "Lexar",
@@ -173,7 +173,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25683",
       "brand": "Lexar",
@@ -213,7 +213,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53609",
       "brand": "Huadisk",
@@ -292,7 +292,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53611",
       "brand": "Huadisk",
@@ -372,16 +372,16 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51408",
       "brand": "ADATA",
       "model": "8GB DDR5 5600MHz CL46 U-DIMM",
       "title": "Adata 8GB DDR5 5600MHz CL46 U-DIMM Desktop RAM",
-      "current_price": 16800,
-      "regular_price": 18120,
-      "discount_bdt": 1320,
-      "stock_status": "In Stock",
+      "current_price": 0,
+      "regular_price": 0,
+      "discount_bdt": 0,
+      "stock_status": "Out Of Stock",
       "specs": {
         "Memory Capacity": "8GB",
         "Memory Type": "DDR5",
@@ -393,7 +393,7 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ram/adata/8gb-ddr5-5600mhz-udimm/8gb-ddr5-5600mhz-udimm-01-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
+      "last_changed": "2026-12-06",
       "previous_price": 16800,
       "lowest_price": 16800,
       "lowest_price_date": "2026-11-06",
@@ -408,11 +408,19 @@
           "regular_price": 18120,
           "stock_status": "In Stock",
           "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-12-06",
+          "timestamp": "Sun 06 Dec 2026 05:39 AM Sunday",
+          "price": 0,
+          "regular_price": 0,
+          "stock_status": "Out Of Stock",
+          "event": "OUT_OF_STOCK"
         }
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25755",
       "brand": "G.SKILL",
@@ -459,7 +467,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "26290",
       "brand": "G.Skill",
@@ -499,7 +507,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51780",
       "brand": "G.SKILL",
@@ -555,7 +563,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32661",
       "brand": "Lexar",
@@ -595,7 +603,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32659",
       "brand": "Lexar",
@@ -635,7 +643,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25686",
       "brand": "Lexar",
@@ -675,7 +683,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32656",
       "brand": "Lexar",
@@ -715,7 +723,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32658",
       "brand": "Lexar",
@@ -755,7 +763,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "52369",
       "brand": "Lexar",
@@ -795,7 +803,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51000",
       "brand": "Lexar",
@@ -835,7 +843,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "27782",
       "brand": "Netac",
@@ -874,7 +882,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "27783",
       "brand": "Netac",
@@ -921,7 +929,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44758",
       "brand": "Netac",
@@ -961,7 +969,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44757",
       "brand": "Netac",
@@ -1009,7 +1017,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44780",
       "brand": "Netac",
@@ -1057,7 +1065,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "47402",
       "brand": "Netac",
@@ -1097,7 +1105,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "27796",
       "brand": "Netac",
@@ -1137,7 +1145,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "27797",
       "brand": "Netac",
@@ -1176,7 +1184,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "30787",
       "brand": "Colorful",
@@ -1216,7 +1224,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "30789",
       "brand": "Colorful",
@@ -1256,7 +1264,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "52206",
       "brand": "Colorful",
@@ -1312,7 +1320,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "30785",
       "brand": "Colorful",
@@ -1352,7 +1360,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "30788",
       "brand": "Colorful",
@@ -1392,7 +1400,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44802",
       "brand": "Colorful",
@@ -1432,7 +1440,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44803",
       "brand": "Colorful",
@@ -1472,7 +1480,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "35774",
       "brand": "Colorful",
@@ -1512,7 +1520,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "37495",
       "brand": "Colorful",
@@ -1552,7 +1560,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "30790",
       "brand": "Colorful",
@@ -1592,7 +1600,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "35779",
       "brand": "Colorful",
@@ -1632,7 +1640,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "19986",
       "brand": "Team",
@@ -1669,7 +1677,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "21698",
       "brand": "Team",
@@ -1706,7 +1714,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "21699",
       "brand": "Team",
@@ -1743,7 +1751,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "14158",
       "brand": "Team",
@@ -1780,44 +1788,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
-      "category": "ram",
-      "product_id": "12762",
-      "brand": "Team",
-      "model": "Delta RGB",
-      "title": "Team Delta RGB 16GB DDR4 3200MHz Desktop RAM",
-      "current_price": 0,
-      "regular_price": 0,
-      "discount_bdt": 0,
-      "stock_status": "Out Of Stock",
-      "specs": {
-        "Features": "Capacity 16GB | Data transfer  bandwidth 25,600 MB/s | Tested Latency CL16-18-18-38 | Tested Voltage 1.35V"
-      },
-      "specs_summary": "Features: Capacity 16GB | Data transfer  bandwidth 25,600 MB/s | Tested Latency CL16-18-18-38 | Tested Voltage 1.35V",
-      "url": "https://www.startech.com.bd/team-delta-rgb-16-gb-ram",
-      "image_url": "https://www.startech.com.bd/image/cache/catalog/component/ram/team/delta-16gb/delta-16gb-228x228.jpg",
-      "detail_fetched": true,
-      "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
-      "previous_price": 0,
-      "lowest_price": 0,
-      "lowest_price_date": "",
-      "highest_price": 0,
-      "highest_price_date": "",
-      "previous_stock_status": "Out Of Stock",
-      "price_history": [
-        {
-          "date": "2026-11-06",
-          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
-          "price": 0,
-          "regular_price": 0,
-          "stock_status": "Out Of Stock",
-          "event": "FIRST_SEEN"
-        }
-      ]
-    },
-    {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "12753",
       "brand": "Team",
@@ -1870,7 +1841,44 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
+      "category": "ram",
+      "product_id": "12762",
+      "brand": "Team",
+      "model": "Delta RGB",
+      "title": "Team Delta RGB 16GB DDR4 3200MHz Desktop RAM",
+      "current_price": 0,
+      "regular_price": 0,
+      "discount_bdt": 0,
+      "stock_status": "Out Of Stock",
+      "specs": {
+        "Features": "Capacity 16GB | Data transfer  bandwidth 25,600 MB/s | Tested Latency CL16-18-18-38 | Tested Voltage 1.35V"
+      },
+      "specs_summary": "Features: Capacity 16GB | Data transfer  bandwidth 25,600 MB/s | Tested Latency CL16-18-18-38 | Tested Voltage 1.35V",
+      "url": "https://www.startech.com.bd/team-delta-rgb-16-gb-ram",
+      "image_url": "https://www.startech.com.bd/image/cache/catalog/component/ram/team/delta-16gb/delta-16gb-228x228.jpg",
+      "detail_fetched": true,
+      "first_seen": "2026-11-06",
+      "last_changed": "2026-11-06",
+      "previous_price": 0,
+      "lowest_price": 0,
+      "lowest_price_date": "",
+      "highest_price": 0,
+      "highest_price_date": "",
+      "previous_stock_status": "Out Of Stock",
+      "price_history": [
+        {
+          "date": "2026-11-06",
+          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
+          "price": 0,
+          "regular_price": 0,
+          "stock_status": "Out Of Stock",
+          "event": "FIRST_SEEN"
+        }
+      ]
+    },
+    {
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "38948",
       "brand": "Team",
@@ -1910,7 +1918,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31505",
       "brand": "Team",
@@ -1950,7 +1958,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "41251",
       "brand": "Team",
@@ -1990,7 +1998,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "38960",
       "brand": "Team",
@@ -2030,7 +2038,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "38965",
       "brand": "Team",
@@ -2110,7 +2118,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "33262",
       "brand": "Team",
@@ -2150,7 +2158,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "33261",
       "brand": "Team",
@@ -2190,7 +2198,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "33273",
       "brand": "Team",
@@ -2230,7 +2238,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "33274",
       "brand": "Team",
@@ -2270,7 +2278,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "46499",
       "brand": "Team",
@@ -2318,7 +2326,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "46505",
       "brand": "Team",
@@ -2358,7 +2366,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "46501",
       "brand": "Team",
@@ -2398,7 +2406,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "46503",
       "brand": "Team",
@@ -2438,7 +2446,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25943",
       "brand": "Team",
@@ -2478,7 +2486,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25948",
       "brand": "Team",
@@ -2518,7 +2526,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32278",
       "brand": "Team",
@@ -2558,7 +2566,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32309",
       "brand": "Team",
@@ -2598,7 +2606,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "38946",
       "brand": "Team",
@@ -2638,7 +2646,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "33276",
       "brand": "Team",
@@ -2678,7 +2686,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "36887",
       "brand": "Team",
@@ -2718,7 +2726,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "36890",
       "brand": "Team",
@@ -2758,7 +2766,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "37067",
       "brand": "Team",
@@ -2798,7 +2806,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31506",
       "brand": "Team",
@@ -2838,7 +2846,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25946",
       "brand": "Team",
@@ -2878,7 +2886,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25955",
       "brand": "Team",
@@ -2918,7 +2926,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "43695",
       "brand": "Team",
@@ -2958,7 +2966,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "33269",
       "brand": "Team",
@@ -2998,7 +3006,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31054",
       "brand": "Corsair",
@@ -3038,7 +3046,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31839",
       "brand": "Corsair",
@@ -3078,7 +3086,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "22726",
       "brand": "Corsair",
@@ -3118,7 +3126,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32047",
       "brand": "Corsair",
@@ -3158,7 +3166,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "23214",
       "brand": "Corsair",
@@ -3198,7 +3206,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "20595",
       "brand": "Corsair",
@@ -3237,7 +3245,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "21455",
       "brand": "Corsair",
@@ -3277,7 +3285,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31834",
       "brand": "Corsair",
@@ -3317,7 +3325,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "10883",
       "brand": "Corsair",
@@ -3357,7 +3365,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "29617",
       "brand": "Corsair",
@@ -3397,7 +3405,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32049",
       "brand": "Corsair",
@@ -3437,7 +3445,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45053",
       "brand": "Corsair",
@@ -3477,7 +3485,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "48614",
       "brand": "Team",
@@ -3517,7 +3525,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "48616",
       "brand": "Team",
@@ -3557,7 +3565,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "24291",
       "brand": "Team",
@@ -3596,7 +3604,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "10572",
       "brand": "Team",
@@ -3633,7 +3641,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32165",
       "brand": "G.Skill",
@@ -3673,7 +3681,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32164",
       "brand": "G.Skill",
@@ -3713,7 +3721,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25761",
       "brand": "G.Skill",
@@ -3753,7 +3761,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "26849",
       "brand": "G.SKILL",
@@ -3809,7 +3817,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "39588",
       "brand": "Kingston",
@@ -3848,7 +3856,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "21450",
       "brand": "Kingston",
@@ -3904,7 +3912,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "37786",
       "brand": "Kingston",
@@ -3944,7 +3952,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "26175",
       "brand": "Kingston",
@@ -3984,7 +3992,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "21671",
       "brand": "Kingston",
@@ -4023,7 +4031,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "36460",
       "brand": "Kingston",
@@ -4062,7 +4070,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25110",
       "brand": "Kingston",
@@ -4102,7 +4110,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "37782",
       "brand": "Kingston",
@@ -4141,7 +4149,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "36442",
       "brand": "Kingston",
@@ -4180,7 +4188,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25106",
       "brand": "Kingston",
@@ -4220,7 +4228,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45601",
       "brand": "Kingston",
@@ -4260,7 +4268,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "37783",
       "brand": "Kingston",
@@ -4308,7 +4316,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31137",
       "brand": "Kingston",
@@ -4348,7 +4356,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "21448",
       "brand": "Kingston",
@@ -4388,7 +4396,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25111",
       "brand": "Kingston",
@@ -4428,7 +4436,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "39589",
       "brand": "Kingston",
@@ -4467,7 +4475,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "42317",
       "brand": "Kingston",
@@ -4506,7 +4514,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "23571",
       "brand": "Kingston",
@@ -4546,7 +4554,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "37746",
       "brand": "Kingston",
@@ -4586,7 +4594,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "36967",
       "brand": "Kingston",
@@ -4626,7 +4634,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "37735",
       "brand": "Kingston",
@@ -4666,7 +4674,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45738",
       "brand": "Kingston",
@@ -4706,7 +4714,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "37740",
       "brand": "Kingston",
@@ -4754,7 +4762,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45600",
       "brand": "Kingston",
@@ -4794,7 +4802,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "47418",
       "brand": "Kingston",
@@ -4834,7 +4842,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44866",
       "brand": "Kingston",
@@ -4874,7 +4882,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "22525",
       "brand": "Kingston",
@@ -4914,7 +4922,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "36042",
       "brand": "Kingston",
@@ -4954,7 +4962,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31221",
       "brand": "Kingston",
@@ -4994,7 +5002,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31227",
       "brand": "Kingston",
@@ -5034,7 +5042,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "37785",
       "brand": "Kingston",
@@ -5074,7 +5082,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "46944",
       "brand": "Kingston",
@@ -5114,7 +5122,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "42228",
       "brand": "Kingston",
@@ -5154,7 +5162,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "42229",
       "brand": "Kingston",
@@ -5194,7 +5202,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31224",
       "brand": "Kingston",
@@ -5234,7 +5242,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45417",
       "brand": "AITC",
@@ -5274,7 +5282,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "52677",
       "brand": "AITC",
@@ -5329,15 +5337,15 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51564",
       "brand": "AITC",
       "model": "Kingsman Innovator",
       "title": "AITC Kingsman Innovator 16GB DDR4 3200MHz Desktop RAM Black",
-      "current_price": 13200,
+      "current_price": 12990,
       "regular_price": 16709,
-      "discount_bdt": 3509,
+      "discount_bdt": 3719,
       "stock_status": "In Stock",
       "specs": {
         "Memory Capacity": "16GB",
@@ -5350,10 +5358,10 @@
       "image_url": "https://www.startech.com.bd/image/cache/catalog/ram/aitc/kingsman-innovator/kingsman-innovator-black-228x228.webp",
       "detail_fetched": true,
       "first_seen": "2026-11-06",
-      "last_changed": "2026-12-01",
-      "previous_price": 13499,
-      "lowest_price": 13200,
-      "lowest_price_date": "2026-12-01",
+      "last_changed": "2026-12-06",
+      "previous_price": 13200,
+      "lowest_price": 12990,
+      "lowest_price_date": "2026-12-06",
       "highest_price": 15500,
       "highest_price_date": "2026-11-06",
       "previous_stock_status": "In Stock",
@@ -5389,11 +5397,19 @@
           "regular_price": 16709,
           "stock_status": "In Stock",
           "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-12-06",
+          "timestamp": "Sun 06 Dec 2026 05:39 AM Sunday",
+          "price": 12990,
+          "regular_price": 16709,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
         }
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44861",
       "brand": "AITC",
@@ -5433,7 +5449,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44857",
       "brand": "AITC",
@@ -5473,7 +5489,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53329",
       "brand": "AITC",
@@ -5521,7 +5537,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "48343",
       "brand": "AITC",
@@ -5569,7 +5585,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44849",
       "brand": "AITC",
@@ -5609,7 +5625,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44850",
       "brand": "AITC",
@@ -5649,7 +5665,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44846",
       "brand": "AITC",
@@ -5697,7 +5713,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44848",
       "brand": "AITC",
@@ -5737,7 +5753,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44862",
       "brand": "AITC",
@@ -5777,7 +5793,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "48444",
       "brand": "KingBank",
@@ -5848,7 +5864,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "48442",
       "brand": "KingBank",
@@ -5896,7 +5912,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53664",
       "brand": "KingBank",
@@ -5952,7 +5968,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45159",
       "brand": "OSCOO",
@@ -5992,7 +6008,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45160",
       "brand": "OSCOO",
@@ -6032,7 +6048,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53374",
       "brand": "V-Color",
@@ -6096,7 +6112,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "52961",
       "brand": "V-Color",
@@ -6184,7 +6200,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "52963",
       "brand": "V-Color",
@@ -6264,7 +6280,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51303",
       "brand": "V-Color",
@@ -6344,7 +6360,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51312",
       "brand": "V-Color",
@@ -6424,7 +6440,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51302",
       "brand": "V-Color",
@@ -6504,7 +6520,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51305",
       "brand": "V-Color",
@@ -6552,7 +6568,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51300",
       "brand": "V-Color",
@@ -6592,7 +6608,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51301",
       "brand": "V-Color",
@@ -6632,7 +6648,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "12763",
       "brand": "Team",
@@ -6669,7 +6685,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45163",
       "brand": "OSCOO",
@@ -6709,7 +6725,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "37748",
       "brand": "OCPC",
@@ -6749,7 +6765,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "37747",
       "brand": "OCPC",
@@ -6789,7 +6805,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "39587",
       "brand": "OCPC",
@@ -6829,7 +6845,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "49080",
       "brand": "OCPC",
@@ -6869,7 +6885,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "33064",
       "brand": "OCPC",
@@ -6909,7 +6925,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45175",
       "brand": "OSCOO",
@@ -6949,7 +6965,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45174",
       "brand": "OSCOO",
@@ -6989,7 +7005,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45176",
       "brand": "OSCOO",
@@ -7029,7 +7045,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "19854",
       "brand": "G.Skill",
@@ -7067,7 +7083,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "19853",
       "brand": "G.SKILL",
@@ -7105,7 +7121,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "19851",
       "brand": "G.Skill",
@@ -7143,7 +7159,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25067",
       "brand": "G-Skill",
@@ -7183,7 +7199,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "20759",
       "brand": "G.Skill",
@@ -7221,7 +7237,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25068",
       "brand": "G.SKILL",
@@ -7269,7 +7285,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "54874",
       "brand": "G.SKILL",
@@ -7325,7 +7341,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "15199",
       "brand": "G.SKILL",
@@ -7362,7 +7378,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "15198",
       "brand": "G.Skill",
@@ -7399,7 +7415,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25757",
       "brand": "G.Skill",
@@ -7439,7 +7455,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32114",
       "brand": "G.Skill",
@@ -7479,7 +7495,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "23475",
       "brand": "G.Skill",
@@ -7519,7 +7535,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25758",
       "brand": "G.Skill",
@@ -7559,7 +7575,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32149",
       "brand": "G.Skill",
@@ -7599,7 +7615,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25635",
       "brand": "G.Skill",
@@ -7639,7 +7655,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25759",
       "brand": "G.Skill",
@@ -7679,7 +7695,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32150",
       "brand": "G.SKILL",
@@ -7719,7 +7735,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "16360",
       "brand": "G.Skill",
@@ -7758,7 +7774,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "16355",
       "brand": "G.Skill",
@@ -7797,7 +7813,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32163",
       "brand": "G.Skill",
@@ -7837,7 +7853,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "13902",
       "brand": "G.Skill",
@@ -7877,7 +7893,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44721",
       "brand": "Netac",
@@ -7917,7 +7933,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45831",
       "brand": "Netac",
@@ -7957,7 +7973,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44634",
       "brand": "Netac",
@@ -7997,7 +8013,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "47219",
       "brand": "Netac",
@@ -8037,7 +8053,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51291",
       "brand": "Netac",
@@ -8077,7 +8093,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51966",
       "brand": "Netac",
@@ -8156,7 +8172,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53741",
       "brand": "Netac",
@@ -8212,7 +8228,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "47218",
       "brand": "Netac",
@@ -8252,7 +8268,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44720",
       "brand": "Netac",
@@ -8292,55 +8308,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
-      "category": "ram",
-      "product_id": "47927",
-      "brand": "Netac",
-      "model": "Shadow S",
-      "title": "Netac Shadow S 16GB DDR4 3200MHz Desktop RAM WHITE",
-      "current_price": 0,
-      "regular_price": 0,
-      "discount_bdt": 0,
-      "stock_status": "Out Of Stock",
-      "specs": {
-        "Capacity": "16GB, Type: DDR4",
-        "Frequency": "3200 MHz",
-        "Cas Latency": "CL16-20-20-40",
-        "Voltage": "1.35V, Bandwidth: 25600 Mbps"
-      },
-      "specs_summary": "Capacity: 16GB, Type: DDR4 | Frequency: 3200 MHz | Cas Latency: CL16-20-20-40 | Voltage: 1.35V, Bandwidth: 25600 Mbps",
-      "url": "https://www.startech.com.bd/netac-shadow-s-16gb-3200mhz-ram-white",
-      "image_url": "https://www.startech.com.bd/image/cache/catalog/ram/netac/shadow-s/shadow-s-white-01-228x228.webp",
-      "detail_fetched": true,
-      "first_seen": "2026-11-06",
-      "last_changed": "2026-11-13",
-      "previous_price": 16500,
-      "lowest_price": 16500,
-      "lowest_price_date": "2026-11-06",
-      "highest_price": 16500,
-      "highest_price_date": "2026-11-06",
-      "previous_stock_status": "In Stock",
-      "price_history": [
-        {
-          "date": "2026-11-06",
-          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
-          "price": 16500,
-          "regular_price": 18150,
-          "stock_status": "In Stock",
-          "event": "FIRST_SEEN"
-        },
-        {
-          "date": "2026-11-13",
-          "timestamp": "Fri 13 Nov 2026 05:00 AM Friday",
-          "price": 0,
-          "regular_price": 0,
-          "stock_status": "Out Of Stock",
-          "event": "OUT_OF_STOCK"
-        }
-      ]
-    },
-    {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "47925",
       "brand": "Netac",
@@ -8396,7 +8364,55 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
+      "category": "ram",
+      "product_id": "47927",
+      "brand": "Netac",
+      "model": "Shadow S",
+      "title": "Netac Shadow S 16GB DDR4 3200MHz Desktop RAM WHITE",
+      "current_price": 0,
+      "regular_price": 0,
+      "discount_bdt": 0,
+      "stock_status": "Out Of Stock",
+      "specs": {
+        "Capacity": "16GB, Type: DDR4",
+        "Frequency": "3200 MHz",
+        "Cas Latency": "CL16-20-20-40",
+        "Voltage": "1.35V, Bandwidth: 25600 Mbps"
+      },
+      "specs_summary": "Capacity: 16GB, Type: DDR4 | Frequency: 3200 MHz | Cas Latency: CL16-20-20-40 | Voltage: 1.35V, Bandwidth: 25600 Mbps",
+      "url": "https://www.startech.com.bd/netac-shadow-s-16gb-3200mhz-ram-white",
+      "image_url": "https://www.startech.com.bd/image/cache/catalog/ram/netac/shadow-s/shadow-s-white-01-228x228.webp",
+      "detail_fetched": true,
+      "first_seen": "2026-11-06",
+      "last_changed": "2026-11-13",
+      "previous_price": 16500,
+      "lowest_price": 16500,
+      "lowest_price_date": "2026-11-06",
+      "highest_price": 16500,
+      "highest_price_date": "2026-11-06",
+      "previous_stock_status": "In Stock",
+      "price_history": [
+        {
+          "date": "2026-11-06",
+          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
+          "price": 16500,
+          "regular_price": 18150,
+          "stock_status": "In Stock",
+          "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-11-13",
+          "timestamp": "Fri 13 Nov 2026 05:00 AM Friday",
+          "price": 0,
+          "regular_price": 0,
+          "stock_status": "Out Of Stock",
+          "event": "OUT_OF_STOCK"
+        }
+      ]
+    },
+    {
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45157",
       "brand": "Netac",
@@ -8444,7 +8460,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "27785",
       "brand": "Netac",
@@ -8484,7 +8500,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44695",
       "brand": "Netac",
@@ -8532,7 +8548,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "50387",
       "brand": "KingBank",
@@ -8572,7 +8588,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "48438",
       "brand": "KingBank",
@@ -8612,7 +8628,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53591",
       "brand": "Addlink",
@@ -8683,7 +8699,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "38188",
       "brand": "Team",
@@ -8723,7 +8739,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "48619",
       "brand": "Team",
@@ -8763,7 +8779,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51012",
       "brand": "Team",
@@ -8827,7 +8843,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51771",
       "brand": "Team",
@@ -8867,7 +8883,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "41470",
       "brand": "Team",
@@ -8906,7 +8922,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "41471",
       "brand": "Team",
@@ -8946,7 +8962,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "48618",
       "brand": "Team",
@@ -8986,7 +9002,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "18728",
       "brand": "Team",
@@ -9023,7 +9039,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "43867",
       "brand": "Team",
@@ -9063,7 +9079,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31509",
       "brand": "Team",
@@ -9101,7 +9117,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "23554",
       "brand": "Team",
@@ -9139,7 +9155,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "38973",
       "brand": "Team",
@@ -9177,7 +9193,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "29639",
       "brand": "Team",
@@ -9215,7 +9231,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "41476",
       "brand": "Team",
@@ -9255,7 +9271,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "41473",
       "brand": "Team",
@@ -9303,7 +9319,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "34787",
       "brand": "Team",
@@ -9341,7 +9357,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "23555",
       "brand": "Team",
@@ -9379,7 +9395,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "29635",
       "brand": "Team",
@@ -9417,7 +9433,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "26811",
       "brand": "Team",
@@ -9455,7 +9471,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "26805",
       "brand": "Team",
@@ -9493,7 +9509,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "29636",
       "brand": "Team",
@@ -9531,7 +9547,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "28644",
       "brand": "Team",
@@ -9569,7 +9585,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "28647",
       "brand": "Team",
@@ -9607,7 +9623,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "39404",
       "brand": "Team",
@@ -9645,7 +9661,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "29630",
       "brand": "Team",
@@ -9683,7 +9699,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53013",
       "brand": "Team",
@@ -9739,7 +9755,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "40401",
       "brand": "Team",
@@ -9786,7 +9802,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "40403",
       "brand": "Team",
@@ -9825,7 +9841,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "38067",
       "brand": "Team",
@@ -9863,7 +9879,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "35010",
       "brand": "Team",
@@ -9901,7 +9917,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "24309",
       "brand": "Team",
@@ -9941,7 +9957,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "23687",
       "brand": "Team",
@@ -9978,7 +9994,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31510",
       "brand": "Team",
@@ -10016,7 +10032,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "26815",
       "brand": "Team",
@@ -10054,7 +10070,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "26810",
       "brand": "Team",
@@ -10092,7 +10108,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "24789",
       "brand": "Team",
@@ -10139,7 +10155,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "38074",
       "brand": "Team",
@@ -10177,7 +10193,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "18745",
       "brand": "Team",
@@ -10214,7 +10230,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "33258",
       "brand": "Team",
@@ -10254,7 +10270,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "23734",
       "brand": "Team",
@@ -10291,7 +10307,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "24310",
       "brand": "Team",
@@ -10331,7 +10347,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "22141",
       "brand": "Team",
@@ -10368,7 +10384,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "43866",
       "brand": "Team",
@@ -10408,7 +10424,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "37483",
       "brand": "Team",
@@ -10448,7 +10464,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "38689",
       "brand": "Team",
@@ -10496,7 +10512,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "40406",
       "brand": "Team",
@@ -10536,7 +10552,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53015",
       "brand": "Team",
@@ -10584,7 +10600,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "43865",
       "brand": "Team",
@@ -10624,7 +10640,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44933",
       "brand": "Team",
@@ -10664,7 +10680,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "41472",
       "brand": "Team",
@@ -10704,7 +10720,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "29628",
       "brand": "Team",
@@ -10744,7 +10760,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32025",
       "brand": "Team",
@@ -10784,7 +10800,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "18727",
       "brand": "Team",
@@ -10824,7 +10840,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "38192",
       "brand": "Team",
@@ -10864,7 +10880,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "37475",
       "brand": "Team",
@@ -10904,7 +10920,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "24329",
       "brand": "Team",
@@ -10968,7 +10984,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "18720",
       "brand": "Team",
@@ -11008,7 +11024,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "24308",
       "brand": "Team",
@@ -11048,7 +11064,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "21157",
       "brand": "Team",
@@ -11088,7 +11104,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "20293",
       "brand": "Team",
@@ -11128,7 +11144,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45506",
       "brand": "Team",
@@ -11168,7 +11184,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "43423",
       "brand": "Lexar",
@@ -11208,7 +11224,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "43425",
       "brand": "Lexar",
@@ -11248,7 +11264,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32654",
       "brand": "Lexar",
@@ -11288,7 +11304,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "46933",
       "brand": "Lexar",
@@ -11328,7 +11344,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25920",
       "brand": "Lexar",
@@ -11375,7 +11391,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "47559",
       "brand": "Lexar",
@@ -11415,7 +11431,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "47574",
       "brand": "Lexar",
@@ -11455,7 +11471,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "46084",
       "brand": "Lexar",
@@ -11495,7 +11511,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51001",
       "brand": "Lexar",
@@ -11535,7 +11551,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "50998",
       "brand": "Lexar",
@@ -11575,7 +11591,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "47775",
       "brand": "Lexar",
@@ -11615,7 +11631,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25909",
       "brand": "G.Skill",
@@ -11655,7 +11671,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "15185",
       "brand": "G.Skill",
@@ -11692,7 +11708,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25762",
       "brand": "G.Skill",
@@ -11732,7 +11748,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "16349",
       "brand": "G.Skill",
@@ -11771,7 +11787,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "16352",
       "brand": "G.SKILL",
@@ -11810,7 +11826,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "17567",
       "brand": "G.Skill",
@@ -11849,7 +11865,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "15522",
       "brand": "G.Skill",
@@ -11888,7 +11904,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "15541",
       "brand": "G.Skill",
@@ -11927,7 +11943,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "15186",
       "brand": "G.Skill",
@@ -11964,7 +11980,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25764",
       "brand": "G.Skill",
@@ -12004,7 +12020,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "22139",
       "brand": "G.Skill",
@@ -12043,7 +12059,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "15521",
       "brand": "G.Skill",
@@ -12082,7 +12098,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "15807",
       "brand": "G.Skill",
@@ -12121,7 +12137,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "18101",
       "brand": "G.Skill",
@@ -12160,7 +12176,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "18102",
       "brand": "G.Skill",
@@ -12199,7 +12215,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "16915",
       "brand": "G.Skill",
@@ -12237,7 +12253,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "16913",
       "brand": "G.Skill",
@@ -12275,7 +12291,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "21445",
       "brand": "G.Skill",
@@ -12315,7 +12331,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "19803",
       "brand": "G.Skill",
@@ -12355,7 +12371,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "19805",
       "brand": "G.Skill",
@@ -12395,7 +12411,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "23538",
       "brand": "G.Skill",
@@ -12435,7 +12451,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "19802",
       "brand": "G.SKILL",
@@ -12483,7 +12499,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "19801",
       "brand": "G.Skill",
@@ -12523,7 +12539,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "20760",
       "brand": "G.Skill",
@@ -12563,7 +12579,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "21187",
       "brand": "G.Skill",
@@ -12603,7 +12619,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31229",
       "brand": "G.SKILL",
@@ -12675,7 +12691,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31225",
       "brand": "G.Skill",
@@ -12715,7 +12731,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "37372",
       "brand": "G.Skill",
@@ -12787,7 +12803,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "50567",
       "brand": "G.SKILL",
@@ -12843,7 +12859,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "50414",
       "brand": "G.SKILL",
@@ -12891,215 +12907,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
-      "category": "ram",
-      "product_id": "44132",
-      "brand": "G.SKILL",
-      "model": "Trident Z5 RGB",
-      "title": "G.Skill Trident Z5 RGB 64GB DDR5 6000MHz Desktop RAM",
-      "current_price": 263000,
-      "regular_price": 291500,
-      "discount_bdt": 28500,
-      "stock_status": "In Stock",
-      "specs": {
-        "Capacity": "64GB, Memory Type: DDR5",
-        "Tested Latency": "30-40-40-96",
-        "Tested Speed": "6000MHz",
-        "Tested Voltage": "1.40V"
-      },
-      "specs_summary": "Capacity: 64GB, Memory Type: DDR5 | Tested Latency: 30-40-40-96 | Tested Speed: 6000MHz | Tested Voltage: 1.40V",
-      "url": "https://www.startech.com.bd/gskill-trident-z5-rgb-64gb-ddr5-desktop-ram",
-      "image_url": "https://www.startech.com.bd/image/cache/catalog/ram/gskill/z5-rgb-64gb/z5-rgb-64gb-228x228.webp",
-      "detail_fetched": true,
-      "first_seen": "2026-11-06",
-      "last_changed": "2026-11-12",
-      "previous_price": 265000,
-      "lowest_price": 263000,
-      "lowest_price_date": "2026-11-12",
-      "highest_price": 265000,
-      "highest_price_date": "2026-11-06",
-      "previous_stock_status": "In Stock",
-      "price_history": [
-        {
-          "date": "2026-11-06",
-          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
-          "price": 265000,
-          "regular_price": 291500,
-          "stock_status": "In Stock",
-          "event": "FIRST_SEEN"
-        },
-        {
-          "date": "2026-11-12",
-          "timestamp": "Thu 12 Nov 2026 05:53 AM Thursday",
-          "price": 263000,
-          "regular_price": 291500,
-          "stock_status": "In Stock",
-          "event": "PRICE_DROP"
-        }
-      ]
-    },
-    {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
-      "category": "ram",
-      "product_id": "30741",
-      "brand": "G.Skill",
-      "model": "Trident Z5 RGB",
-      "title": "G.Skill Trident Z5 RGB 16GB DDR5 5200MHz Desktop RAM",
-      "current_price": 0,
-      "regular_price": 0,
-      "discount_bdt": 0,
-      "stock_status": "Out Of Stock",
-      "specs": {
-        "Capacity": "16GB, Memory Type: DDR5",
-        "Tested Latency": "40-40-40-83",
-        "Tested Speed": "5200MHz",
-        "Tested Voltage": "1.10V"
-      },
-      "specs_summary": "Capacity: 16GB, Memory Type: DDR5 | Tested Latency: 40-40-40-83 | Tested Speed: 5200MHz | Tested Voltage: 1.10V",
-      "url": "https://www.startech.com.bd/g-skill-trident-z5-rgb-16gb-ddr5-5200mhz-desktop-ram",
-      "image_url": "https://www.startech.com.bd/image/cache/catalog/ram/gskill/trident-z5-rgb/trident-z5-rgb-01-228x228.webp",
-      "detail_fetched": true,
-      "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
-      "previous_price": 0,
-      "lowest_price": 0,
-      "lowest_price_date": "",
-      "highest_price": 0,
-      "highest_price_date": "",
-      "previous_stock_status": "Out Of Stock",
-      "price_history": [
-        {
-          "date": "2026-11-06",
-          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
-          "price": 0,
-          "regular_price": 0,
-          "stock_status": "Out Of Stock",
-          "event": "FIRST_SEEN"
-        }
-      ]
-    },
-    {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
-      "category": "ram",
-      "product_id": "30740",
-      "brand": "G.Skill",
-      "model": "Trident Z5 RGB",
-      "title": "G.Skill Trident Z5 RGB 16GB DDR5 6600MHz Desktop RAM",
-      "current_price": 0,
-      "regular_price": 0,
-      "discount_bdt": 0,
-      "stock_status": "Out Of Stock",
-      "specs": {
-        "Capacity": "16GB, Memory Type: DDR5",
-        "Tested Latency": "34-40-40-105",
-        "Tested Speed": "6600MHz",
-        "Tested Voltage": "1.40V"
-      },
-      "specs_summary": "Capacity: 16GB, Memory Type: DDR5 | Tested Latency: 34-40-40-105 | Tested Speed: 6600MHz | Tested Voltage: 1.40V",
-      "url": "https://www.startech.com.bd/g-skill-trident-z5-rgb-16gb-ddr5-6600mhz-desktop-ram",
-      "image_url": "https://www.startech.com.bd/image/cache/catalog/ram/gskill/trident-z5-rgb/trident-z5-rgb-01-228x228.webp",
-      "detail_fetched": true,
-      "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
-      "previous_price": 0,
-      "lowest_price": 0,
-      "lowest_price_date": "",
-      "highest_price": 0,
-      "highest_price_date": "",
-      "previous_stock_status": "Out Of Stock",
-      "price_history": [
-        {
-          "date": "2026-11-06",
-          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
-          "price": 0,
-          "regular_price": 0,
-          "stock_status": "Out Of Stock",
-          "event": "FIRST_SEEN"
-        }
-      ]
-    },
-    {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
-      "category": "ram",
-      "product_id": "21447",
-      "brand": "G.Skill",
-      "model": "Trident Z5 RGB",
-      "title": "G.Skill Trident Z5 RGB 16GB DDR5 5600MHz Desktop RAM Black",
-      "current_price": 0,
-      "regular_price": 0,
-      "discount_bdt": 0,
-      "stock_status": "Out Of Stock",
-      "specs": {
-        "Memory Type": "DDR5, Tested Speed: 5600MHz",
-        "Tested Latency": "40-40-40-89",
-        "Tested Voltage": "1.20V",
-        "Features": "Unbuffered, Non-ECC"
-      },
-      "specs_summary": "Memory Type: DDR5, Tested Speed: 5600MHz | Tested Latency: 40-40-40-89 | Tested Voltage: 1.20V | Features: Unbuffered, Non-ECC",
-      "url": "https://www.startech.com.bd/g-skill-trident-z5-rgb-16gb-ddr5-5600mhz-ram-black",
-      "image_url": "https://www.startech.com.bd/image/cache/catalog/ram/gskill/trident-tz5k-rgb/trident-tz5k-rgb-01-228x228.jpg",
-      "detail_fetched": true,
-      "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
-      "previous_price": 0,
-      "lowest_price": 0,
-      "lowest_price_date": "",
-      "highest_price": 0,
-      "highest_price_date": "",
-      "previous_stock_status": "Out Of Stock",
-      "price_history": [
-        {
-          "date": "2026-11-06",
-          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
-          "price": 0,
-          "regular_price": 0,
-          "stock_status": "Out Of Stock",
-          "event": "FIRST_SEEN"
-        }
-      ]
-    },
-    {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
-      "category": "ram",
-      "product_id": "32226",
-      "brand": "G.Skill",
-      "model": "Trident Z5 RGB",
-      "title": "G.Skill Trident Z5 RGB 16GB DDR5 7200MHz Desktop RAM",
-      "current_price": 0,
-      "regular_price": 0,
-      "discount_bdt": 0,
-      "stock_status": "Out Of Stock",
-      "specs": {
-        "Capacity": "16GB, Type: DDR5",
-        "Speed": "7200MHz",
-        "Tested Latency": "34-45-45-115",
-        "Voltage": "1.40V"
-      },
-      "specs_summary": "Capacity: 16GB, Type: DDR5 | Speed: 7200MHz | Tested Latency: 34-45-45-115 | Voltage: 1.40V",
-      "url": "https://www.startech.com.bd/g-skill-trident-z5-rgb-16gb-ddr5-7200mhz-ram",
-      "image_url": "https://www.startech.com.bd/image/cache/catalog/ram/gskill/trident-z5-rgb/trident-z5-rgb-01-228x228.webp",
-      "detail_fetched": true,
-      "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
-      "previous_price": 0,
-      "lowest_price": 0,
-      "lowest_price_date": "",
-      "highest_price": 0,
-      "highest_price_date": "",
-      "previous_stock_status": "Out Of Stock",
-      "price_history": [
-        {
-          "date": "2026-11-06",
-          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
-          "price": 0,
-          "regular_price": 0,
-          "stock_status": "Out Of Stock",
-          "event": "FIRST_SEEN"
-        }
-      ]
-    },
-    {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "23479",
       "brand": "G.SKILL",
@@ -13147,7 +12955,215 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
+      "category": "ram",
+      "product_id": "44132",
+      "brand": "G.SKILL",
+      "model": "Trident Z5 RGB",
+      "title": "G.Skill Trident Z5 RGB 64GB DDR5 6000MHz Desktop RAM",
+      "current_price": 263000,
+      "regular_price": 291500,
+      "discount_bdt": 28500,
+      "stock_status": "In Stock",
+      "specs": {
+        "Capacity": "64GB, Memory Type: DDR5",
+        "Tested Latency": "30-40-40-96",
+        "Tested Speed": "6000MHz",
+        "Tested Voltage": "1.40V"
+      },
+      "specs_summary": "Capacity: 64GB, Memory Type: DDR5 | Tested Latency: 30-40-40-96 | Tested Speed: 6000MHz | Tested Voltage: 1.40V",
+      "url": "https://www.startech.com.bd/gskill-trident-z5-rgb-64gb-ddr5-desktop-ram",
+      "image_url": "https://www.startech.com.bd/image/cache/catalog/ram/gskill/z5-rgb-64gb/z5-rgb-64gb-228x228.webp",
+      "detail_fetched": true,
+      "first_seen": "2026-11-06",
+      "last_changed": "2026-11-12",
+      "previous_price": 265000,
+      "lowest_price": 263000,
+      "lowest_price_date": "2026-11-12",
+      "highest_price": 265000,
+      "highest_price_date": "2026-11-06",
+      "previous_stock_status": "In Stock",
+      "price_history": [
+        {
+          "date": "2026-11-06",
+          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
+          "price": 265000,
+          "regular_price": 291500,
+          "stock_status": "In Stock",
+          "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-11-12",
+          "timestamp": "Thu 12 Nov 2026 05:53 AM Thursday",
+          "price": 263000,
+          "regular_price": 291500,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
+        }
+      ]
+    },
+    {
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
+      "category": "ram",
+      "product_id": "30741",
+      "brand": "G.Skill",
+      "model": "Trident Z5 RGB",
+      "title": "G.Skill Trident Z5 RGB 16GB DDR5 5200MHz Desktop RAM",
+      "current_price": 0,
+      "regular_price": 0,
+      "discount_bdt": 0,
+      "stock_status": "Out Of Stock",
+      "specs": {
+        "Capacity": "16GB, Memory Type: DDR5",
+        "Tested Latency": "40-40-40-83",
+        "Tested Speed": "5200MHz",
+        "Tested Voltage": "1.10V"
+      },
+      "specs_summary": "Capacity: 16GB, Memory Type: DDR5 | Tested Latency: 40-40-40-83 | Tested Speed: 5200MHz | Tested Voltage: 1.10V",
+      "url": "https://www.startech.com.bd/g-skill-trident-z5-rgb-16gb-ddr5-5200mhz-desktop-ram",
+      "image_url": "https://www.startech.com.bd/image/cache/catalog/ram/gskill/trident-z5-rgb/trident-z5-rgb-01-228x228.webp",
+      "detail_fetched": true,
+      "first_seen": "2026-11-06",
+      "last_changed": "2026-11-06",
+      "previous_price": 0,
+      "lowest_price": 0,
+      "lowest_price_date": "",
+      "highest_price": 0,
+      "highest_price_date": "",
+      "previous_stock_status": "Out Of Stock",
+      "price_history": [
+        {
+          "date": "2026-11-06",
+          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
+          "price": 0,
+          "regular_price": 0,
+          "stock_status": "Out Of Stock",
+          "event": "FIRST_SEEN"
+        }
+      ]
+    },
+    {
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
+      "category": "ram",
+      "product_id": "30740",
+      "brand": "G.Skill",
+      "model": "Trident Z5 RGB",
+      "title": "G.Skill Trident Z5 RGB 16GB DDR5 6600MHz Desktop RAM",
+      "current_price": 0,
+      "regular_price": 0,
+      "discount_bdt": 0,
+      "stock_status": "Out Of Stock",
+      "specs": {
+        "Capacity": "16GB, Memory Type: DDR5",
+        "Tested Latency": "34-40-40-105",
+        "Tested Speed": "6600MHz",
+        "Tested Voltage": "1.40V"
+      },
+      "specs_summary": "Capacity: 16GB, Memory Type: DDR5 | Tested Latency: 34-40-40-105 | Tested Speed: 6600MHz | Tested Voltage: 1.40V",
+      "url": "https://www.startech.com.bd/g-skill-trident-z5-rgb-16gb-ddr5-6600mhz-desktop-ram",
+      "image_url": "https://www.startech.com.bd/image/cache/catalog/ram/gskill/trident-z5-rgb/trident-z5-rgb-01-228x228.webp",
+      "detail_fetched": true,
+      "first_seen": "2026-11-06",
+      "last_changed": "2026-11-06",
+      "previous_price": 0,
+      "lowest_price": 0,
+      "lowest_price_date": "",
+      "highest_price": 0,
+      "highest_price_date": "",
+      "previous_stock_status": "Out Of Stock",
+      "price_history": [
+        {
+          "date": "2026-11-06",
+          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
+          "price": 0,
+          "regular_price": 0,
+          "stock_status": "Out Of Stock",
+          "event": "FIRST_SEEN"
+        }
+      ]
+    },
+    {
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
+      "category": "ram",
+      "product_id": "21447",
+      "brand": "G.Skill",
+      "model": "Trident Z5 RGB",
+      "title": "G.Skill Trident Z5 RGB 16GB DDR5 5600MHz Desktop RAM Black",
+      "current_price": 0,
+      "regular_price": 0,
+      "discount_bdt": 0,
+      "stock_status": "Out Of Stock",
+      "specs": {
+        "Memory Type": "DDR5, Tested Speed: 5600MHz",
+        "Tested Latency": "40-40-40-89",
+        "Tested Voltage": "1.20V",
+        "Features": "Unbuffered, Non-ECC"
+      },
+      "specs_summary": "Memory Type: DDR5, Tested Speed: 5600MHz | Tested Latency: 40-40-40-89 | Tested Voltage: 1.20V | Features: Unbuffered, Non-ECC",
+      "url": "https://www.startech.com.bd/g-skill-trident-z5-rgb-16gb-ddr5-5600mhz-ram-black",
+      "image_url": "https://www.startech.com.bd/image/cache/catalog/ram/gskill/trident-tz5k-rgb/trident-tz5k-rgb-01-228x228.jpg",
+      "detail_fetched": true,
+      "first_seen": "2026-11-06",
+      "last_changed": "2026-11-06",
+      "previous_price": 0,
+      "lowest_price": 0,
+      "lowest_price_date": "",
+      "highest_price": 0,
+      "highest_price_date": "",
+      "previous_stock_status": "Out Of Stock",
+      "price_history": [
+        {
+          "date": "2026-11-06",
+          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
+          "price": 0,
+          "regular_price": 0,
+          "stock_status": "Out Of Stock",
+          "event": "FIRST_SEEN"
+        }
+      ]
+    },
+    {
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
+      "category": "ram",
+      "product_id": "32226",
+      "brand": "G.Skill",
+      "model": "Trident Z5 RGB",
+      "title": "G.Skill Trident Z5 RGB 16GB DDR5 7200MHz Desktop RAM",
+      "current_price": 0,
+      "regular_price": 0,
+      "discount_bdt": 0,
+      "stock_status": "Out Of Stock",
+      "specs": {
+        "Capacity": "16GB, Type: DDR5",
+        "Speed": "7200MHz",
+        "Tested Latency": "34-45-45-115",
+        "Voltage": "1.40V"
+      },
+      "specs_summary": "Capacity: 16GB, Type: DDR5 | Speed: 7200MHz | Tested Latency: 34-45-45-115 | Voltage: 1.40V",
+      "url": "https://www.startech.com.bd/g-skill-trident-z5-rgb-16gb-ddr5-7200mhz-ram",
+      "image_url": "https://www.startech.com.bd/image/cache/catalog/ram/gskill/trident-z5-rgb/trident-z5-rgb-01-228x228.webp",
+      "detail_fetched": true,
+      "first_seen": "2026-11-06",
+      "last_changed": "2026-11-06",
+      "previous_price": 0,
+      "lowest_price": 0,
+      "lowest_price_date": "",
+      "highest_price": 0,
+      "highest_price_date": "",
+      "previous_stock_status": "Out Of Stock",
+      "price_history": [
+        {
+          "date": "2026-11-06",
+          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
+          "price": 0,
+          "regular_price": 0,
+          "stock_status": "Out Of Stock",
+          "event": "FIRST_SEEN"
+        }
+      ]
+    },
+    {
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "27418",
       "brand": "G.Skill",
@@ -13203,7 +13219,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "19809",
       "brand": "G.Skill",
@@ -13243,7 +13259,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "29303",
       "brand": "G.Skill",
@@ -13299,7 +13315,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25763",
       "brand": "G.Skill",
@@ -13339,7 +13355,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "19847",
       "brand": "G.Skill",
@@ -13379,7 +13395,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "19846",
       "brand": "G.Skill",
@@ -13419,7 +13435,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "19808",
       "brand": "G.Skill",
@@ -13459,7 +13475,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "22914",
       "brand": "G.Skill",
@@ -13499,7 +13515,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "22873",
       "brand": "G.Skill",
@@ -13539,7 +13555,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "21333",
       "brand": "G.Skill",
@@ -13579,7 +13595,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51304",
       "brand": "AMD",
@@ -13627,7 +13643,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51334",
       "brand": "Intel",
@@ -13667,7 +13683,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25753",
       "brand": "G.SKILL",
@@ -13706,7 +13722,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25754",
       "brand": "G.SKILL",
@@ -13745,7 +13761,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32050",
       "brand": "G.Skill",
@@ -13785,7 +13801,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25751",
       "brand": "G.Skill",
@@ -13825,7 +13841,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32051",
       "brand": "G.Skill",
@@ -13865,7 +13881,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32053",
       "brand": "G.Skill",
@@ -13905,7 +13921,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44947",
       "brand": "Corsair",
@@ -13945,7 +13961,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31052",
       "brand": "Corsair",
@@ -13985,7 +14001,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "20585",
       "brand": "Corsair",
@@ -14025,7 +14041,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32732",
       "brand": "Corsair",
@@ -14065,7 +14081,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32733",
       "brand": "Corsair",
@@ -14105,7 +14121,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "38800",
       "brand": "Corsair",
@@ -14145,7 +14161,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32734",
       "brand": "Corsair",
@@ -14185,7 +14201,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32058",
       "brand": "Corsair",
@@ -14225,7 +14241,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32063",
       "brand": "Corsair",
@@ -14265,7 +14281,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32057",
       "brand": "Corsair",
@@ -14305,7 +14321,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "20581",
       "brand": "Corsair",
@@ -14345,7 +14361,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "42788",
       "brand": "Corsair",
@@ -14385,7 +14401,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "38807",
       "brand": "Corsair",
@@ -14425,7 +14441,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "38804",
       "brand": "Corsair",
@@ -14465,7 +14481,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "37595",
       "brand": "Corsair",
@@ -14505,7 +14521,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44945",
       "brand": "Corsair",
@@ -14545,7 +14561,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51428",
       "brand": "Corsair",
@@ -14585,7 +14601,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25604",
       "brand": "Corsair",
@@ -14625,7 +14641,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "28706",
       "brand": "Corsair",
@@ -14665,7 +14681,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "28709",
       "brand": "Corsair",
@@ -14705,7 +14721,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "47958",
       "brand": "Corsair",
@@ -14745,7 +14761,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51257",
       "brand": "Corsair",
@@ -14785,7 +14801,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "50804",
       "brand": "Corsair",
@@ -14824,7 +14840,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "50802",
       "brand": "Corsair",
@@ -14863,7 +14879,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "2667",
       "brand": "Corsair",
@@ -14903,7 +14919,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "19691",
       "brand": "Corsair",
@@ -14943,7 +14959,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25200",
       "brand": "Corsair",
@@ -14983,7 +14999,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "7755",
       "brand": "Corsair",
@@ -15039,7 +15055,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "23178",
       "brand": "Corsair",
@@ -15079,7 +15095,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "2669",
       "brand": "Corsair",
@@ -15119,7 +15135,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "6046",
       "brand": "Corsair",
@@ -15174,7 +15190,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "39894",
       "brand": "Corsair",
@@ -15214,7 +15230,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32065",
       "brand": "Corsair",
@@ -15254,7 +15270,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31050",
       "brand": "Corsair",
@@ -15294,7 +15310,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31056",
       "brand": "Corsair",
@@ -15334,7 +15350,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31057",
       "brand": "Corsair",
@@ -15374,7 +15390,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31841",
       "brand": "Corsair",
@@ -15414,7 +15430,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32066",
       "brand": "Corsair",
@@ -15454,7 +15470,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "42803",
       "brand": "Corsair",
@@ -15494,7 +15510,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "38798",
       "brand": "Corsair",
@@ -15542,7 +15558,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31048",
       "brand": "Corsair",
@@ -15590,7 +15606,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45986",
       "brand": "Corsair",
@@ -15630,7 +15646,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "42800",
       "brand": "Corsair",
@@ -15670,7 +15686,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "38809",
       "brand": "Corsair",
@@ -15710,7 +15726,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "38357",
       "brand": "Corsair",
@@ -15750,47 +15766,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
-      "category": "ram",
-      "product_id": "45063",
-      "brand": "Corsair",
-      "model": "VENGEANCE RGB 16GB DDR5 6000MHz CL36",
-      "title": "Corsair VENGEANCE RGB 16GB DDR5 6000MHz CL36 Desktop RAM White",
-      "current_price": 0,
-      "regular_price": 0,
-      "discount_bdt": 0,
-      "stock_status": "Out Of Stock",
-      "specs": {
-        "Capacity": "16GB, Type: DDR5",
-        "Frequency": "6000 MHz",
-        "Latency": "36-44-44-96, Voltage: 1.4V",
-        "Performance Profile": "EXPO & XMP"
-      },
-      "specs_summary": "Capacity: 16GB, Type: DDR5 | Frequency: 6000 MHz | Latency: 36-44-44-96, Voltage: 1.4V | Performance Profile: EXPO & XMP",
-      "url": "https://www.startech.com.bd/corsair-vengeance-rgb-16gb-ddr5-ram-white",
-      "image_url": "https://www.startech.com.bd/image/cache/catalog/ram/cosair/vengeance-rgb/vengeance-rgb-white-01-228x228.webp",
-      "detail_fetched": true,
-      "first_seen": "2026-11-06",
-      "last_changed": "2026-11-06",
-      "previous_price": 0,
-      "lowest_price": 0,
-      "lowest_price_date": "",
-      "highest_price": 0,
-      "highest_price_date": "",
-      "previous_stock_status": "Out Of Stock",
-      "price_history": [
-        {
-          "date": "2026-11-06",
-          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
-          "price": 0,
-          "regular_price": 0,
-          "stock_status": "Out Of Stock",
-          "event": "FIRST_SEEN"
-        }
-      ]
-    },
-    {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "43583",
       "brand": "Corsair",
@@ -15838,7 +15814,47 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
+      "category": "ram",
+      "product_id": "45063",
+      "brand": "Corsair",
+      "model": "VENGEANCE RGB 16GB DDR5 6000MHz CL36",
+      "title": "Corsair VENGEANCE RGB 16GB DDR5 6000MHz CL36 Desktop RAM White",
+      "current_price": 0,
+      "regular_price": 0,
+      "discount_bdt": 0,
+      "stock_status": "Out Of Stock",
+      "specs": {
+        "Capacity": "16GB, Type: DDR5",
+        "Frequency": "6000 MHz",
+        "Latency": "36-44-44-96, Voltage: 1.4V",
+        "Performance Profile": "EXPO & XMP"
+      },
+      "specs_summary": "Capacity: 16GB, Type: DDR5 | Frequency: 6000 MHz | Latency: 36-44-44-96, Voltage: 1.4V | Performance Profile: EXPO & XMP",
+      "url": "https://www.startech.com.bd/corsair-vengeance-rgb-16gb-ddr5-ram-white",
+      "image_url": "https://www.startech.com.bd/image/cache/catalog/ram/cosair/vengeance-rgb/vengeance-rgb-white-01-228x228.webp",
+      "detail_fetched": true,
+      "first_seen": "2026-11-06",
+      "last_changed": "2026-11-06",
+      "previous_price": 0,
+      "lowest_price": 0,
+      "lowest_price_date": "",
+      "highest_price": 0,
+      "highest_price_date": "",
+      "previous_stock_status": "Out Of Stock",
+      "price_history": [
+        {
+          "date": "2026-11-06",
+          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
+          "price": 0,
+          "regular_price": 0,
+          "stock_status": "Out Of Stock",
+          "event": "FIRST_SEEN"
+        }
+      ]
+    },
+    {
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "54999",
       "brand": "Corsair",
@@ -15878,7 +15894,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "36436",
       "brand": "Corsair",
@@ -15918,7 +15934,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "40986",
       "brand": "Corsair",
@@ -15966,7 +15982,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "47856",
       "brand": "Corsair",
@@ -16006,7 +16022,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51259",
       "brand": "Corsair",
@@ -16046,7 +16062,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51263",
       "brand": "Corsair",
@@ -16086,7 +16102,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "52273",
       "brand": "Corsair",
@@ -16126,7 +16142,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "42811",
       "brand": "Corsair",
@@ -16166,7 +16182,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "42812",
       "brand": "Corsair",
@@ -16206,7 +16222,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51332",
       "brand": "Corsair",
@@ -16246,7 +16262,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "19751",
       "brand": "Corsair",
@@ -16285,7 +16301,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "52879",
       "brand": "Corsair",
@@ -16324,7 +16340,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "24019",
       "brand": "Corsair",
@@ -16364,7 +16380,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25197",
       "brand": "Corsair",
@@ -16402,7 +16418,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "19687",
       "brand": "Corsair",
@@ -16440,7 +16456,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "19688",
       "brand": "Corsair",
@@ -16478,7 +16494,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25199",
       "brand": "Corsair",
@@ -16516,7 +16532,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "49094",
       "brand": "Corsair",
@@ -16556,7 +16572,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51265",
       "brand": "Corsair",
@@ -16596,7 +16612,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "51266",
       "brand": "Corsair",
@@ -16636,7 +16652,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45081",
       "brand": "OCPC",
@@ -16676,7 +16692,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "49079",
       "brand": "OCPC",
@@ -16723,7 +16739,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "39905",
       "brand": "Team",
@@ -16763,7 +16779,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31507",
       "brand": "Team",
@@ -16802,7 +16818,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "19989",
       "brand": "Team",
@@ -16841,7 +16857,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "36881",
       "brand": "Team",
@@ -16881,7 +16897,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "24255",
       "brand": "Team",
@@ -16920,7 +16936,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25939",
       "brand": "Team",
@@ -16960,7 +16976,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25936",
       "brand": "Team",
@@ -17000,7 +17016,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "31508",
       "brand": "Team",
@@ -17040,7 +17056,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25933",
       "brand": "Team",
@@ -17080,7 +17096,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "25935",
       "brand": "Team",
@@ -17120,7 +17136,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "38685",
       "brand": "Team",
@@ -17160,7 +17176,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "17967",
       "brand": "Team",
@@ -17197,7 +17213,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45172",
       "brand": "OSCOO",
@@ -17237,7 +17253,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45169",
       "brand": "OSCOO",
@@ -17277,7 +17293,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45173",
       "brand": "OSCOO",
@@ -17325,7 +17341,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45171",
       "brand": "OSCOO",
@@ -17365,7 +17381,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "45250",
       "brand": "OSCOO",
@@ -17405,7 +17421,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "52724",
       "brand": "Kimtigo",
@@ -17445,7 +17461,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "32986",
       "brand": "Kimtigo",
@@ -17484,7 +17500,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "50941",
       "brand": "Kimtigo",
@@ -17524,7 +17540,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "46993",
       "brand": "Corsair",
@@ -17572,7 +17588,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "46991",
       "brand": "Corsair",
@@ -17612,79 +17628,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
-      "category": "ram",
-      "product_id": "33068",
-      "brand": "OCPC",
-      "model": "X3 RGB DDR4 3200MHz 16GB",
-      "title": "OCPC X3 RGB DDR4 3200MHz 16GB Desktop RAM White",
-      "current_price": 0,
-      "regular_price": 0,
-      "discount_bdt": 0,
-      "stock_status": "Out Of Stock",
-      "specs": {
-        "Memory Capacity": "16GB",
-        "Memory Type": "DDR4",
-        "Memory Frequency": "3200 MHz",
-        "Latency": "CL16-20-20-40"
-      },
-      "specs_summary": "Memory Capacity: 16GB | Memory Type: DDR4 | Memory Frequency: 3200 MHz | Latency: CL16-20-20-40",
-      "url": "https://www.startech.com.bd/ocpc-x3-rgb-ddr4-3200mhz-16gb-ram-white",
-      "image_url": "https://www.startech.com.bd/image/cache/catalog/ram/ocpc/x3-rgb-ddr4-white/x3-rgb-ddr4-white-228x228.webp",
-      "detail_fetched": true,
-      "first_seen": "2026-11-06",
-      "last_changed": "2026-11-30",
-      "previous_price": 16300,
-      "lowest_price": 16200,
-      "lowest_price_date": "2026-11-12",
-      "highest_price": 16500,
-      "highest_price_date": "2026-11-28",
-      "previous_stock_status": "In Stock",
-      "price_history": [
-        {
-          "date": "2026-11-06",
-          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
-          "price": 16300,
-          "regular_price": 17900,
-          "stock_status": "In Stock",
-          "event": "FIRST_SEEN"
-        },
-        {
-          "date": "2026-11-12",
-          "timestamp": "Thu 12 Nov 2026 05:53 AM Thursday",
-          "price": 16200,
-          "regular_price": 17900,
-          "stock_status": "In Stock",
-          "event": "PRICE_DROP"
-        },
-        {
-          "date": "2026-11-27",
-          "timestamp": "Fri 27 Nov 2026 07:20 AM Friday",
-          "price": 16300,
-          "regular_price": 17900,
-          "stock_status": "In Stock",
-          "event": "PRICE_INCREASE"
-        },
-        {
-          "date": "2026-11-28",
-          "timestamp": "Sat 28 Nov 2026 06:53 AM Saturday",
-          "price": 16500,
-          "regular_price": 17900,
-          "stock_status": "In Stock",
-          "event": "PRICE_INCREASE"
-        },
-        {
-          "date": "2026-11-30",
-          "timestamp": "Mon 30 Nov 2026 05:33 AM Monday",
-          "price": 0,
-          "regular_price": 0,
-          "stock_status": "Out Of Stock",
-          "event": "OUT_OF_STOCK"
-        }
-      ]
-    },
-    {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "33067",
       "brand": "OCPC",
@@ -17756,7 +17700,79 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
+      "category": "ram",
+      "product_id": "33068",
+      "brand": "OCPC",
+      "model": "X3 RGB DDR4 3200MHz 16GB",
+      "title": "OCPC X3 RGB DDR4 3200MHz 16GB Desktop RAM White",
+      "current_price": 0,
+      "regular_price": 0,
+      "discount_bdt": 0,
+      "stock_status": "Out Of Stock",
+      "specs": {
+        "Memory Capacity": "16GB",
+        "Memory Type": "DDR4",
+        "Memory Frequency": "3200 MHz",
+        "Latency": "CL16-20-20-40"
+      },
+      "specs_summary": "Memory Capacity: 16GB | Memory Type: DDR4 | Memory Frequency: 3200 MHz | Latency: CL16-20-20-40",
+      "url": "https://www.startech.com.bd/ocpc-x3-rgb-ddr4-3200mhz-16gb-ram-white",
+      "image_url": "https://www.startech.com.bd/image/cache/catalog/ram/ocpc/x3-rgb-ddr4-white/x3-rgb-ddr4-white-228x228.webp",
+      "detail_fetched": true,
+      "first_seen": "2026-11-06",
+      "last_changed": "2026-11-30",
+      "previous_price": 16300,
+      "lowest_price": 16200,
+      "lowest_price_date": "2026-11-12",
+      "highest_price": 16500,
+      "highest_price_date": "2026-11-28",
+      "previous_stock_status": "In Stock",
+      "price_history": [
+        {
+          "date": "2026-11-06",
+          "timestamp": "Fri 06 Nov 2026 02:04 PM Friday",
+          "price": 16300,
+          "regular_price": 17900,
+          "stock_status": "In Stock",
+          "event": "FIRST_SEEN"
+        },
+        {
+          "date": "2026-11-12",
+          "timestamp": "Thu 12 Nov 2026 05:53 AM Thursday",
+          "price": 16200,
+          "regular_price": 17900,
+          "stock_status": "In Stock",
+          "event": "PRICE_DROP"
+        },
+        {
+          "date": "2026-11-27",
+          "timestamp": "Fri 27 Nov 2026 07:20 AM Friday",
+          "price": 16300,
+          "regular_price": 17900,
+          "stock_status": "In Stock",
+          "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-11-28",
+          "timestamp": "Sat 28 Nov 2026 06:53 AM Saturday",
+          "price": 16500,
+          "regular_price": 17900,
+          "stock_status": "In Stock",
+          "event": "PRICE_INCREASE"
+        },
+        {
+          "date": "2026-11-30",
+          "timestamp": "Mon 30 Nov 2026 05:33 AM Monday",
+          "price": 0,
+          "regular_price": 0,
+          "stock_status": "Out Of Stock",
+          "event": "OUT_OF_STOCK"
+        }
+      ]
+    },
+    {
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "33065",
       "brand": "OCPC",
@@ -17811,7 +17827,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "33066",
       "brand": "OCPC",
@@ -17866,7 +17882,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "14275",
       "brand": "PNY",
@@ -17905,7 +17921,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "46083",
       "brand": "PNY",
@@ -17945,7 +17961,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "47311",
       "brand": "PNY",
@@ -17985,7 +18001,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44218",
       "brand": "PNY",
@@ -18025,7 +18041,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53668",
       "brand": "Silicon Power",
@@ -18065,7 +18081,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53670",
       "brand": "Silicon Power",
@@ -18113,7 +18129,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53676",
       "brand": "Silicon Power",
@@ -18153,7 +18169,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53679",
       "brand": "Silicon Power",
@@ -18217,7 +18233,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53671",
       "brand": "Silicon Power",
@@ -18265,7 +18281,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53672",
       "brand": "Silicon Power",
@@ -18313,7 +18329,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53673",
       "brand": "Silicon Power",
@@ -18361,7 +18377,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53674",
       "brand": "Silicon Power",
@@ -18417,7 +18433,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "54596",
       "brand": "Silicon Power",
@@ -18465,7 +18481,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "54597",
       "brand": "Silicon Power",
@@ -18513,7 +18529,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53685",
       "brand": "Silicon Power",
@@ -18561,7 +18577,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "53687",
       "brand": "Silicon Power",
@@ -18609,7 +18625,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "40487",
       "brand": "OCPC",
@@ -18665,7 +18681,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "33071",
       "brand": "OCPC",
@@ -18720,7 +18736,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "40488",
       "brand": "OCPC",
@@ -18775,7 +18791,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "47113",
       "brand": "OCPC",
@@ -18815,7 +18831,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "33283",
       "brand": "Team",
@@ -18855,7 +18871,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "33280",
       "brand": "Team",
@@ -18895,7 +18911,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "38970",
       "brand": "Team",
@@ -18935,7 +18951,7 @@
       ]
     },
     {
-      "extract-date": "Sat 05 Dec 2026 06:24 AM Saturday",
+      "extract-date": "Sun 06 Dec 2026 05:39 AM Sunday",
       "category": "ram",
       "product_id": "44718",
       "brand": "Netac",
