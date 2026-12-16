@@ -1,6 +1,6 @@
 {
-  "last_updated": "Tue 15 Dec 2026 07:36 PM Tuesday",
-  "total_events": 5514,
+  "last_updated": "Wed 16 Dec 2026 02:17 PM Wednesday",
+  "total_events": 5515,
   "events": [
     {
       "detected_at": "Sat 07 Nov 2026 04:34 AM Saturday",
@@ -99253,6 +99253,24 @@
       "old_stock": "In Stock",
       "new_stock": "Out Of Stock",
       "url": "https://www.startech.com.bd/dell-pro-slim-qcs1250-core-i5-brand-pc"
+    },
+    {
+      "detected_at": "Wed 16 Dec 2026 02:17 PM Wednesday",
+      "date": "2026-12-16",
+      "event_type": "OUT_OF_STOCK",
+      "category": "graphics-card",
+      "product_id": "48097",
+      "brand": "MSI",
+      "model": "GeForce RTX 5060 Ti 8G VENTUS 2X OC WHITE PLUS",
+      "title": "MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC WHITE PLUS 8GB GDDR7 Graphics Card",
+      "old_price": 72900,
+      "new_price": 0,
+      "regular_price": 0,
+      "change_amount": 0,
+      "change_percentage": 0.0,
+      "old_stock": "In Stock",
+      "new_stock": "Out Of Stock",
+      "url": "https://www.startech.com.bd/msi-geforce-rtx-5060-ti-8g-ventus-2x-oc-white-plus-gpu"
     }
   ]
 }
