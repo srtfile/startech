@@ -1,8 +1,8 @@
 # 📊 Star Tech Bangladesh — Automated Price & Stock Tracker Dashboard
 
-> **Last Scan (Bangladesh Time):** `Wed 16 Dec 2026 02:17 PM Wednesday`  
+> **Last Scan (Bangladesh Time):** `Thu 17 Dec 2026 05:39 AM Thursday`  
 > **Total Products Tracked:** `5,377` | **In Stock:** `2,185` | **Out of Stock:** `3,192` | **Upcoming:** `0`  
-> **Latest Run Changes:** 📉 `0` Price Drops | 📈 `0` Price Increases | 📦 `1` Stock Transitions
+> **Latest Run Changes:** 📉 `0` Price Drops | 📈 `0` Price Increases | 📦 `0` Stock Transitions
 
 ---
 
@@ -61,3 +61,16 @@
 | Date | Event | Category | Product | Previous Status | New Status | Price | Link |
 |:---|:---|:---|:---|:---|:---|---:|:---|
 | `2026-12-16` | **🟠 OUT OF STOCK** | `graphics-card` | MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC WHITE PLUS 8GB GDDR7 Graphics Card | `In Stock` | **`Out Of Stock`** | N/A | [View](https://www.startech.com.bd/msi-geforce-rtx-5060-ti-8g-ventus-2x-oc-white-plus-gpu) |
+| `2026-12-15` | **🟠 OUT OF STOCK** | `desktops` | Dell Pro Slim QCS1250 Core i5 14th Gen Brand PC | `In Stock` | **`Out Of Stock`** | N/A | [View](https://www.startech.com.bd/dell-pro-slim-qcs1250-core-i5-brand-pc) |
+| `2026-12-15` | **🟠 OUT OF STOCK** | `desktops` | Smart FlaireSuite AIO Core i5 12th Gen 23.8" All in One PC | `In Stock` | **`Out Of Stock`** | N/A | [View](https://www.startech.com.bd/smart-flairesuite-aio-core-i5-12th-gen-all-in-one-pc) |
+| `2026-12-15` | **🟠 OUT OF STOCK** | `monitor` | MSI MPG 274URDFW E16M 27" 320Hz 4K FHD Rapid IPS Dual Mode Gaming Monitor | `In Stock` | **`Out Of Stock`** | N/A | [View](https://www.startech.com.bd/msi-mpg-274urdfw-e16m-monitor) |
+| `2026-12-15` | **🟠 OUT OF STOCK** | `monitor` | ASUS VA27UQSB 27 Inch 4K IPS Eye Care Monitor | `In Stock` | **`Out Of Stock`** | N/A | [View](https://www.startech.com.bd/asus-va27uqsb-27-inch-4k-monitor) |
+| `2026-12-15` | **🟠 OUT OF STOCK** | `monitor` | Asus TUF Gaming VG27AQM5A Series 5 27" QHD 300Hz Fast IPS Gaming Monitor | `In Stock` | **`Out Of Stock`** | N/A | [View](https://www.startech.com.bd/asus-tuf-gaming-vg27aqm5a-series-5-monitor) |
+| `2026-12-15` | **🟠 OUT OF STOCK** | `monitor` | Dahua DHI-LM27-EM341A 27" QHD 1152 Zones QD-Mini LED Gaming Monitor | `In Stock` | **`Out Of Stock`** | N/A | [View](https://www.startech.com.bd/dahua-dhi-lm27-em341a-27-inch-monitor) |
+| `2026-12-15` | **🟠 OUT OF STOCK** | `monitor` | MSI PRO MAX 271QPHW E14 27" 2K WQHD 144Hz IPS Monitor | `In Stock` | **`Out Of Stock`** | N/A | [View](https://www.startech.com.bd/msi-pro-max-271qphw-e14-monitor) |
+| `2026-12-15` | **🟠 OUT OF STOCK** | `monitor` | Dahua DHI-LM22-A201YFS 21.45" IPS Full HD 100Hz Monitor | `In Stock` | **`Out Of Stock`** | N/A | [View](https://www.startech.com.bd/dahua-dhi-lm22-a201yfs-fhd-monitor) |
+| `2026-12-15` | **🟠 OUT OF STOCK** | `monitor` | MSI PRO MP225 E12VL 22" 120hz FHD VA Business Monitor | `In Stock` | **`Out Of Stock`** | N/A | [View](https://www.startech.com.bd/msi-pro-mp225-e12vl-22-inch-fhd-monitor) |
+| `2026-12-15` | **🟢 RESTOCKED** | `monitor` | Dell S2722DGM 27 inch 165Hz QHD Curved Gaming Monitor | `Out Of Stock` | **`In Stock`** | ৳61,500 | [View](https://www.startech.com.bd/dell-s2722dgm-27-inch-curved-gaming-monitor) |
+| `2026-12-15` | **🟢 RESTOCKED** | `monitor` | Dell Pro 24 Plus P2425H 24" 100Hz FHD IPS Monitor | `Out Of Stock` | **`In Stock`** | ৳25,500 | [View](https://www.startech.com.bd/dell-pro-24-plus-p2425h-monitor) |
+| `2026-12-15` | **🟢 RESTOCKED** | `monitor` | KOORUI G2511E 24.5" 320Hz 1ms FHD IPS Gaming Monitor | `Out Of Stock` | **`In Stock`** | ৳22,399 | [View](https://www.startech.com.bd/koorui-g2511e-monitor) |
+| `2026-12-15` | **🟢 RESTOCKED** | `monitor` | Dell E2425H 24" VA FHD Monitor | `Out Of Stock` | **`In Stock`** | ৳18,500 | [View](https://www.startech.com.bd/dell-e2425h-monitor) |
