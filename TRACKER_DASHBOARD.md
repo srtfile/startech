@@ -1,8 +1,8 @@
 # 📊 Star Tech Bangladesh — Automated Price & Stock Tracker Dashboard
 
-> **Last Scan (Bangladesh Time):** `Sat 19 Dec 2026 03:27 AM Saturday`  
-> **Total Products Tracked:** `5,379` | **In Stock:** `2,206` | **Out of Stock:** `3,173` | **Upcoming:** `0`  
-> **Latest Run Changes:** 📉 `18` Price Drops | 📈 `47` Price Increases | 📦 `31` Stock Transitions
+> **Last Scan (Bangladesh Time):** `Sun 20 Dec 2026 02:44 AM Sunday`  
+> **Total Products Tracked:** `5,354` | **In Stock:** `2,199` | **Out of Stock:** `3,155` | **Upcoming:** `0`  
+> **Latest Run Changes:** 📉 `38` Price Drops | 📈 `63` Price Increases | 📦 `13` Stock Transitions
 
 ---
 
@@ -10,19 +10,19 @@
 
 | Category | Total Tracked | In Stock | Out of Stock | Lowest Price (BDT) | Highest Price (BDT) | Average Price (BDT) | Data Files |
 |:---|---:|---:|---:|---:|---:|---:|:---|
-| **Laptop** | 482 | 275 | 207 | ৳34,500 | ৳865,000 | ৳173,848 | [JSON](startech_laptops.json) · [CSV](startech_laptops.csv) |
-| **Processor** | 139 | 92 | 47 | ৳3,499 | ৳1,372,000 | ৳74,178 | [JSON](startech_processor.json) · [CSV](startech_processor.csv) |
-| **CPU Cooler** | 522 | 255 | 267 | ৳400 | ৳74,797 | ৳9,568 | [JSON](startech_cpu_cooler.json) · [CSV](startech_cpu_cooler.csv) |
-| **Motherboard** | 533 | 201 | 332 | ৳4,200 | ৳199,000 | ৳30,821 | [JSON](startech_motherboard.json) · [CSV](startech_motherboard.csv) |
-| **Graphics Card** | 521 | 151 | 370 | ৳5,000 | ৳3,100,000 | ৳167,439 | [JSON](startech_graphics_card.json) · [CSV](startech_graphics_card.csv) |
-| **Desktop RAM** | 444 | 84 | 360 | ৳2,800 | ৳272,000 | ৳29,106 | [JSON](startech_ram.json) · [CSV](startech_ram.csv) |
-| **Laptop RAM** | 100 | 29 | 71 | ৳1,850 | ৳38,000 | ৳12,676 | [JSON](startech_laptop_ram.json) · [CSV](startech_laptop_ram.csv) |
-| **Power Supply** | 319 | 126 | 193 | ৳1,200 | ৳81,000 | ৳16,349 | [JSON](startech_power_supply.json) · [CSV](startech_power_supply.csv) |
+| **Laptop** | 486 | 273 | 213 | ৳34,500 | ৳865,000 | ৳173,344 | [JSON](startech_laptops.json) · [CSV](startech_laptops.csv) |
+| **Processor** | 139 | 92 | 47 | ৳3,499 | ৳1,372,000 | ৳74,172 | [JSON](startech_processor.json) · [CSV](startech_processor.csv) |
+| **CPU Cooler** | 522 | 255 | 267 | ৳400 | ৳74,797 | ৳9,569 | [JSON](startech_cpu_cooler.json) · [CSV](startech_cpu_cooler.csv) |
+| **Motherboard** | 533 | 200 | 333 | ৳4,200 | ৳199,000 | ৳30,938 | [JSON](startech_motherboard.json) · [CSV](startech_motherboard.csv) |
+| **Graphics Card** | 521 | 150 | 371 | ৳5,000 | ৳3,100,000 | ৳168,160 | [JSON](startech_graphics_card.json) · [CSV](startech_graphics_card.csv) |
+| **Desktop RAM** | 444 | 84 | 360 | ৳2,800 | ৳272,000 | ৳29,080 | [JSON](startech_ram.json) · [CSV](startech_ram.csv) |
+| **Laptop RAM** | 100 | 29 | 71 | ৳1,850 | ৳38,000 | ৳12,831 | [JSON](startech_laptop_ram.json) · [CSV](startech_laptop_ram.csv) |
+| **Power Supply** | 319 | 126 | 193 | ৳1,200 | ৳81,000 | ৳16,394 | [JSON](startech_power_supply.json) · [CSV](startech_power_supply.csv) |
 | **Hard Disk Drive** | 116 | 23 | 93 | ৳16,799 | ৳124,000 | ৳41,704 | [JSON](startech_hard_disk_drive.json) · [CSV](startech_hard_disk_drive.csv) |
-| **SSD** | 416 | 126 | 290 | ৳2,950 | ৳93,000 | ৳20,026 | [JSON](startech_ssd.json) · [CSV](startech_ssd.csv) |
-| **Casing** | 614 | 279 | 335 | ৳1,500 | ৳112,900 | ৳9,973 | [JSON](startech_casing.json) · [CSV](startech_casing.csv) |
-| **Monitor** | 986 | 447 | 539 | ৳4,300 | ৳1,135,000 | ৳41,912 | [JSON](startech_monitor.json) · [CSV](startech_monitor.csv) |
-| **Desktop PC** | 187 | 118 | 69 | ৳20,999 | ৳2,029,000 | ৳174,095 | [JSON](startech_desktops.json) · [CSV](startech_desktops.csv) |
+| **SSD** | 416 | 127 | 289 | ৳2,950 | ৳93,000 | ৳19,764 | [JSON](startech_ssd.json) · [CSV](startech_ssd.csv) |
+| **Casing** | 585 | 275 | 310 | ৳1,500 | ৳112,900 | ৳10,049 | [JSON](startech_casing.json) · [CSV](startech_casing.csv) |
+| **Monitor** | 986 | 447 | 539 | ৳4,300 | ৳1,135,000 | ৳42,035 | [JSON](startech_monitor.json) · [CSV](startech_monitor.csv) |
+| **Desktop PC** | 187 | 118 | 69 | ৳20,999 | ৳2,029,000 | ৳174,197 | [JSON](startech_desktops.json) · [CSV](startech_desktops.csv) |
 
 ---
 
@@ -30,24 +30,31 @@
 
 | Date | Category | Product | Old Price | New Price | Regular Price | Saved | Link |
 |:---|:---|:---|---:|---:|---:|---:|:---|
-| `2026-12-19` | `cpu-cooler` | DeepCool AK400 DIGITAL SE WH ARGB Single Tower Air CPU Cooler | ৳4,150 | **৳4,100** | ৳4,510 | 🟢 **-৳50 (-1.2%)** | [View](https://www.startech.com.bd/deepcool-ak400-digital-se-wh-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AG620 WH ARGB Dual-Tower 120mm CPU Air Cooler | ৳5,850 | **৳5,700** | ৳6,270 | 🟢 **-৳150 (-2.56%)** | [View](https://www.startech.com.bd/deepcool-ag620-wh-argb-dual-tower-cpu-cooler) |
-| `2026-12-19` | `monitor` | Acer EK240Y P6 23.8" 144Hz IPS FHD Monitor | ৳11,599 | **৳10,300** | ৳11,330 | 🟢 **-৳1,299 (-11.2%)** | [View](https://www.startech.com.bd/acer-ek240y-p6-monitor) |
-| `2026-12-19` | `monitor` | BenQ GW2291 21.5" 100Hz FHD IPS Monitor | ৳11,300 | **৳10,399** | ৳11,430 | 🟢 **-৳901 (-7.97%)** | [View](https://www.startech.com.bd/benq-gw2291-monitor) |
-| `2026-12-19` | `monitor` | Acer SA222Q Ultra Slim 21.5" 100Hz IPS FHD Monitor | ৳11,200 | **৳10,399** | ৳12,300 | 🟢 **-৳801 (-7.15%)** | [View](https://www.startech.com.bd/acer-sa222q-monitor) |
-| `2026-12-19` | `monitor` | LG 24U411B-B 24" FHD 144Hz IPS Monitor | ৳13,230 | **৳13,229** | ৳15,190 | 🟢 **-৳1 (-0.01%)** | [View](https://www.startech.com.bd/lg-24u411b-b-24-inch-monitor) |
-| `2026-12-19` | `monitor` | BenQ GW2490P 23.8" 120Hz FHD IPS Monitor | ৳13,500 | **৳12,799** | ৳13,780 | 🟢 **-৳701 (-5.19%)** | [View](https://www.startech.com.bd/benq-gw2490p-24-inch-monitor) |
-| `2026-12-19` | `monitor` | HP M22f 22" FHD IPS Monitor | ৳14,750 | **৳14,749** | ৳16,220 | 🟢 **-৳1 (-0.01%)** | [View](https://www.startech.com.bd/hp-m22f-22-inch-monitor) |
-| `2026-12-19` | `monitor` | Dahua DHI-LM25-E231 25" IPS FHD 180Hz Gaming Monitor | ৳13,950 | **৳13,949** | ৳15,950 | 🟢 **-৳1 (-0.01%)** | [View](https://www.startech.com.bd/dahua-dhi-lm25-e231-gaming-monitor) |
-| `2026-12-19` | `monitor` | MSI PRO MP275PG E14 27" 144Hz IPS FHD Monitor | ৳17,950 | **৳17,949** | ৳20,290 | 🟢 **-৳1 (-0.01%)** | [View](https://www.startech.com.bd/msi-pro-mp275pg-e14-27-inch-fhd-monitor) |
-| `2026-12-19` | `monitor` | BenQ GW2790P 27" 120Hz FHD IPS Monitor | ৳19,000 | **৳18,199** | ৳19,210 | 🟢 **-৳801 (-4.22%)** | [View](https://www.startech.com.bd/benq-gw2790p-27-inch-monitor) |
-| `2026-12-19` | `monitor` | BenQ GW2790C 27" 144Hz FHD Eye-Care IPS Monitor | ৳19,500 | **৳18,399** | ৳19,750 | 🟢 **-৳1,101 (-5.65%)** | [View](https://www.startech.com.bd/benq-gw2790c-monitor) |
-| `2026-12-19` | `monitor` | GEESUU BlazeWheel MG270L2Q 27" 200Hz 2K QHD IPS Gaming Monitor | ৳19,650 | **৳19,649** | ৳23,000 | 🟢 **-৳1 (-0.01%)** | [View](https://www.startech.com.bd/geesuu-blazewheel-mg270l2q-monitor) |
-| `2026-12-19` | `monitor` | LG 24U631A-B 23.8" QHD 100Hz IPS Monitor | ৳27,820 | **৳27,819** | ৳30,920 | 🟢 **-৳1 (-0.0%)** | [View](https://www.startech.com.bd/lg-24u631a-b-monitor) |
-| `2026-12-19` | `monitor` | BenQ PD2706U 27" 4K IPS 60Hz Monitor | ৳62,000 | **৳61,299** | ৳66,190 | 🟢 **-৳701 (-1.13%)** | [View](https://www.startech.com.bd/benq-pd2706u-monitor) |
-| `2026-12-19` | `monitor` | MSI MPG 322UR QD-OLED X24 31.5" 4K UHD 240Hz Gaming Monitor | ৳160,050 | **৳160,049** | ৳177,620 | 🟢 **-৳1 (-0.0%)** | [View](https://www.startech.com.bd/msi-mpg-322ur-qd-oled-x24-4k-gaming-monitor) |
-| `2026-12-19` | `monitor` | LG UltraGear 27GM950B-B 27" 5K 330Hz IPS Dual Mode Gaming Monitor | ৳183,950 | **৳183,949** | ৳203,499 | 🟢 **-৳1 (-0.0%)** | [View](https://www.startech.com.bd/lg-ultragear-27gm950b-b-gaming-monitor) |
-| `2026-12-19` | `monitor` | Asus ROG Strix XG27ACSR 27" 2K QHD 220Hz Fast IPS Gaming Monitor | ৳32,900 | **৳32,899** | ৳35,150 | 🟢 **-৳1 (-0.0%)** | [View](https://www.startech.com.bd/asus-rog-strix-xg27acsr-27-inch-gaming-monitor) |
+| `2026-12-20` | `laptop` | Acer Aspire Lite AL15-42 AMD Ryzen 3 7330U 15.6" FHD Laptop | ৳64,700 | **৳63,499** | ৳69,350 | 🟢 **-৳1,201 (-1.86%)** | [View](https://www.startech.com.bd/acer-aspire-lite-al15-42-ryzen-3-laptop) |
+| `2026-12-20` | `laptop` | Acer Aspire Lite AL15-53 Core i3 1315U 15.6" IPS FHD Laptop | ৳73,000 | **৳72,000** | ৳79,210 | 🟢 **-৳1,000 (-1.37%)** | [View](https://www.startech.com.bd/acer-aspire-lite-al15-53-core-i3-1315u-laptop) |
+| `2026-12-20` | `laptop` | Asus ExpertBook B1 B1403CVA Core 7 150U 14" IPS FHD Laptop | ৳118,000 | **৳117,000** | ৳126,950 | 🟢 **-৳1,000 (-0.85%)** | [View](https://www.startech.com.bd/asus-expertbook-b1-b1403cva-core-7-150u-fhd-laptop) |
+| `2026-12-20` | `laptop` | ASUS EXPERTBOOK P3 G1 Core Ultra 7 255H 14" WUXGA Business Laptop | ৳129,000 | **৳128,000** | ৳137,800 | 🟢 **-৳1,000 (-0.78%)** | [View](https://www.startech.com.bd/asus-expertbook-p3-g1-core-ultra-7-14-inch-laptop) |
+| `2026-12-20` | `processor` | AMD Ryzen 5 Pro 4650G Processor with Radeon Graphics | ৳14,999 | **৳14,500** | ৳15,992 | 🟢 **-৳499 (-3.33%)** | [View](https://www.startech.com.bd/amd-ryzen-5-pro-4650g-processor) |
+| `2026-12-20` | `cpu-cooler` | DeepCool AG620 G2 ARGB Dual Tower Air CPU Cooler | ৳4,500 | **৳4,089** | ৳4,950 | 🟢 **-৳411 (-9.13%)** | [View](https://www.startech.com.bd/deepcool-ag620-g2-argb-air-cpu-cooler) |
+| `2026-12-20` | `cpu-cooler` | Ocypus Iota A62 WH Dual Tower Air CPU Cooler With Display | ৳6,200 | **৳6,100** | ৳6,560 | 🟢 **-৳100 (-1.61%)** | [View](https://www.startech.com.bd/ocypus-iota-a62-wh-cpu-cooler) |
+| `2026-12-20` | `graphics-card` | OCPC GeForce GT 730 4GB DDR3 Graphics Card | ৳8,100 | **৳7,799** | ৳8,790 | 🟢 **-৳301 (-3.72%)** | [View](https://www.startech.com.bd/ocpc-geforce-gt-730-4gb-graphics-card) |
+| `2026-12-20` | `graphics-card` | Unika Radeon RX 580 BLIZZARDS 8GD5 V2 8GB GDDR5 Graphics Card | ৳16,500 | **৳16,499** | ৳18,500 | 🟢 **-৳1 (-0.01%)** | [View](https://www.startech.com.bd/unika-radeon-rx-580-blizzards-8gd5-v2-graphics-card) |
+| `2026-12-20` | `graphics-card` | GIGABYTE GeForce RTX 3050 WINDFORCE OC V2 6GB GDDR6 Graphics Card | ৳43,899 | **৳43,800** | ৳49,900 | 🟢 **-৳99 (-0.23%)** | [View](https://www.startech.com.bd/gigabyte-geforce-rtx-3050-windforce-oc-v2-6gb-graphics-card) |
+| `2026-12-20` | `graphics-card` | ASUS Dual GeForce RTX 3050 OC Edition 6GB GDDR6 Graphics Card | ৳44,400 | **৳44,200** | ৳48,610 | 🟢 **-৳200 (-0.45%)** | [View](https://www.startech.com.bd/asus-dual-geforce-rtx-3050-oc-6gb-graphics-card) |
+| `2026-12-20` | `graphics-card` | PowerColor Reaper AMD Radeon RX 9050 8GB GDDR6 Graphics Card | ৳45,900 | **৳45,800** | ৳49,910 | 🟢 **-৳100 (-0.22%)** | [View](https://www.startech.com.bd/powercolor-reaper-amd-radeon-rx-9050-8gb-graphics-card) |
+| `2026-12-20` | `graphics-card` | MSI GeForce RTX 3060 VENTUS 2X OC 12GB GDDR6 Graphics Card | ৳57,999 | **৳57,499** | ৳63,290 | 🟢 **-৳500 (-0.86%)** | [View](https://www.startech.com.bd/msi-geforce-rtx-3060-ventus-2x-oc-12gb-gddr6-gpu) |
+| `2026-12-20` | `graphics-card` | MSI GeForce RTX 5050 8G SHADOW 2X OC 8GB GDDR6 Graphics Card | ৳62,500 | **৳62,399** | ৳68,000 | 🟢 **-৳101 (-0.16%)** | [View](https://www.startech.com.bd/msi-geforce-rtx-5050-8g-shadow-2x-oc-graphics-card) |
+| `2026-12-20` | `graphics-card` | MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUS 8GB GDDR7 Graphics Card | ৳87,500 | **৳87,300** | ৳96,020 | 🟢 **-৳200 (-0.23%)** | [View](https://www.startech.com.bd/msi-geforce-rtx-5060-ti-8g-ventus-2x-oc-plus-graphics-card) |
+| `2026-12-20` | `graphics-card` | PowerColor Reaper AMD Radeon RX 9060 XT 16GB GDDR6 Graphics Card | ৳88,500 | **৳87,999** | ৳97,350 | 🟢 **-৳501 (-0.57%)** | [View](https://www.startech.com.bd/powercolor-reaper-amd-radeon-rx-9060-xt-graphics-card) |
+| `2026-12-20` | `graphics-card` | PowerColor Hellhound AMD Radeon RX 9060 XT 16GB GDDR6 Graphics Card | ৳95,500 | **৳94,999** | ৳105,050 | 🟢 **-৳501 (-0.52%)** | [View](https://www.startech.com.bd/powercolor-hellhound-amd-radeon-rx-9060-xt-16gb-gddr6-graphics-card) |
+| `2026-12-20` | `graphics-card` | Manli Nebula V2 GeForce RTX 5060 Ti 16GB GDDR7 Graphics Card | ৳122,000 | **৳119,900** | ৳134,100 | 🟢 **-৳2,100 (-1.72%)** | [View](https://www.startech.com.bd/manli-nebula-v2-geforce-rtx-5060-ti-16gb-graphics-card) |
+| `2026-12-20` | `graphics-card` | PNY GeForce RTX 5060 Ti 16GB OC Dual Fan GDDR7 Graphics Card | ৳125,299 | **৳124,900** | ৳138,380 | 🟢 **-৳399 (-0.32%)** | [View](https://www.startech.com.bd/pny-geforce-rtx-5060-ti-16gb-oc-dual-fan-graphics-card) |
+| `2026-12-20` | `graphics-card` | MSI GeForce RTX 5070 12G VENTUS 2X OC 12GB GDDR7 Graphics Card | ৳134,300 | **৳133,900** | ৳144,000 | 🟢 **-৳400 (-0.3%)** | [View](https://www.startech.com.bd/msi-geforce-rtx-5070-12g-ventus-2x-oc-graphics-card) |
+| `2026-12-20` | `graphics-card` | PNY GeForce RTX 5080 OC 16GB Triple Fan GDDR7 Graphics Card | ৳262,000 | **৳261,500** | ৳257,150 | 🟢 **-৳500 (-0.19%)** | [View](https://www.startech.com.bd/pny-geforce-rtx-5080-oc-16gb-triple-fan-graphics-card) |
+| `2026-12-20` | `ram` | Team T-Force Vulcan Z 8GB DDR4 3200MHz CL16 Gaming RAM | ৳8,199 | **৳7,599** | ৳8,320 | 🟢 **-৳600 (-7.32%)** | [View](https://www.startech.com.bd/team-t-force-vulcan-z-8gb-ddr4-3200mhz-cl16-ram) |
+| `2026-12-20` | `ram` | AITC Kingsman Innovator 16GB DDR4 3200MHz Desktop RAM Black | ৳12,800 | **৳12,499** | ৳16,709 | 🟢 **-৳301 (-2.35%)** | [View](https://www.startech.com.bd/aitc-kingsman-innovator-16gb-ddr4-3200mhz-ram) |
+| `2026-12-20` | `ram` | Kingston FURY Beast 16GB 3200MHz DDR4 Desktop RAM | ৳16,490 | **৳15,999** | ৳18,100 | 🟢 **-৳491 (-2.98%)** | [View](https://www.startech.com.bd/kingston-fury-beast-16gb-3200mhz-ddr4-desktop-ram) |
+| `2026-12-20` | `ram` | Corsair Vengeance LPX 16GB DDR4 DRAM 3200MHz RAM | ৳17,800 | **৳16,999** | ৳18,990 | 🟢 **-৳801 (-4.5%)** | [View](https://www.startech.com.bd/corsair-16gb-3200mhz-ram) |
 
 ---
 
@@ -55,31 +62,31 @@
 
 | Date | Category | Product | Old Price | New Price | Regular Price | Increase | Link |
 |:---|:---|:---|---:|---:|---:|---:|:---|
-| `2026-12-19` | `cpu-cooler` | Deepcool CK-11509 CPU Cooler | ৳250 | **৳400** | ৳440 | 🔴 **+৳150 (+60.0%)** | [View](https://www.startech.com.bd/deepcool-ck-11509-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | Deepcool AG300 Single Tower Air CPU Cooler | ৳1,450 | **৳1,650** | ৳1,815 | 🔴 **+৳200 (+13.79%)** | [View](https://www.startech.com.bd/deepcool-ag300-air-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AG400 G2 Single Tower 120mm CPU Cooler | ৳2,050 | **৳2,400** | ৳2,640 | 🔴 **+৳350 (+17.07%)** | [View](https://www.startech.com.bd/deepcool-ag400-g2-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AG400 ARGB CPU Cooler | ৳2,300 | **৳2,500** | ৳2,750 | 🔴 **+৳200 (+8.7%)** | [View](https://www.startech.com.bd/deepcool-ag400-argb-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AK400 Performance CPU Air Cooler | ৳2,500 | **৳2,900** | ৳3,190 | 🔴 **+৳400 (+16.0%)** | [View](https://www.startech.com.bd/deepcool-ak400-cpu-air-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AG400 G2 Plus Single Tower 120mm CPU Cooler | ৳2,500 | **৳2,900** | ৳3,190 | 🔴 **+৳400 (+16.0%)** | [View](https://www.startech.com.bd/deepcool-ag400-g2-plus-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AK400 WH Performance CPU Air Cooler | ৳2,850 | **৳3,150** | ৳3,465 | 🔴 **+৳300 (+10.53%)** | [View](https://www.startech.com.bd/deepcool-ak400-wh-performance-cpu-air-cooler) |
-| `2026-12-19` | `cpu-cooler` | Deepcool AG400 DIGITAL CPU Cooler | ৳2,650 | **৳3,000** | ৳3,300 | 🔴 **+৳350 (+13.21%)** | [View](https://www.startech.com.bd/deepcool-ag400-digital-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AG400 BK ARGB V2 120mm CPU Air Cooler | ৳2,550 | **৳3,000** | ৳3,300 | 🔴 **+৳450 (+17.65%)** | [View](https://www.startech.com.bd/deepcool-ag400-bk-argb-v2-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AG400 WH ARGB V2 120mm CPU Air Cooler | ৳2,850 | **৳3,000** | ৳3,300 | 🔴 **+৳150 (+5.26%)** | [View](https://www.startech.com.bd/deepcool-ag400-wh-argb-v2-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | Deepcool AG600 Single Tower 120mm CPU Cooler | ৳3,150 | **৳3,500** | ৳3,850 | 🔴 **+৳350 (+11.11%)** | [View](https://www.startech.com.bd/deepcool-ag600-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AK400 DIGITAL SE ARGB Single Tower Air CPU Cooler | ৳3,450 | **৳3,800** | ৳4,180 | 🔴 **+৳350 (+10.14%)** | [View](https://www.startech.com.bd/deepcool-ak400-digital-se-argb-air-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | Deepcool GAMMAXX L120 V2 RGB Liquid CPU Cooler | ৳3,950 | **৳4,100** | ৳4,510 | 🔴 **+৳150 (+3.8%)** | [View](https://www.startech.com.bd/deepcool-gammaxx-l120-v2-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AK400 G2 Wood Grain Air CPU Cooler | ৳3,500 | **৳4,200** | ৳4,620 | 🔴 **+৳700 (+20.0%)** | [View](https://www.startech.com.bd/deepcool-ak400-g2-wood-grain-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | Deepcool AK400 DIGITAL WH CPU Cooler | ৳4,150 | **৳4,500** | ৳4,950 | 🔴 **+৳350 (+8.43%)** | [View](https://www.startech.com.bd/deepcool-ak400-digital-wh-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AK500S DIGITAL SE ARGB Single Tower Air CPU Cooler | ৳3,950 | **৳4,500** | ৳4,950 | 🔴 **+৳550 (+13.92%)** | [View](https://www.startech.com.bd/deepcool-ak500s-digital-se-argb-air-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AK400 G2 DIGITAL NYX Digital Display Air CPU Cooler | ৳4,150 | **৳4,700** | ৳5,170 | 🔴 **+৳550 (+13.25%)** | [View](https://www.startech.com.bd/deepcool-ak400-g2-digital-nyx-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AK500S DIGITAL SE WH ARGB Single Tower Air CPU Cooler | ৳4,650 | **৳4,800** | ৳5,280 | 🔴 **+৳150 (+3.23%)** | [View](https://www.startech.com.bd/deepcool-ak500s-digital-se-wh-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AK500 WH High-Performance Single Tower CPU Cooler | ৳5,150 | **৳5,300** | ৳5,830 | 🔴 **+৳150 (+2.91%)** | [View](https://www.startech.com.bd/eepcool-ak500-wh-single-tower-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AK500 G2 Air CPU Cooler | ৳5,250 | **৳5,800** | ৳6,380 | 🔴 **+৳550 (+10.48%)** | [View](https://www.startech.com.bd/deepcool-ak500-g2-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AK500 G2 WH Air CPU Cooler | ৳5,550 | **৳5,900** | ৳6,490 | 🔴 **+৳350 (+6.31%)** | [View](https://www.startech.com.bd/deepcool-ak500-g2-wh-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AG620 DIGITAL WH CPU Air Cooler | ৳6,150 | **৳6,300** | ৳6,930 | 🔴 **+৳150 (+2.44%)** | [View](https://www.startech.com.bd/deepcool-ag620-digital-wh-cpu-air-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AK620 WH High-Performance Dual Tower CPU Cooler | ৳5,950 | **৳6,100** | ৳6,710 | 🔴 **+৳150 (+2.52%)** | [View](https://www.startech.com.bd/deepcool-ak620-wh-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AK500 Digital WH CPU Cooler | ৳6,350 | **৳6,700** | ৳7,370 | 🔴 **+৳350 (+5.51%)** | [View](https://www.startech.com.bd/deepcool-ak500-digital-wh-cpu-cooler) |
-| `2026-12-19` | `cpu-cooler` | DeepCool AG620 DIGITAL CPU Air Cooler | ৳6,650 | **৳6,800** | ৳7,480 | 🔴 **+৳150 (+2.26%)** | [View](https://www.startech.com.bd/deepcool-ag620-digital-cpu-air-cooler) |
+| `2026-12-20` | `laptop` | Asus VivoBook 15 A1504MA Intel Core 5 315 15.6" IPS FHD Laptop Cool Silver | ৳94,990 | **৳103,000** | ৳110,670 | 🔴 **+৳8,010 (+8.43%)** | [View](https://www.startech.com.bd/asus-vivobook-15-a1504ma-core-5-laptop-cool-silver) |
+| `2026-12-20` | `laptop` | HP ProBook 440 G11 Core Ultra 5 14" FHD Laptop | ৳114,000 | **৳116,000** | ৳126,500 | 🔴 **+৳2,000 (+1.75%)** | [View](https://www.startech.com.bd/hp-probook-440-g11-laptop) |
+| `2026-12-20` | `laptop` | Lenovo ThinkPad X1 2-in-1 Gen 10 Aura Edition Core Ultra 7 265U 14" WUXGA Touch Laptop | ৳405,000 | **৳410,000** | ৳471,980 | 🔴 **+৳5,000 (+1.23%)** | [View](https://www.startech.com.bd/lenovo-thinkpad-x1-2-in-1-gen-10-aura-edition-laptop) |
+| `2026-12-20` | `cpu-cooler` | MSI MAG COREFROZR AA13 ARGB Air CPU Cooler | ৳2,398 | **৳3,078** | ৳2,980 | 🔴 **+৳680 (+28.36%)** | [View](https://www.startech.com.bd/msi-mag-corefrozr-aa13-cpu-cooler) |
+| `2026-12-20` | `motherboard` | MSI A520M-A Pro AMD AM4 Micro-ATX Motherboard | ৳7,400 | **৳8,399** | ৳9,238 | 🔴 **+৳999 (+13.5%)** | [View](https://www.startech.com.bd/msi-a520m-a-pro-motherboard) |
+| `2026-12-20` | `motherboard` | MSI PRO B760M-E DDR4 mATX Motherboard | ৳13,149 | **৳13,499** | ৳14,848 | 🔴 **+৳350 (+2.66%)** | [View](https://www.startech.com.bd/msi-pro-b760m-e-ddr4-motherboard) |
+| `2026-12-20` | `motherboard` | MSI PRO B650M-B DDR5 AMD AM5 m-ATX Motherboard | ৳13,257 | **৳14,099** | ৳15,508 | 🔴 **+৳842 (+6.35%)** | [View](https://www.startech.com.bd/msi-pro-b650m-b-am5-m-atx-motherboard) |
+| `2026-12-20` | `motherboard` | MSI PRO B550M-P WIFI6E AMD AM4 mATX Motherboard | ৳14,847 | **৳15,399** | ৳16,938 | 🔴 **+৳552 (+3.72%)** | [View](https://www.startech.com.bd/msi-pro-b550m-p-wifi6e-am4-matx-motherboard) |
+| `2026-12-20` | `motherboard` | MSI PRO B760M-P DDR5 mATX Motherboard | ৳14,500 | **৳16,199** | ৳17,818 | 🔴 **+৳1,699 (+11.72%)** | [View](https://www.startech.com.bd/msi-pro-b760m-p-13th-gen-motherboard) |
+| `2026-12-20` | `motherboard` | MSI PRO B760M-P DDR4 mATX Motherboard | ৳15,500 | **৳16,299** | ৳17,928 | 🔴 **+৳799 (+5.15%)** | [View](https://www.startech.com.bd/msi-pro-b760m-p-ddr4-motherboard) |
+| `2026-12-20` | `motherboard` | MSI B850M GAMING PLUS WIFI6E AM5 mATX Motherboard | ৳25,750 | **৳26,799** | ৳29,478 | 🔴 **+৳1,049 (+4.07%)** | [View](https://www.startech.com.bd/msi-b850m-gaming-plus-wifi6e-motherboard) |
+| `2026-12-20` | `motherboard` | MSI MAG X870E GAMING MAX WIFI AM5 ATX Motherboard | ৳40,700 | **৳42,299** | ৳46,528 | 🔴 **+৳1,599 (+3.93%)** | [View](https://www.startech.com.bd/msi-mag-x870e-gaming-max-wifi-motherboard) |
+| `2026-12-20` | `motherboard` | MSI MPG B850 EDGE TI WIFI AM5 ATX Motherboard | ৳43,900 | **৳45,399** | ৳49,938 | 🔴 **+৳1,499 (+3.41%)** | [View](https://www.startech.com.bd/msi-mpg-b850-edge-ti-wifi-motherboard) |
+| `2026-12-20` | `motherboard` | MSI MAG X870E TOMAHAWK WIFI AM5 ATX Motherboard | ৳50,550 | **৳52,399** | ৳57,638 | 🔴 **+৳1,849 (+3.66%)** | [View](https://www.startech.com.bd/msi-mag-x870e-tomahawk-wifi-motherboard) |
+| `2026-12-20` | `motherboard` | MSI MEG X870E ACE MAX AMD AM5 ATX Motherboard | ৳92,500 | **৳95,799** | ৳105,378 | 🔴 **+৳3,299 (+3.57%)** | [View](https://www.startech.com.bd/msi-meg-x870e-ace-max-motherboard) |
+| `2026-12-20` | `graphics-card` | ASUS Dual GeForce RTX 5060 8GB GDDR7 OC Edition Graphics Card | ৳69,900 | **৳70,900** | ৳76,500 | 🔴 **+৳1,000 (+1.43%)** | [View](https://www.startech.com.bd/asus-dual-geforce-rtx-5060-8gb-gddr7-oc-edition-graphics-card) |
+| `2026-12-20` | `graphics-card` | MSI GeForce RTX 5060 8G VENTUS 2X OC V1 GDDR7 Graphics Card | ৳74,500 | **৳75,900** | ৳79,000 | 🔴 **+৳1,400 (+1.88%)** | [View](https://www.startech.com.bd/msi-geforce-rtx-5060-8g-ventus-2x-oc-v1-graphcs-card) |
+| `2026-12-20` | `laptop-ram` | Colorful Notebook 16GB DDR5 5600MHz Laptop RAM | ৳29,000 | **৳33,500** | ৳36,098 | 🔴 **+৳4,500 (+15.52%)** | [View](https://www.startech.com.bd/colorful-notebook-16gb-ddr5-5600mhz-laptop-ram) |
+| `2026-12-20` | `power-supply` | MSI MAG A650BN 650W 80 Plus Bronze Power Supply | ৳6,499 | **৳6,999** | ৳7,698 | 🔴 **+৳500 (+7.69%)** | [View](https://www.startech.com.bd/msi-mag-a650bn-80-plus-bronze-power-supply) |
+| `2026-12-20` | `power-supply` | MSI MAG A750GL PCIE5 750W 80 Plus Gold Full Modular Power Supply | ৳11,498 | **৳12,899** | ৳14,188 | 🔴 **+৳1,401 (+12.18%)** | [View](https://www.startech.com.bd/msi-mag-a750gl-pcie5-750w-power-supply) |
+| `2026-12-20` | `power-supply` | MSI MAG A850GL PCIE5 850W 80 Plus Gold Full Modular Power Supply | ৳13,398 | **৳14,799** | ৳16,278 | 🔴 **+৳1,401 (+10.46%)** | [View](https://www.startech.com.bd/msi-mag-a850gl-pcie5-850w-80-plus-gold-power-supply) |
+| `2026-12-20` | `power-supply` | MSI PRO A1000PL PCIE5 1000W 80 Plus Platinum Fully Modular Power Supply | ৳18,598 | **৳20,999** | ৳23,098 | 🔴 **+৳2,401 (+12.91%)** | [View](https://www.startech.com.bd/msi-pro-a1000pl-pcie5-power-supply) |
+| `2026-12-20` | `ssd` | Netac N600S 256GB 2.5-inch SATA III SSD | ৳4,600 | **৳4,990** | ৳5,489 | 🔴 **+৳390 (+8.48%)** | [View](https://www.startech.com.bd/netac-n600s-256gb-sata-ssd) |
+| `2026-12-20` | `casing` | MSI PRO FORGE M051R ARGB mATX Mid Tower Gaming Casing | ৳3,500 | **৳3,799** | ৳4,178 | 🔴 **+৳299 (+8.54%)** | [View](https://www.startech.com.bd/msi-pro-forge-m051r-casing) |
+| `2026-12-20` | `casing` | MSI MAG PANO 130R PZ ARGB ATX Mid Tower Gaming Casing | ৳10,498 | **৳11,749** | ৳12,923 | 🔴 **+৳1,251 (+11.92%)** | [View](https://www.startech.com.bd/msi-mag-pano-130r-pz-casing) |
 
 ---
 
@@ -87,28 +94,16 @@
 
 | Date | Event | Category | Product | Previous Status | New Status | Price | Link |
 |:---|:---|:---|:---|:---|:---|---:|:---|
-| `2026-12-19` | **🟠 OUT OF STOCK** | `laptop` | ASUS Vivobook 16 F1607CA Core Ultra 5 225H 1TB SSD 16" WUXGA Laptop | `In Stock` | **`Out Of Stock`** | N/A | [View](https://www.startech.com.bd/asus-vivobook-16-f1607ca-core-ultra-5-laptop) |
-| `2026-12-19` | **🟠 OUT OF STOCK** | `laptop` | HP 15-fc0625AU Ryzen 3 7320U 15.6" FHD Laptop | `In Stock` | **`Out Of Stock`** | N/A | [View](https://www.startech.com.bd/hp-15-fc0625au-ryzen-3-7320u-laptop) |
-| `2026-12-19` | **🟠 OUT OF STOCK** | `laptop` | Lenovo IdeaPad Slim 3 14IRH10 Core i5 13th Gen 14" IPS Laptop With Backlit Keyboard | `In Stock` | **`Out Of Stock`** | N/A | [View](https://www.startech.com.bd/lenovo-ideapad-slim-3-14irh10-core-i5-laptop) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | DeepCool AK620 DIGITAL SE ARGB Dual Tower Air CPU Cooler | `Out Of Stock` | **`In Stock`** | ৳6,800 | [View](https://www.startech.com.bd/deepcool-ak620-digital-se-argb-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | Deepcool LM360 ARGB 360mm Liquid CPU Cooler With Display | `Out Of Stock` | **`In Stock`** | ৳13,000 | [View](https://www.startech.com.bd/deepcool-lm360-argb-liquid-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | DeepCool ALTA 9 Air CPU Cooler | `Out Of Stock` | **`In Stock`** | ৳750 | [View](https://www.startech.com.bd/deepcool-alta-9-air-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | DeepCool GAMMAXX AG200 Single Tower Air CPU Cooler | `Out Of Stock` | **`In Stock`** | ৳1,400 | [View](https://www.startech.com.bd/deepcool-gammaxx-ag200-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | DeepCool AG400 LED 120mm CPU Cooler | `Out Of Stock` | **`In Stock`** | ৳2,100 | [View](https://www.startech.com.bd/deepcool-ag400-led-120mm-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | DeepCool AG400 G2 WH Single Tower Air CPU Cooler | `Out Of Stock` | **`In Stock`** | ৳2,450 | [View](https://www.startech.com.bd/deepcool-ag400-g2-wh-air-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | DeepCool AG400 G2 ARGB Single Tower Air CPU Cooler | `Out Of Stock` | **`In Stock`** | ৳2,700 | [View](https://www.startech.com.bd/deepcool-ag400-g2-argb-air-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | DeepCool AG620 G2 Dual Tower Air CPU Cooler | `Out Of Stock` | **`In Stock`** | ৳4,400 | [View](https://www.startech.com.bd/deepcool-ag620-g2-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | DeepCool AK400 DIGITAL CPU Cooler | `Out Of Stock` | **`In Stock`** | ৳4,500 | [View](https://www.startech.com.bd/deepcool-ak400-digital-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | DeepCool AG620 ARGB Dual Tower CPU Air Cooler | `Out Of Stock` | **`In Stock`** | ৳4,800 | [View](https://www.startech.com.bd/deepcool-ag620-argb-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | DeepCool AK500 High-Performance Single Tower CPU Cooler | `Out Of Stock` | **`In Stock`** | ৳5,200 | [View](https://www.startech.com.bd/deepcool-ak500-single-tower-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | DeepCool AG620 BK ARGB CPU Cooler | `Out Of Stock` | **`In Stock`** | ৳4,900 | [View](https://www.startech.com.bd/deepcool-ag620-bk-argb-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | DeepCool AK620 DIGITAL SE WH ARGB Dual Tower Air CPU Cooler | `Out Of Stock` | **`In Stock`** | ৳6,900 | [View](https://www.startech.com.bd/deepcool-ak620-digital-se-wh-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | DeepCool AK500 G2 DIGITAL NYX Air CPU Cooler | `Out Of Stock` | **`In Stock`** | ৳6,300 | [View](https://www.startech.com.bd/deepcool-ak500-g2-digital-nyx-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | DeepCool LE240 V2 240mm ARGB All-in-One Liquid CPU Cooler | `Out Of Stock` | **`In Stock`** | ৳7,000 | [View](https://www.startech.com.bd/deepcool-le240-v2-argb-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | DeepCool AK620 DIGITAL WH RGB CPU Cooler | `Out Of Stock` | **`In Stock`** | ৳8,500 | [View](https://www.startech.com.bd/deepcool-ak620-digital-wh-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | DeepCool LM240 240mm ARGB Liquid CPU Cooler With Display | `Out Of Stock` | **`In Stock`** | ৳9,000 | [View](https://www.startech.com.bd/deepcool-lm240-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | DeepCool LE360 V2 360mm ARGB All-in-One Liquid CPU Cooler | `Out Of Stock` | **`In Stock`** | ৳9,300 | [View](https://www.startech.com.bd/deepcool-le360-v2-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | Deepcool LP240 240mm ARGB All-in-One Liquid CPU Cooler With Display | `Out Of Stock` | **`In Stock`** | ৳8,300 | [View](https://www.startech.com.bd/deepcool-lp240-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | DeepCool ASSASSIN IV VC VISION Air CPU Cooler | `Out Of Stock` | **`In Stock`** | ৳12,800 | [View](https://www.startech.com.bd/deepcool-assassin-iv-vc-vision-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | Deepcool LQ240 ULTRA ARGB 240mm Liquid CPU Cooler With Display | `Out Of Stock` | **`In Stock`** | ৳8,800 | [View](https://www.startech.com.bd/deepcool-lq240-ultra-liquid-cpu-cooler) |
-| `2026-12-19` | **🟢 RESTOCKED** | `cpu-cooler` | DeepCool ASSASSIN VC ELITE WH 140mm Air CPU Cooler | `Out Of Stock` | **`In Stock`** | ৳13,000 | [View](https://www.startech.com.bd/deepcool-assassin-vc-elite-wh-cpu-cooler) |
+| `2026-12-20` | **🟠 OUT OF STOCK** | `laptop` | Asus ROG Strix G16 G614PP Ryzen 9 8940HX 32GB RAM 16" 2.5K Gaming Laptop | `In Stock` | **`Out Of Stock`** | N/A | [View](https://www.startech.com.bd/asus-rog-strix-g16-g614pp-32gb-laptop) |
+| `2026-12-20` | **🟠 OUT OF STOCK** | `motherboard` | MSI B760M GAMING PLUS WIFI 6E mATX Motherboard | `In Stock` | **`Out Of Stock`** | N/A | [View](https://www.startech.com.bd/msi-b760m-gaming-plus-motherboard) |
+| `2026-12-20` | **🟠 OUT OF STOCK** | `graphics-card` | PNY GeForce RTX 5050 8GB Dual Fan GDDR6 Graphics Card | `In Stock` | **`Out Of Stock`** | N/A | [View](https://www.startech.com.bd/pny-geforce-rtx-5050-8gb-dual-fan-graphics-card) |
+| `2026-12-20` | **🟢 RESTOCKED** | `ssd` | Netac NV3000 250GB M.2 2280 NVMe PCIe Gen 3 x4 SSD | `Out Of Stock` | **`In Stock`** | ৳5,990 | [View](https://www.startech.com.bd/netac-nv3000-250gb-ssd) |
+| `2026-12-20` | **🟢 RESTOCKED** | `ssd` | Netac N600S 256GB 2.5-inch SATA III SSD | `Out Of Stock` | **`In Stock`** | ৳4,990 | [View](https://www.startech.com.bd/netac-n600s-256gb-sata-ssd) |
+| `2026-12-20` | **🟠 OUT OF STOCK** | `ssd` | Kingston NV3 1TB M.2 PCIe Gen 4.0 NVMe SSD | `In Stock` | **`Out Of Stock`** | N/A | [View](https://www.startech.com.bd/kingston-nv3-1tb-nvme-ssd) |
+| `2026-12-20` | **🟢 RESTOCKED** | `casing` | EDENIX X-FORCE Mid-Tower ATX Gaming Casing | `Out Of Stock` | **`In Stock`** | ৳5,400 | [View](https://www.startech.com.bd/edenix-x-force-gaming-casing) |
+| `2026-12-20` | **🟢 RESTOCKED** | `casing` | EDENIX X-STRIKE Mid-Tower ATX Gaming Casing | `Out Of Stock` | **`In Stock`** | ৳3,400 | [View](https://www.startech.com.bd/edenix-x-strike-gaming-casing) |
+| `2026-12-20` | **🟢 RESTOCKED** | `casing` | EDENIX X-TITAN Mid-Tower ATX Gaming Casing | `Out Of Stock` | **`In Stock`** | ৳3,100 | [View](https://www.startech.com.bd/edenix-x-titan-gaming-casing) |
+| `2026-12-20` | **🟢 RESTOCKED** | `casing` | EDENIX X-FUSION Mini-Tower ATX Gaming Casing | `Out Of Stock` | **`In Stock`** | ৳3,100 | [View](https://www.startech.com.bd/edenix-x-fusion-gaming-casing) |
+| `2026-12-20` | **🟠 OUT OF STOCK** | `casing` | Value-Top TYPHOON F5 ATX Gaming Casing | `In Stock` | **`Out Of Stock`** | N/A | [View](https://www.startech.com.bd/value-top-typhoon-f5-gaming-casing) |
+| `2026-12-20` | **🟢 RESTOCKED** | `monitor` | MSI MAG 275QF 27" 180Hz IPS WQHD Gaming Monitor | `Out Of Stock` | **`In Stock`** | ৳33,300 | [View](https://www.startech.com.bd/msi-mag-275qf-gaming-monitor) |
+| `2026-12-20` | **🟠 OUT OF STOCK** | `monitor` | MSI PRO MP273Q E7 27" 75Hz IPS WQHD Business Monitor | `In Stock` | **`Out Of Stock`** | N/A | [View](https://www.startech.com.bd/msi-pro-mp273q-e7-business-monitor) |
